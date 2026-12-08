@@ -15,8 +15,8 @@
 # `link_check_exclude` determines whether and how `scripts/make_exclusions.py` will write the URL
 # into `.lycheeignore` as part of the GitHub workflow:
 #
-#   * `domain`:   exclude on the base domain, e.g. : `dur.ac.uk`
-#   * `base_url`: exclude on e.g. `https://www.dur.ac.uk/`
+#   * `domain`:   exclude on the base domain, e.g. : `example.ac.uk`
+#   * `base_url`: exclude on e.g. `https://www.example.ac.uk/`
 #   * `path`:     exclude based on the full path e.g. `https://www.example.ac.uk/research/hpc/`
 #   * `true`:     synonym for `path`
 #   * `false`:    (default) don't exclude
@@ -36,7 +36,7 @@ sites:
     link_check_exclude: false
 
   - name: "King's College London - CREATE"
-    url: "https://docs.er.kcl.ac.uk/CREATE/access/"
+    url: "https://docs.er.kcl.ac.uk/CREATE/hpc/access/"
     tier: 3
     link_check_exclude: false
 
@@ -56,7 +56,7 @@ sites:
     link_check_exclude: false
 
   - name: "University College London"
-    url: "https://www.rc.ucl.ac.uk/"
+    url: "https://www.rc.ucl.ac.uk/docs/"
     tier: 3
     link_check_exclude: false
 
@@ -118,7 +118,7 @@ sites:
   - name: "University of Strathclyde"
     url: "https://docs.hpc.strath.ac.uk/"
     tier: 3
-    link_check_exclude: true
+    link_check_exclude: false
 
   - name: "University of Surrey"
     url: "https://docs.pages.surrey.ac.uk/research_computing/"
@@ -137,7 +137,7 @@ sites:
     link_check_exclude: false
 
   - name: "Baskerville"
-    url: "https://docs.baskerville.ac.uk/"
+    url: "https://www.baskerville.ac.uk/compute/"
     tier: 2
     link_check_exclude: false
 
@@ -172,7 +172,7 @@ sites:
     link_check_exclude: false
 
   - name: "DiRAC - Extreme Scaling (Tursa)"
-    url: "https://epcced.github.io/dirac-docs/tursa-user-guide/"
+    url: "https://epcced.github.io/dirac-docs/"
     tier: 1
     link_check_exclude: false
 

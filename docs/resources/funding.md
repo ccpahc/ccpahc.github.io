@@ -10,4 +10,4 @@ Some open funding streams that support placements and exchanges include:
 
 - [CoSeC Funding for Community Collaboration Visits](https://www.cosec.ac.uk/funding/cosec-community-funding-for-collaboration-visits/) (CCP-AHC community members only, [please enquire](mailto:ccpahc@durham.ac.uk))
 - [Computational Abilities Knowledge Exchange (CAKE) - Placement & Visits](https://www.cake.ac.uk/about/placements/)
-- [ATRIUM Transnational Access (TNA) Individual Access](https://www.atrium-research.eu/tna-individual-access/)
+- [ATRIUM Transnational Access (TNA) Individual Access](https://atrium-research.eu/tna-individual-access/)
