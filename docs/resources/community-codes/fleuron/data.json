@@ -1,0 +1,86 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/3.0",
+        "https://w3id.org/software-iodata",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/fleuron/",
+    "@type": "SoftwareSourceCode",
+    "author": [
+        {
+            "@type": "Person",
+            "familyName": "Gorissen",
+            "givenName": "Dirk"
+        }
+    ],
+    "codeRepository": "https://github.com/dgorissen/fleuron",
+    "copyrightHolder": {
+        "@type": "Organization",
+        "name": "University of Cambridge"
+    },
+    "dateCreated": "2017-09-30",
+    "description": "Extracts printers' ornaments from directories of TIFF images of scanned books, using a morphological image-processing approach. Developed to build the Fleuron database of eighteenth-century printers' ornaments.",
+    "identifier": "fleuron",
+    "issueTracker": "https://github.com/dgorissen/fleuron/issues",
+    "keywords": [
+        "ECCO",
+        "book-history",
+        "computer-vision",
+        "eighteenth-century",
+        "image-processing",
+        "printers-ornaments"
+    ],
+    "license": {
+        "@id": "http://spdx.org/licenses/BSD-3-Clause",
+        "name": "BSD-3-Clause"
+    },
+    "name": "Fleuron",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/fleuron/"
+    },
+    "programmingLanguage": "Python",
+    "readme": "https://github.com/dgorissen/fleuron/blob/master/README.md",
+    "referencePublication": {
+        "@type": "ScholarlyArticle",
+        "author": [
+            {
+                "@type": "Person",
+                "familyName": "Wilkinson",
+                "givenName": "Hazel"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Briggs",
+                "givenName": "James"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Gorissen",
+                "givenName": "Dirk"
+            }
+        ],
+        "datePublished": "2021-05-21",
+        "identifier": "10.63744/g7ts7qb2ywy6",
+        "name": "Computer Vision and the Creation of a Database of Printers' Ornaments",
+        "url": "https://doi.org/10.63744/g7ts7qb2ywy6"
+    },
+    "relatedLink": "https://fleuron.lib.cam.ac.uk/",
+    "runtimePlatform": "Python 2.7",
+    "softwareRequirements": [
+        "Pillow",
+        "dask",
+        "imutils",
+        "matplotlib",
+        "networkx",
+        "numpy",
+        {
+            "name": "opencv",
+            "version": "2.4.x"
+        },
+        "scikit-image",
+        "scipy"
+    ],
+    "version": "0.9.0"
+}

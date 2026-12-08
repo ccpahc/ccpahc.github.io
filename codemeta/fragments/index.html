@@ -1,0 +1,462 @@
+<div class="cm2h cm2h-index" x-data="{ 
+        filters: {},
+        sidebar: true,
+        toggle_filter(filter) {
+            let group = filter.split('_')[0];
+            if (!(group in this.filters)) {
+                this.filters[group] = [];
+            }
+            if (this.filters[group].includes(filter)) {
+                this.filters[group] = this.filters[group].filter(x =&gt; x != filter);
+                if (this.filters[group].length == 0) {
+                    delete this.filters[group];
+                }
+            } else {
+                this.filters[group].push(filter);
+            }
+        },
+        clear_filters() {
+            document.querySelectorAll('.cm2h #filters input[type=checkbox]:checked').forEach((checkbox) =&gt; { checkbox.checked = false; this.toggle_filter(checkbox.id); });
+        },
+        check_filter(filterables) {
+            for (const [group, filters_in_group] of Object.entries(this.filters)) {
+                if (group in filterables) {
+                    var found = false;
+                    for (const filter of filters_in_group) {
+                        if (this.filterables[group].includes(filter)) {
+                            found = true;
+                            break;
+                        }
+                    }
+                    if (!found) {
+                        return false;
+                    }
+                } else {
+                    return false;
+                }
+            }
+            return true;
+        }
+    }">
+
+
+<div class="cardcontainer">
+<div class="margincolumn" x-show="sidebar">
+<div class="tab-wrapper" x-data="{ activetab: 0 }">
+
+
+<div class="tab-panel" id="filters"><p class="cm2h-filters-title">Filters</p>
+<button x-on:click="clear_filters()">Clear all filters ▼</button>
+<ul><li><label>Interface type</label><ul>
+<li title="Sorry, we don't know what kind of interfaces this software provides. No interface types have been specified or could be automatically extracted."><input id="interfacetype_unknown" type="checkbox" x-data="{ slug: 'interfacetype_unknown' }" x-on:click="toggle_filter(slug)"/> <label for="interfacetype_unknown">Unknown</label></li>
+</ul></li></ul>
+
+<ul><li><label>Category (unassorted schemes)</label><ul>
+<li title="no further description available"><input id="category_softwaresourcecode" type="checkbox" x-data="{ slug: 'category_softwaresourcecode' }" x-on:click="toggle_filter(slug)"/> <label for="category_softwaresourcecode">SoftwareSourceCode</label></li>
+<li title="no further description available"><input id="category_49ae131db03704bde3517bd1ab945fc6" type="checkbox" x-data="{ slug: 'category_49ae131db03704bde3517bd1ab945fc6' }" x-on:click="toggle_filter(slug)"/> <label for="category_49ae131db03704bde3517bd1ab945fc6">SoftwareSourceCode,SoftwareApplication</label></li>
+</ul></li></ul>
+<ul><li><label>Keywords</label><ul>
+<li title="no further description available"><input id="keywords_ahrc" type="checkbox" x-data="{ slug: 'keywords_ahrc' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_ahrc">ahrc</label></li>
+<li title="no further description available"><input id="keywords_ancient_greek" type="checkbox" x-data="{ slug: 'keywords_ancient_greek' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_ancient_greek">ancient greek</label></li>
+<li title="no further description available"><input id="keywords_archives" type="checkbox" x-data="{ slug: 'keywords_archives' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_archives">archives</label></li>
+<li title="no further description available"><input id="keywords_book_history" type="checkbox" x-data="{ slug: 'keywords_book_history' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_book_history">book-history</label></li>
+<li title="no further description available"><input id="keywords_british_library" type="checkbox" x-data="{ slug: 'keywords_british_library' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_british_library">british library</label></li>
+<li title="no further description available"><input id="keywords_collection" type="checkbox" x-data="{ slug: 'keywords_collection' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_collection">collection</label></li>
+<li title="no further description available"><input id="keywords_computer_vision" type="checkbox" x-data="{ slug: 'keywords_computer_vision' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_computer_vision">computer-vision</label></li>
+<li title="no further description available"><input id="keywords_cultural_heritage" type="checkbox" x-data="{ slug: 'keywords_cultural_heritage' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_cultural_heritage">cultural-heritage</label></li>
+<li title="no further description available"><input id="keywords_dinov2" type="checkbox" x-data="{ slug: 'keywords_dinov2' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_dinov2">dinov2</label></li>
+<li title="no further description available"><input id="keywords_discovering" type="checkbox" x-data="{ slug: 'keywords_discovering' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_discovering">discovering</label></li>
+<li title="no further description available"><input id="keywords_ecco" type="checkbox" x-data="{ slug: 'keywords_ecco' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_ecco">ecco</label></li>
+<li title="no further description available"><input id="keywords_eighteenth_century" type="checkbox" x-data="{ slug: 'keywords_eighteenth_century' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_eighteenth_century">eighteenth-century</label></li>
+<li title="no further description available"><input id="keywords_extracting" type="checkbox" x-data="{ slug: 'keywords_extracting' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_extracting">extracting</label></li>
+<li title="no further description available"><input id="keywords_fine_tuning" type="checkbox" x-data="{ slug: 'keywords_fine_tuning' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_fine_tuning">fine-tuning</label></li>
+<li title="no further description available"><input id="keywords_glam" type="checkbox" x-data="{ slug: 'keywords_glam' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_glam">glam</label></li>
+<li title="no further description available"><input id="keywords_historical_linguistics" type="checkbox" x-data="{ slug: 'keywords_historical_linguistics' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_historical_linguistics">historical linguistics</label></li>
+<li title="no further description available"><input id="keywords_hpc" type="checkbox" x-data="{ slug: 'keywords_hpc' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_hpc">hpc</label></li>
+<li title="no further description available"><input id="keywords_image_classification" type="checkbox" x-data="{ slug: 'keywords_image_classification' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_image_classification">image-classification</label></li>
+<li title="no further description available"><input id="keywords_image_processing" type="checkbox" x-data="{ slug: 'keywords_image_processing' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_image_processing">image-processing</label></li>
+<li title="no further description available"><input id="keywords_internet_archive" type="checkbox" x-data="{ slug: 'keywords_internet_archive' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_internet_archive">internet-archive</label></li>
+<li title="no further description available"><input id="keywords_latin" type="checkbox" x-data="{ slug: 'keywords_latin' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_latin">latin</label></li>
+<li title="no further description available"><input id="keywords_mapping" type="checkbox" x-data="{ slug: 'keywords_mapping' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_mapping">mapping</label></li>
+<li title="no further description available"><input id="keywords_memento" type="checkbox" x-data="{ slug: 'keywords_memento' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_memento">memento</label></li>
+<li title="no further description available"><input id="keywords_museums" type="checkbox" x-data="{ slug: 'keywords_museums' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_museums">museums</label></li>
+<li title="no further description available"><input id="keywords_printers_ornaments" type="checkbox" x-data="{ slug: 'keywords_printers_ornaments' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_printers_ornaments">printers-ornaments</label></li>
+<li title="no further description available"><input id="keywords_semantic" type="checkbox" x-data="{ slug: 'keywords_semantic' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_semantic">semantic</label></li>
+<li title="no further description available"><input id="keywords_semantic_change" type="checkbox" x-data="{ slug: 'keywords_semantic_change' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_semantic_change">semantic-change</label></li>
+<li title="no further description available"><input id="keywords_slurm" type="checkbox" x-data="{ slug: 'keywords_slurm' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_slurm">slurm</label></li>
+<li title="no further description available"><input id="keywords_visualisation" type="checkbox" x-data="{ slug: 'keywords_visualisation' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_visualisation">visualisation</label></li>
+<li title="no further description available"><input id="keywords_wayback_machine" type="checkbox" x-data="{ slug: 'keywords_wayback_machine' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_wayback_machine">wayback-machine</label></li>
+<li title="no further description available"><input id="keywords_web_archives" type="checkbox" x-data="{ slug: 'keywords_web_archives' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_web_archives">web-archives</label></li>
+<li title="no further description available"><input id="keywords_webpage_metrics" type="checkbox" x-data="{ slug: 'keywords_webpage_metrics' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_webpage_metrics">webpage-metrics</label></li>
+<li title="no further description available"><input id="keywords_website_analysis" type="checkbox" x-data="{ slug: 'keywords_website_analysis' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_website_analysis">website-analysis</label></li>
+</ul></li></ul>
+</div>
+</div>
+</div>
+<div class="maincolumn">
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/fleuron/" class="card softwaresourcecode" id="fleuron" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'keywords': ['keywords_printers_ornaments', 'keywords_ecco', 'keywords_book_history', 'keywords_computer_vision', 'keywords_image_processing', 'keywords_eighteenth_century']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="fleuron/" title="Go to the overview page for this tool">
+
+            Fleuron
+
+            </a>
+</span>
+<span class="version">
+<span property="schema:version">0.9.0
+</span>
+</span></h2>
+<div class="author">
+<ul>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-184b94094baa8021" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Dirk</span>
+<span property="schema:familyName">Gorissen</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">Extracts printers' ornaments from directories of TIFF images of scanned books, using a morphological image-processing approach. Developed to build the Fleuron database of eighteenth-century printers' ornaments.</em> [<a href="fleuron/">view more</a>]
+    </div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">book-history</li>
+<li property="schema:keywords">computer-vision</li>
+<li property="schema:keywords">ECCO</li>
+<li property="schema:keywords">eighteenth-century</li>
+<li property="schema:keywords">image-processing</li>
+<li property="schema:keywords">printers-ornaments</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/BSD-3-Clause"><i class="fa fa-copyright" title="License: BSD-3-Clause"></i></a>
+<a href="https://github.com/dgorissen/fleuron/blob/master/README.md"><i class="fa fa-file" title="Readme"></i></a>
+<a href="https://doi.org/10.63744/g7ts7qb2ywy6"><i class="fa fa-quote-right" title="Reference Publication: Computer Vision and the Creation of a Database of Printers' Ornaments"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/dgorissen/fleuron" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2017-09-30</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/" class="card softwaresourcecode" id="10.1145-3771993-mlclassification-archives" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_hpc', 'keywords_dinov2', 'keywords_cultural_heritage', 'keywords_archives', 'keywords_image_classification', 'keywords_slurm', 'keywords_glam', 'keywords_computer_vision', 'keywords_fine_tuning', 'keywords_museums']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="10.1145-3771993-mlclassification-archives/" title="Go to the overview page for this tool">
+
+            MLclassification-archives
+
+            </a>
+</span>
+<span class="version">
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/karina-rodriguez" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Karina</span>
+<span property="schema:familyName">Rodriguez</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">Supplementary code for the paper "Expanding Perspectives to Improve Access to Visual Archives through Multimodal Image Enrichment". It presents a workflow for improving the discovery of large-scale visual collections within the cultural heritage domain, particularly in museums and archives. It fine-tunes the DINOv2 foundation model to classify images against an expert taxonomy (by default the Design Council's) or a user-created one, with SLURM scripts for training and classification on an HPC cluster.</em> [<a href="10.1145-3771993-mlclassification-archives/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">archives</li>
+<li property="schema:keywords">computer-vision</li>
+<li property="schema:keywords">cultural-heritage</li>
+<li property="schema:keywords">DINOv2</li>
+<li property="schema:keywords">fine-tuning</li>
+<li property="schema:keywords">GLAM</li>
+<li property="schema:keywords">HPC</li>
+<li property="schema:keywords">image-classification</li>
+<li property="schema:keywords">museums</li>
+<li property="schema:keywords">SLURM</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/Apache-2.0"><i class="fa fa-copyright" title="License: Apache License 2"></i></a>
+<a href="https://github.com/karina-rodriguez/MLclassification-archives/blob/main/README.md"><i class="fa fa-file" title="Readme"></i></a>
+<a href="https://dl.acm.org/doi/10.1145/3771993"><i class="fa fa-quote-right" title="Reference Publication: Expanding Perspectives to Improve Access to Visual Archives through Multimodal Image Enrichment"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/karina-rodriguez/MLclassification-archives" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2025-12-16</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/peripleo/" class="card softwaresourcecode" id="peripleo" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_british_library', 'keywords_ahrc', 'keywords_visualisation', 'keywords_collection', 'keywords_mapping']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="peripleo/" title="Go to the overview page for this tool">
+
+            Peripleo
+
+            </a>
+</span>
+<span class="version">
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/britishlibrary" typeof="http://schema.org/Organization">
+<i class="fa fa-users"></i> 
+                                 <span property="schema:name">British Library</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">Example configuration of Peripleo geodata mapping software, developed for the BL's "Locating a National Collection" project - fork this!</em> [<a href="peripleo/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">ahrc</li>
+<li property="schema:keywords">british library</li>
+<li property="schema:keywords">collection</li>
+<li property="schema:keywords">mapping</li>
+<li property="schema:keywords">visualisation</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/MIT"><i class="fa fa-copyright" title="License: MIT"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/britishlibrary/peripleo" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2022-04-23</span>
+</div>
+<div class="dateModified">
+        Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2026-01-02</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/" class="card softwaresourcecode" id="yStoh2" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_discovering', 'keywords_semantic_change', 'keywords_ancient_greek', 'keywords_latin', 'keywords_extracting', 'keywords_historical_linguistics', 'keywords_semantic']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="yStoh2/" title="Go to the overview page for this tool">
+
+            Semantic change analysis for lexicological studies
+
+            </a>
+</span>
+<span class="version">
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://orcid.org/0000-0002-5060-3307" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Paola</span>
+<span property="schema:familyName">Marongiu</span>
+</span>
+</li>
+<li> <span about="https://orcid.org/0000-0002-1551-7438" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Anas Fahad</span>
+<span property="schema:familyName">Khan</span>
+</span>
+</li>
+<li> <span about="https://orcid.org/0000-0003-3426-8200" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Barbara</span>
+<span property="schema:familyName">McGillivray</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">This workflow describes the stages of a research process on lexical semantic change, specifically in the field of lexicology. The type of researcher to whom this workflow is addressed is a lexicologist interested in the study of a specific semantic or lexical field. For instance, a lexicologist studying Latin might be interested in semantic lexical changes related to large-scale social and historical events, such as the advent of Christianity. Technical languages (e.g. medical, legal, mathematical lexicon) also offer various examples of lexical semantic change: a lexicologist might study how words in Latin and/or Ancient Greek medical lexicon have changed their meaning from a more general to a more specialised one. Each step of this workflow provides examples of resources for lexical semantic change research in Latin and Ancient Greek, but it can be applied to any language that has similar resources.
+
+Background. Starting with a specific semantic field and a list of words associated with it, the lexicologist needs to determine which words have changed their meaning and which new senses they have acquired or lost, or which of their meanings have undergone some type of semantic change. This type of study can be carried out by using various resources, including those already available in the Social Sciences and Humanities (SSH) Open Marketplace as well as in CLARIN-ERIC. However, these resources are currently scattered across different CLARIN Resource Families, and do not have enough visibility for people who work on lexical semantic change in different fields. This workflow aims at bringing together such resources in a coherent research process, by taking the work of a lexicologist as a use-case.</em> [<a href="yStoh2/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">ancient greek</li>
+<li property="schema:keywords">Discovering</li>
+<li property="schema:keywords">Extracting</li>
+<li property="schema:keywords">Historical Linguistics</li>
+<li property="schema:keywords">latin</li>
+<li property="schema:keywords">semantic</li>
+<li property="schema:keywords">semantic-change</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/CC-BY-4.0"><i class="fa fa-copyright" title="License: http://spdx.org/licenses/CC-BY-4.0"></i></a>
+<a href="https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.179"><i class="fa fa-quote-right" title="Reference Publication: Multilingual Workflows for Semantic Change Research"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://marketplace.sshopencloud.eu/workflow/yStoh2" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2023-10-27</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/" class="card softwaresourcecode" id="wasteback-machine" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_webpage_metrics', 'keywords_wayback_machine', 'keywords_website_analysis', 'keywords_web_archives', 'keywords_memento', 'keywords_internet_archive']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="wasteback-machine/" title="Go to the overview page for this tool">
+
+            wasteback-machine
+
+            </a>
+</span>
+<span class="version">
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://orcid.org/0009-0003-9880-5404" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">David</span>
+<span property="schema:familyName">Mahoney</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">JavaScript library for measuring archived web pages.</em> [<a href="wasteback-machine/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">internet-archive</li>
+<li property="schema:keywords">memento</li>
+<li property="schema:keywords">wayback-machine</li>
+<li property="schema:keywords">web-archives</li>
+<li property="schema:keywords">webpage-metrics</li>
+<li property="schema:keywords">website-analysis</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/Apache-2.0"><i class="fa fa-copyright" title="License: Apache License 2"></i></a>
+<a href="https://doi.org/10.1371/journal.pclm.0000767"><i class="fa fa-quote-right" title="Reference Publication: Sustainable Web Design: Policy Recommendations for Mitigating the Environmental Impact of United Nations' Websites"></i></a>
+<i class="fa fa-dollar-sign" title="Funding: EADH"></i>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/overbrowsing/wasteback-machine" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2025-09-02</span>
+</div>
+</div>
+</div>
+</div>
+ </div>

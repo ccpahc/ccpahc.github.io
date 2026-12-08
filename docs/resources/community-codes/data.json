@@ -1,0 +1,434 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/3.0",
+        "https://w3id.org/software-iodata",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types"
+    ],
+    "@graph": [
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/fleuron/",
+            "@type": "SoftwareSourceCode",
+            "author": [
+                {
+                    "@type": "Person",
+                    "familyName": "Gorissen",
+                    "givenName": "Dirk"
+                }
+            ],
+            "codeRepository": "https://github.com/dgorissen/fleuron",
+            "copyrightHolder": {
+                "@type": "Organization",
+                "name": "University of Cambridge"
+            },
+            "dateCreated": "2017-09-30",
+            "description": "Extracts printers' ornaments from directories of TIFF images of scanned books, using a morphological image-processing approach. Developed to build the Fleuron database of eighteenth-century printers' ornaments.",
+            "identifier": "fleuron",
+            "issueTracker": "https://github.com/dgorissen/fleuron/issues",
+            "keywords": [
+                "ECCO",
+                "book-history",
+                "computer-vision",
+                "eighteenth-century",
+                "image-processing",
+                "printers-ornaments"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/BSD-3-Clause",
+                "name": "BSD-3-Clause"
+            },
+            "name": "Fleuron",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/fleuron/"
+            },
+            "programmingLanguage": "Python",
+            "readme": "https://github.com/dgorissen/fleuron/blob/master/README.md",
+            "referencePublication": {
+                "@type": "ScholarlyArticle",
+                "author": [
+                    {
+                        "@type": "Person",
+                        "familyName": "Wilkinson",
+                        "givenName": "Hazel"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Briggs",
+                        "givenName": "James"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Gorissen",
+                        "givenName": "Dirk"
+                    }
+                ],
+                "datePublished": "2021-05-21",
+                "identifier": "10.63744/g7ts7qb2ywy6",
+                "name": "Computer Vision and the Creation of a Database of Printers' Ornaments",
+                "url": "https://doi.org/10.63744/g7ts7qb2ywy6"
+            },
+            "relatedLink": "https://fleuron.lib.cam.ac.uk/",
+            "runtimePlatform": "Python 2.7",
+            "softwareRequirements": [
+                "Pillow",
+                "dask",
+                "imutils",
+                "matplotlib",
+                "networkx",
+                "numpy",
+                {
+                    "name": "opencv",
+                    "version": "2.4.x"
+                },
+                "scikit-image",
+                "scipy"
+            ],
+            "version": "0.9.0"
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@id": "https://github.com/karina-rodriguez",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "University of Brighton"
+                    },
+                    "familyName": "Rodriguez",
+                    "givenName": "Karina"
+                }
+            ],
+            "codeRepository": "https://github.com/karina-rodriguez/MLclassification-archives",
+            "dateCreated": "2025-12-16",
+            "description": "Supplementary code for the paper \"Expanding Perspectives to Improve Access to Visual Archives through Multimodal Image Enrichment\". It presents a workflow for improving the discovery of large-scale visual collections within the cultural heritage domain, particularly in museums and archives. It fine-tunes the DINOv2 foundation model to classify images against an expert taxonomy (by default the Design Council's) or a user-created one, with SLURM scripts for training and classification on an HPC cluster.",
+            "identifier": "10.1145-3771993-mlclassification-archives",
+            "issueTracker": "https://github.com/karina-rodriguez/MLclassification-archives/issues",
+            "keywords": [
+                "DINOv2",
+                "GLAM",
+                "HPC",
+                "SLURM",
+                "archives",
+                "computer-vision",
+                "cultural-heritage",
+                "fine-tuning",
+                "image-classification",
+                "museums"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/Apache-2.0",
+                "name": "Apache License 2"
+            },
+            "name": "MLclassification-archives",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/"
+            },
+            "programmingLanguage": "Python",
+            "readme": "https://github.com/karina-rodriguez/MLclassification-archives/blob/main/README.md",
+            "referencePublication": {
+                "@type": "ScholarlyArticle",
+                "author": [
+                    {
+                        "@id": "https://orcid.org/0000-0002-8679-1602",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "University of Brighton"
+                        },
+                        "familyName": "Rodriguez Echavarria",
+                        "givenName": "Karina"
+                    },
+                    {
+                        "@id": "https://orcid.org/0000-0002-6716-4208",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "University of Brighton"
+                        },
+                        "familyName": "Samaroudi",
+                        "givenName": "Myrsini"
+                    }
+                ],
+                "datePublished": "2026-01-22",
+                "identifier": "10.1145/3771993",
+                "name": "Expanding Perspectives to Improve Access to Visual Archives through Multimodal Image Enrichment",
+                "url": "https://dl.acm.org/doi/10.1145/3771993"
+            },
+            "runtimePlatform": "Python 3.10",
+            "softwareRequirements": [
+                "Pillow",
+                "numpy",
+                "pandas",
+                "scikit-learn",
+                "tensorboard",
+                {
+                    "name": "torch",
+                    "version": "1.13.1"
+                },
+                "torchvision"
+            ]
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/peripleo/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode",
+            "author": [
+                {
+                    "@id": "https://github.com/britishlibrary",
+                    "@type": "Organization",
+                    "name": "British Library"
+                }
+            ],
+            "codeRepository": "https://github.com/britishlibrary/peripleo",
+            "contributor": [
+                {
+                    "@id": "https://github.com/docuracy",
+                    "@type": "Person",
+                    "familyName": "Gadd",
+                    "givenName": "Stephen"
+                },
+                {
+                    "@id": "https://github.com/rsimon",
+                    "@type": "Person",
+                    "familyName": "Simon",
+                    "givenName": "Rainer"
+                },
+                {
+                    "@id": "https://github.com/thegsi",
+                    "@type": "Person",
+                    "familyName": "Rees",
+                    "givenName": "Gethin"
+                }
+            ],
+            "dateCreated": "2022-04-23",
+            "dateModified": "2026-01-02",
+            "description": "Example configuration of Peripleo geodata mapping software, developed for the BL's \"Locating a National Collection\" project - fork this!",
+            "downloadUrl": "https://github.com/britishlibrary/peripleo/releases",
+            "identifier": "peripleo",
+            "issueTracker": "https://github.com/britishlibrary/peripleo/issues",
+            "keywords": [
+                "ahrc",
+                "british library",
+                "collection",
+                "mapping",
+                "visualisation"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/MIT",
+                "name": "MIT"
+            },
+            "name": "Peripleo",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/peripleo/"
+            }
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@id": "https://orcid.org/0000-0002-5060-3307",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
+                    },
+                    "familyName": "Marongiu",
+                    "givenName": "Paola"
+                },
+                {
+                    "@id": "https://orcid.org/0000-0002-1551-7438",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Istituto di Linguistica Computazionale, Consiglio Nazionale delle Ricerche, Pisa, Italy"
+                    },
+                    "familyName": "Khan",
+                    "givenName": "Anas Fahad"
+                },
+                {
+                    "@id": "https://orcid.org/0000-0003-3426-8200",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Department of Digital Humanities, King’s College London, London, United Kingdom"
+                    },
+                    "familyName": "McGillivray",
+                    "givenName": "Barbara"
+                }
+            ],
+            "codeRepository": "https://marketplace.sshopencloud.eu/workflow/yStoh2",
+            "dateCreated": "2023-10-27",
+            "description": "This workflow describes the stages of a research process on lexical semantic change, specifically in the field of lexicology. The type of researcher to whom this workflow is addressed is a lexicologist interested in the study of a specific semantic or lexical field. For instance, a lexicologist studying Latin might be interested in semantic lexical changes related to large-scale social and historical events, such as the advent of Christianity. Technical languages (e.g. medical, legal, mathematical lexicon) also offer various examples of lexical semantic change: a lexicologist might study how words in Latin and/or Ancient Greek medical lexicon have changed their meaning from a more general to a more specialised one. Each step of this workflow provides examples of resources for lexical semantic change research in Latin and Ancient Greek, but it can be applied to any language that has similar resources.\n\nBackground. Starting with a specific semantic field and a list of words associated with it, the lexicologist needs to determine which words have changed their meaning and which new senses they have acquired or lost, or which of their meanings have undergone some type of semantic change. This type of study can be carried out by using various resources, including those already available in the Social Sciences and Humanities (SSH) Open Marketplace as well as in CLARIN-ERIC. However, these resources are currently scattered across different CLARIN Resource Families, and do not have enough visibility for people who work on lexical semantic change in different fields. This workflow aims at bringing together such resources in a coherent research process, by taking the work of a lexicologist as a use-case.",
+            "identifier": "yStoh2",
+            "keywords": [
+                "Discovering",
+                "Extracting",
+                "Historical Linguistics",
+                "ancient greek",
+                "latin",
+                "semantic",
+                "semantic-change"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/CC-BY-4.0"
+            },
+            "name": "Semantic change analysis for lexicological studies",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/"
+            },
+            "referencePublication": {
+                "@type": "ScholarlyArticle",
+                "author": [
+                    {
+                        "@id": "https://orcid.org/0000-0002-5060-3307",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
+                        },
+                        "familyName": "Marongiu",
+                        "givenName": "Paola"
+                    },
+                    {
+                        "@id": "https://orcid.org/0000-0003-3426-8200",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "Department of Digital Humanities, King’s College London, London, United Kingdom"
+                        },
+                        "familyName": "McGillivray",
+                        "givenName": "Barbara"
+                    },
+                    {
+                        "@id": "https://orcid.org/0000-0002-1551-7438",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "Istituto di Linguistica Computazionale, Consiglio Nazionale delle Ricerche, Pisa, Italy"
+                        },
+                        "familyName": "Khan",
+                        "givenName": "Anas Fahad"
+                    }
+                ],
+                "datePublished": "2024-01-30",
+                "identifier": "10.5334/johd.179",
+                "name": "Multilingual Workflows for Semantic Change Research",
+                "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.179"
+            }
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@id": "https://orcid.org/0009-0003-9880-5404",
+                    "@type": "Person",
+                    "affiliation": [
+                        {
+                            "@type": "Organization",
+                            "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                        },
+                        {
+                            "@type": "Organization",
+                            "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
+                        }
+                    ],
+                    "familyName": "Mahoney",
+                    "givenName": "David"
+                }
+            ],
+            "codeRepository": "https://github.com/overbrowsing/wasteback-machine",
+            "dateCreated": "2025-09-02",
+            "description": "JavaScript library for measuring archived web pages.",
+            "funder": {
+                "@type": "Organization",
+                "name": "EADH"
+            },
+            "identifier": "wasteback-machine",
+            "issueTracker": "https://github.com/overbrowsing/wasteback-machine/issues",
+            "keywords": [
+                "internet-archive",
+                "memento",
+                "wayback-machine",
+                "web-archives",
+                "webpage-metrics",
+                "website-analysis"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/Apache-2.0",
+                "name": "Apache License 2"
+            },
+            "name": "wasteback-machine",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/"
+            },
+            "programmingLanguage": "JavaScript",
+            "referencePublication": {
+                "@type": "ScholarlyArticle",
+                "author": [
+                    {
+                        "@id": "https://orcid.org/0009-0003-9880-5404",
+                        "@type": "Person",
+                        "affiliation": [
+                            {
+                                "@type": "Organization",
+                                "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                            },
+                            {
+                                "@type": "Organization",
+                                "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
+                            }
+                        ],
+                        "familyName": "Mahoney",
+                        "givenName": "David"
+                    },
+                    {
+                        "@id": "https://orcid.org/0000-0001-6496-3197",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                        },
+                        "familyName": "Terras",
+                        "givenName": "Melissa"
+                    },
+                    {
+                        "@id": "https://orcid.org/0000-0002-0914-2975",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                        },
+                        "familyName": "Lee",
+                        "givenName": "John"
+                    },
+                    {
+                        "@id": "https://orcid.org/0000-0001-6835-2529",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                        },
+                        "familyName": "Zeller",
+                        "givenName": "Frauke"
+                    }
+                ],
+                "datePublished": "2025-11-11",
+                "identifier": "10.1371/journal.pclm.0000767",
+                "name": "Sustainable Web Design: Policy Recommendations for Mitigating the Environmental Impact of United Nations' Websites",
+                "url": "https://doi.org/10.1371/journal.pclm.0000767"
+            },
+            "softwareRequirements": [
+                "@tgwf/co2@^0.16.9",
+                "jsdom@^26.1.0"
+            ]
+        }
+    ]
+}

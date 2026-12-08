@@ -1,0 +1,519 @@
+@prefix codemeta: <https://codemeta.github.io/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix og: <http://ogp.me/ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sdo: <http://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix stype: <https://w3id.org/software-types#> .
+
+stype:CommandLineApplication a rdfs:Class ;
+    rdfs:label "Command-line Application" ;
+    rdfs:comment "A software application offering a command-line interface." ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+stype:DesktopApplication a rdfs:Class ;
+    rdfs:label "Desktop Application" ;
+    rdfs:comment "A software application offering a graphical user interface on the desktop." ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+stype:NotebookApplication a rdfs:Class ;
+    rdfs:label "Notebook Application" ;
+    rdfs:comment "A web application in the form of a notebook (e.g. Jupyter Notebook, R Notebook) or data story." ;
+    rdfs:subClassOf "WebApplication" .
+
+stype:ServerApplication a rdfs:Class ;
+    rdfs:label "Server Application" ;
+    rdfs:comment "A software application running as a daemon providing a service, either locally or over a network, running in the background." ;
+    rdfs:subClassOf "ServerApplication" .
+
+stype:SoftwareImage a rdfs:Class ;
+    rdfs:label "Software Image" ;
+    rdfs:comment "A software application in the form of an image (such as a container image or virtual machine image), distributes the application along with its wider dependency context." ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+stype:SoftwareLibrary a rdfs:Class ;
+    rdfs:label "Software Library" ;
+    rdfs:comment "A software application offering an Application Programming Interface (API) for developers" ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+stype:SoftwarePackage a rdfs:Class ;
+    rdfs:label "Software Package" ;
+    rdfs:comment "A software application in the form of a package for any particular package manager, distributes the application but not its wider dependency context." ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+stype:TerminalApplication a rdfs:Class ;
+    rdfs:label "Terminal Application" ;
+    rdfs:comment "A software application offering a terminal text-based user interface (e.g. ncurses)." ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+<file:///private/var/folders/g9/_jh5yv7950qdj9bhx44bc4ym0000gn/T/tmpyndpm7_5/src/consumesData> a rdf:Property ;
+    rdfs:label "Consumes Data" ;
+    rdfs:comment "The software may take the specified data as input. The target object is typically interpreted as a template describing a class of data. For example, a Dataset in NetCDF format containing precipitation and time variables (in their respective units)" .
+
+<file:///private/var/folders/g9/_jh5yv7950qdj9bhx44bc4ym0000gn/T/tmpyndpm7_5/src/producesData> a rdf:Property ;
+    rdfs:label "Produces Data" ;
+    rdfs:comment "The software may deliver the specified data as output. The target object is typically interpreted as a template describing a class of data. For example, a text document in CSV format." .
+
+sdo:MobileApplication rdfs:label "Mobile App" ;
+    rdfs:comment "A software application for mobile devices" .
+
+sdo:WebAPI rdfs:label "Web API" .
+
+sdo:WebApplication rdfs:label "Web Application" ;
+    rdfs:comment "A software application served as a service over the web with an interface for human end-users" .
+
+sdo:WebPage rdfs:label "Webpage" ;
+    rdfs:comment "A very particular page on the web" .
+
+sdo:WebSite rdfs:label "Website" ;
+    rdfs:comment "A set of related web pages" .
+
+<http://spdx.org/licenses/AGPL-3.0-only> sdo:name "GNU Affero General Public License v3" .
+
+<http://spdx.org/licenses/AGPL-3.0-or-later> sdo:name "GNU Affero General Public License v3.0 or later" .
+
+<http://spdx.org/licenses/Apache-1.1> sdo:name "Apache License" .
+
+<http://spdx.org/licenses/BSD-2-Clause> sdo:name "BSD-2-Clause" .
+
+<http://spdx.org/licenses/CC-BY-SA-4.0> sdo:name "Creative Commons Attribution Share Alike 4.0 International" .
+
+<http://spdx.org/licenses/CPAL-1.0> sdo:name "Common Public Attribution License" .
+
+<http://spdx.org/licenses/EPL-1.0> sdo:name "Eclipse Public License 1" .
+
+<http://spdx.org/licenses/EPL-2.0> sdo:name "Eclipse Public License" .
+
+<http://spdx.org/licenses/EUPL-1.1> sdo:name "European Union Public License 1.1" .
+
+<http://spdx.org/licenses/EUPL-1.2> sdo:name "European Union Public License" .
+
+<http://spdx.org/licenses/GPL-2.0-only> sdo:name "GNU General Public License v2" .
+
+<http://spdx.org/licenses/GPL-2.0-or-later> sdo:name "GNU General Public License v2.0 or later" .
+
+<http://spdx.org/licenses/GPL-3.0-only> sdo:name "GNU General Public License v3" .
+
+<http://spdx.org/licenses/GPL-3.0-or-later> sdo:name "GNU General Public License v3.0 or later" .
+
+<http://spdx.org/licenses/LGPL-2.0-only> sdo:name "GNU Lesser General Public License v2" .
+
+<http://spdx.org/licenses/LGPL-2.0-or-later> sdo:name "GNU Lesser General Public License v2 or later" .
+
+<http://spdx.org/licenses/LGPL-2.1-only> sdo:name "GNU Lesser General Public License v2.1" .
+
+<http://spdx.org/licenses/LGPL-2.1-or-later> sdo:name "GNU Lesser General Public License v2.1 or later" .
+
+<http://spdx.org/licenses/LGPL-3.0-only> sdo:name "GNU Lesser General Public License v3" .
+
+<http://spdx.org/licenses/LGPL-3.0-or-later> sdo:name "GNU Lesser General Public License v3.0 or later" .
+
+<http://spdx.org/licenses/MIT-0> sdo:name "MIT No Attribution" .
+
+<http://spdx.org/licenses/MPL-1.0> sdo:name "Mozilla Public License 1" .
+
+<http://spdx.org/licenses/MPL-1.1> sdo:name "Mozilla Public License 1.1" .
+
+<http://spdx.org/licenses/MPL-2.0> sdo:name "Mozilla Public License" .
+
+stype:executableName a rdf:Property ;
+    rdfs:label "Executable Name" ;
+    rdfs:comment "Filename of the executable for the software application." .
+
+<https://www.repostatus.org> a skos:ConceptScheme ;
+    dct:creator "Jason Antman" ;
+    dct:description "A standard to easily communicate to humans and machines the development/support and usability status of software repositories/projects." ;
+    dct:title "repostatus.org" .
+
+<https://www.repostatus.org/#abandoned> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/abandoned.svg" ;
+    skos:definition "Initial development has started, but there has not yet been a stable, usable release; the project has been abandoned and the author(s) do not intend on continuing development." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Abandoned" .
+
+<https://www.repostatus.org/#active> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/active.svg" ;
+    skos:definition "The project has reached a stable, usable state and is being actively developed." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Active" .
+
+<https://www.repostatus.org/#concept> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/concept.svg" ;
+    skos:definition "Minimal or no implementation has been done yet, or the repository is only intended to be a limited example, demo, or proof-of-concept." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Concept" .
+
+<https://www.repostatus.org/#inactive> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/inactive.svg" ;
+    skos:definition "The project has reached a stable, usable state but is no longer being actively developed; support/maintenance will be provided as time allows." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Inactive" .
+
+<https://www.repostatus.org/#moved> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/moved.svg" ;
+    skos:definition "The project has been moved to a new location, and the version at that location should be considered authoritative." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Moved" .
+
+<https://www.repostatus.org/#suspended> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/suspended.svg" ;
+    skos:definition "Initial development has started, but there has not yet been a stable, usable release; work has been stopped for the time being but the author(s) intend on resuming work." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Suspended" .
+
+<https://www.repostatus.org/#unsupported> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/unsupported.svg" ;
+    skos:definition "The project has reached a stable, usable state but the author(s) have ceased all work on it. A new maintainer may be desired." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Unsupported" .
+
+<https://www.repostatus.org/#wip> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/wip.svg" ;
+    skos:altLabel "Work in Progress" ;
+    skos:definition "Initial development is in progress, but there has not yet been a stable, usable release suitable for the public." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "WIP" .
+
+<http://spdx.org/licenses/BSD-3-Clause> sdo:name "BSD-3-Clause" .
+
+<http://spdx.org/licenses/MIT> sdo:name "MIT" .
+
+<https://github.com/britishlibrary> a sdo:Organization ;
+    sdo:name "British Library" .
+
+<https://github.com/docuracy> a sdo:Person ;
+    sdo:familyName "Gadd" ;
+    sdo:givenName "Stephen" .
+
+<https://github.com/karina-rodriguez> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/H774b1f5f5447a97a> ;
+    sdo:familyName "Rodriguez" ;
+    sdo:givenName "Karina" .
+
+<https://github.com/rsimon> a sdo:Person ;
+    sdo:familyName "Simon" ;
+    sdo:givenName "Rainer" .
+
+<https://github.com/thegsi> a sdo:Person ;
+    sdo:familyName "Rees" ;
+    sdo:givenName "Gethin" .
+
+<https://orcid.org/0000-0001-6496-3197> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-35d76bd15fa0c65c> ;
+    sdo:familyName "Terras" ;
+    sdo:givenName "Melissa" .
+
+<https://orcid.org/0000-0001-6835-2529> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-35d76bd15fa0c65c> ;
+    sdo:familyName "Zeller" ;
+    sdo:givenName "Frauke" .
+
+<https://orcid.org/0000-0002-0914-2975> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-35d76bd15fa0c65c> ;
+    sdo:familyName "Lee" ;
+    sdo:givenName "John" .
+
+<https://orcid.org/0000-0002-6716-4208> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/H774b1f5f5447a97a> ;
+    sdo:familyName "Samaroudi" ;
+    sdo:givenName "Myrsini" .
+
+<https://orcid.org/0000-0002-8679-1602> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/H774b1f5f5447a97a> ;
+    sdo:familyName "Rodriguez Echavarria" ;
+    sdo:givenName "Karina" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/> a sdo:SoftwareSourceCode ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-04c4b7457b9a425> ;
+    sdo:codeRepository "https://github.com/karina-rodriguez/MLclassification-archives" ;
+    sdo:dateCreated "2025-12-16" ;
+    sdo:description "Supplementary code for the paper \"Expanding Perspectives to Improve Access to Visual Archives through Multimodal Image Enrichment\". It presents a workflow for improving the discovery of large-scale visual collections within the cultural heritage domain, particularly in museums and archives. It fine-tunes the DINOv2 foundation model to classify images against an expert taxonomy (by default the Design Council's) or a user-created one, with SLURM scripts for training and classification on an HPC cluster." ;
+    sdo:identifier "10.1145-3771993-mlclassification-archives" ;
+    sdo:keywords "DINOv2",
+        "GLAM",
+        "HPC",
+        "SLURM",
+        "archives",
+        "computer-vision",
+        "cultural-heritage",
+        "fine-tuning",
+        "image-classification",
+        "museums" ;
+    sdo:license <http://spdx.org/licenses/Apache-2.0> ;
+    sdo:name "MLclassification-archives" ;
+    sdo:programmingLanguage "Python" ;
+    sdo:runtimePlatform "Python 3.10" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-30ab2a73254c98b4>,
+        "Pillow",
+        "numpy",
+        "pandas",
+        "scikit-learn",
+        "tensorboard",
+        "torchvision" ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/> ;
+    codemeta:issueTracker <https://github.com/karina-rodriguez/MLclassification-archives/issues> ;
+    codemeta:readme <https://github.com/karina-rodriguez/MLclassification-archives/blob/main/README.md> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/H73fe1633d05d5b66> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/fleuron/> a sdo:SoftwareSourceCode ;
+    sdo:author <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-a730f2816850a38> ;
+    sdo:codeRepository "https://github.com/dgorissen/fleuron" ;
+    sdo:copyrightHolder <https://www.ccpahc.ac.uk/resources/community-codes/stub/H7ea8c739da25c32d> ;
+    sdo:dateCreated "2017-09-30" ;
+    sdo:description "Extracts printers' ornaments from directories of TIFF images of scanned books, using a morphological image-processing approach. Developed to build the Fleuron database of eighteenth-century printers' ornaments." ;
+    sdo:identifier "fleuron" ;
+    sdo:keywords "ECCO",
+        "book-history",
+        "computer-vision",
+        "eighteenth-century",
+        "image-processing",
+        "printers-ornaments" ;
+    sdo:license <http://spdx.org/licenses/BSD-3-Clause> ;
+    sdo:name "Fleuron" ;
+    sdo:programmingLanguage "Python" ;
+    sdo:relatedLink "https://fleuron.lib.cam.ac.uk/" ;
+    sdo:runtimePlatform "Python 2.7" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/H0e73205e252338d7>,
+        "Pillow",
+        "dask",
+        "imutils",
+        "matplotlib",
+        "networkx",
+        "numpy",
+        "scikit-image",
+        "scipy" ;
+    sdo:version "0.9.0" ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/fleuron/> ;
+    codemeta:issueTracker <https://github.com/dgorissen/fleuron/issues> ;
+    codemeta:readme <https://github.com/dgorissen/fleuron/blob/master/README.md> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-1cc8bbbef2d1b185> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/peripleo/> a sdo:SoftwareSourceCode ;
+    sdo:applicationCategory "SoftwareSourceCode" ;
+    sdo:author <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-3f6d91596c192384> ;
+    sdo:codeRepository "https://github.com/britishlibrary/peripleo" ;
+    sdo:contributor <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-7420f1356ebd8cf1> ;
+    sdo:dateCreated "2022-04-23" ;
+    sdo:dateModified "2026-01-02" ;
+    sdo:description "Example configuration of Peripleo geodata mapping software, developed for the BL's \"Locating a National Collection\" project - fork this!" ;
+    sdo:downloadUrl "https://github.com/britishlibrary/peripleo/releases" ;
+    sdo:identifier "peripleo" ;
+    sdo:keywords "ahrc",
+        "british library",
+        "collection",
+        "mapping",
+        "visualisation" ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:name "Peripleo" ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/peripleo/> ;
+    codemeta:issueTracker <https://github.com/britishlibrary/peripleo/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-04c4b7457b9a425> rdf:first <https://github.com/karina-rodriguez> ;
+    rdf:rest () .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-154296533dfc5bca> rdf:first <https://orcid.org/0000-0002-1551-7438> ;
+    rdf:rest () .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-1cc8bbbef2d1b185> a sdo:ScholarlyArticle ;
+    sdo:author <https://www.ccpahc.ac.uk/resources/community-codes/stub/H06dcc24e19f53b36> ;
+    sdo:datePublished "2021-05-21" ;
+    sdo:identifier "10.63744/g7ts7qb2ywy6" ;
+    sdo:name "Computer Vision and the Creation of a Database of Printers' Ornaments" ;
+    sdo:url "https://doi.org/10.63744/g7ts7qb2ywy6" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-248f4c646630de77> rdf:first <https://github.com/thegsi> ;
+    rdf:rest () .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-30ab2a73254c98b4> sdo:name "torch" ;
+    sdo:version "1.13.1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-3364cf26e193a40c> rdf:first <https://orcid.org/0000-0001-6835-2529> ;
+    rdf:rest () .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-362aa4bc3ef6c6b5> a sdo:Organization ;
+    sdo:name "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-36d442c8105a314b> rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-184b94094baa8021> ;
+    rdf:rest () .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-3c070c7fc9322657> rdf:first <https://orcid.org/0000-0003-3426-8200> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-154296533dfc5bca> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-3e10b06905f8f7f7> a sdo:Organization ;
+    sdo:name "Istituto di Linguistica Computazionale, Consiglio Nazionale delle Ricerche, Pisa, Italy" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-3f6d91596c192384> rdf:first <https://github.com/britishlibrary> ;
+    rdf:rest () .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-3f89bb2c0c9213c2> rdf:first <https://orcid.org/0000-0002-5060-3307> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-3c070c7fc9322657> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-4888b22397f70b6d> rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/H6463209476a4d5c6> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-36d442c8105a314b> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-50888c3893d73945> a sdo:Organization ;
+    sdo:name "EADH" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-56f9cbd48c3cf37d> rdf:first <https://orcid.org/0000-0003-3426-8200> ;
+    rdf:rest () .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-5aa0845fae1c5f0e> rdf:first <https://orcid.org/0000-0002-8679-1602> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H7e4acb36fffe2869> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-5cb9cd40b8eac8b2> rdf:first <https://orcid.org/0000-0002-1551-7438> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-56f9cbd48c3cf37d> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-62e3e1d88a24bb2f> a sdo:Organization ;
+    sdo:name "Department of Digital Humanities, King’s College London, London, United Kingdom" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-698bca459dabd0f1> a sdo:Organization ;
+    sdo:name "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom " .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-7420f1356ebd8cf1> rdf:first <https://github.com/docuracy> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H6f86599e2933f581> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-a730f2816850a38> rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-184b94094baa8021> ;
+    rdf:rest () .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H06dcc24e19f53b36> rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/H350a9524540c1b1e> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-4888b22397f70b6d> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H08de4c7b0b067ff8> a sdo:ScholarlyArticle ;
+    sdo:author <https://www.ccpahc.ac.uk/resources/community-codes/stub/H29c3582ead07b13d> ;
+    sdo:datePublished "2025-11-11" ;
+    sdo:identifier "10.1371/journal.pclm.0000767" ;
+    sdo:name "Sustainable Web Design: Policy Recommendations for Mitigating the Environmental Impact of United Nations' Websites" ;
+    sdo:url "https://doi.org/10.1371/journal.pclm.0000767" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H0d02d2a1a7eae89f> rdf:first <https://orcid.org/0000-0002-0914-2975> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-3364cf26e193a40c> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H0e73205e252338d7> sdo:name "opencv" ;
+    sdo:version "2.4.x" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H1c7614bd315239e4> rdf:first <https://orcid.org/0009-0003-9880-5404> ;
+    rdf:rest () .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H29c3582ead07b13d> rdf:first <https://orcid.org/0009-0003-9880-5404> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H6c7ff2f4fcf9bc3a> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H350a9524540c1b1e> a sdo:Person ;
+    sdo:familyName "Wilkinson" ;
+    sdo:givenName "Hazel" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H443635df214a3e8d> a sdo:ScholarlyArticle ;
+    sdo:author <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-3f89bb2c0c9213c2> ;
+    sdo:datePublished "2024-01-30" ;
+    sdo:identifier "10.5334/johd.179" ;
+    sdo:name "Multilingual Workflows for Semantic Change Research" ;
+    sdo:url "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.179" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H4e735517c2582fa9> a sdo:Organization ;
+    sdo:name "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H6463209476a4d5c6> a sdo:Person ;
+    sdo:familyName "Briggs" ;
+    sdo:givenName "James" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H6c4b43f1513818b2> rdf:first <https://orcid.org/0000-0002-5060-3307> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-5cb9cd40b8eac8b2> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H6c7ff2f4fcf9bc3a> rdf:first <https://orcid.org/0000-0001-6496-3197> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H0d02d2a1a7eae89f> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H6f86599e2933f581> rdf:first <https://github.com/rsimon> ;
+    rdf:rest <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-248f4c646630de77> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H73fe1633d05d5b66> a sdo:ScholarlyArticle ;
+    sdo:author <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-5aa0845fae1c5f0e> ;
+    sdo:datePublished "2026-01-22" ;
+    sdo:identifier "10.1145/3771993" ;
+    sdo:name "Expanding Perspectives to Improve Access to Visual Archives through Multimodal Image Enrichment" ;
+    sdo:url "https://dl.acm.org/doi/10.1145/3771993" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H7e4acb36fffe2869> rdf:first <https://orcid.org/0000-0002-6716-4208> ;
+    rdf:rest () .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H7ea8c739da25c32d> a sdo:Organization ;
+    sdo:name "University of Cambridge" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/> a sdo:SoftwareSourceCode ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author <https://www.ccpahc.ac.uk/resources/community-codes/stub/H1c7614bd315239e4> ;
+    sdo:codeRepository "https://github.com/overbrowsing/wasteback-machine" ;
+    sdo:dateCreated "2025-09-02" ;
+    sdo:description "JavaScript library for measuring archived web pages." ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-50888c3893d73945> ;
+    sdo:identifier "wasteback-machine" ;
+    sdo:keywords "internet-archive",
+        "memento",
+        "wayback-machine",
+        "web-archives",
+        "webpage-metrics",
+        "website-analysis" ;
+    sdo:license <http://spdx.org/licenses/Apache-2.0> ;
+    sdo:name "wasteback-machine" ;
+    sdo:programmingLanguage "JavaScript" ;
+    sdo:softwareRequirements "@tgwf/co2@^0.16.9",
+        "jsdom@^26.1.0" ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/> ;
+    codemeta:issueTracker <https://github.com/overbrowsing/wasteback-machine/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/H08de4c7b0b067ff8> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/> a sdo:SoftwareSourceCode ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author <https://www.ccpahc.ac.uk/resources/community-codes/stub/H6c4b43f1513818b2> ;
+    sdo:codeRepository "https://marketplace.sshopencloud.eu/workflow/yStoh2" ;
+    sdo:dateCreated "2023-10-27" ;
+    sdo:description """This workflow describes the stages of a research process on lexical semantic change, specifically in the field of lexicology. The type of researcher to whom this workflow is addressed is a lexicologist interested in the study of a specific semantic or lexical field. For instance, a lexicologist studying Latin might be interested in semantic lexical changes related to large-scale social and historical events, such as the advent of Christianity. Technical languages (e.g. medical, legal, mathematical lexicon) also offer various examples of lexical semantic change: a lexicologist might study how words in Latin and/or Ancient Greek medical lexicon have changed their meaning from a more general to a more specialised one. Each step of this workflow provides examples of resources for lexical semantic change research in Latin and Ancient Greek, but it can be applied to any language that has similar resources.
+
+Background. Starting with a specific semantic field and a list of words associated with it, the lexicologist needs to determine which words have changed their meaning and which new senses they have acquired or lost, or which of their meanings have undergone some type of semantic change. This type of study can be carried out by using various resources, including those already available in the Social Sciences and Humanities (SSH) Open Marketplace as well as in CLARIN-ERIC. However, these resources are currently scattered across different CLARIN Resource Families, and do not have enough visibility for people who work on lexical semantic change in different fields. This workflow aims at bringing together such resources in a coherent research process, by taking the work of a lexicologist as a use-case.""" ;
+    sdo:identifier "yStoh2" ;
+    sdo:keywords "Discovering",
+        "Extracting",
+        "Historical Linguistics",
+        "ancient greek",
+        "latin",
+        "semantic",
+        "semantic-change" ;
+    sdo:license <http://spdx.org/licenses/CC-BY-4.0> ;
+    sdo:name "Semantic change analysis for lexicological studies" ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/H443635df214a3e8d> .
+
+<http://spdx.org/licenses/Apache-2.0> sdo:name "Apache License 2" .
+
+<https://orcid.org/0000-0002-1551-7438> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-3e10b06905f8f7f7> ;
+    sdo:familyName "Khan" ;
+    sdo:givenName "Anas Fahad" .
+
+<https://orcid.org/0000-0002-5060-3307> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/H4e735517c2582fa9> ;
+    sdo:familyName "Marongiu" ;
+    sdo:givenName "Paola" .
+
+<https://orcid.org/0000-0003-3426-8200> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-62e3e1d88a24bb2f> ;
+    sdo:familyName "McGillivray" ;
+    sdo:givenName "Barbara" .
+
+<https://orcid.org/0009-0003-9880-5404> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-362aa4bc3ef6c6b5>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/H-698bca459dabd0f1> ;
+    sdo:familyName "Mahoney" ;
+    sdo:givenName "David" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-184b94094baa8021> a sdo:Person ;
+    sdo:familyName "Gorissen" ;
+    sdo:givenName "Dirk" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H-35d76bd15fa0c65c> a sdo:Organization ;
+    sdo:name " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom " .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/H774b1f5f5447a97a> a sdo:Organization ;
+    sdo:name "University of Brighton" .
+
