@@ -31,7 +31,16 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
-          args: -nvE ./docs/resources/**/*.md ./docs/data/hpc-sites.yaml https://www.ccpahc.ac.uk/resources/sites/
+          # A browser User-Agent: some sites (e.g. www.dur.ac.uk, behind CloudFront)
+          # return 403 to lychee's default one. The live sites page is not checked
+          # because it is built from hpc-sites.yaml, which is checked directly.
+          args: >-
+            -nvE
+            --user-agent "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+            --max-retries 3 --retry-wait-time 10 --timeout 30
+            --accept 200..=299,429
+            --exclude 'github\.com/ccpahc/ccpahc\.github\.io/edit/'
+            ./docs/resources/**/*.md ./docs/data/hpc-sites.yaml
           fail: false
 
       - name: Set Link Checker Report Title in Environment
