@@ -31,7 +31,16 @@ jobs:
         id: lychee
         uses: lycheeverse/lychee-action@v2
         with:
-          args: -nvE ./docs/resources/**/*.md ./docs/data/hpc-sites.yaml https://www.ccpahc.ac.uk/resources/sites/
+          # A browser User-Agent: some sites (e.g. www.dur.ac.uk, behind CloudFront)
+          # return 403 to lychee's default one. The live sites page is not checked
+          # because it is built from hpc-sites.yaml, which is checked directly.
+          args: >-
+            -nvE
+            --user-agent "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+            --max-retries 3 --retry-wait-time 10 --timeout 30
+            --accept 200..=299,429
+            --exclude 'github\.com/ccpahc/ccpahc\.github\.io/edit/'
+            ./docs/resources/**/*.md ./docs/data/hpc-sites.yaml
           fail: false
 
       - name: Set Link Checker Report Title in Environment
@@ -39,10 +48,30 @@ jobs:
         run: |
           echo "title=Link Checker Report - $(date +'%Y-%m-%d')" >> $GITHUB_ENV
 
-      - name: Create Issue
+      # Reuse one open report issue rather than opening a new one each week
+      - name: Find Open Link Checker Report
+        id: existing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
+            --label "automated issue" --search "Link Checker Report in:title" \
+            --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      - name: Create or Update Issue
         if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v5
         with:
           title: ${{ env.title }}
           content-filepath: ./lychee/out.md
           labels: report, automated issue
+          issue-number: ${{ steps.existing.outputs.number }}
+
+      - name: Close Issue When All Links Pass
+        if: steps.lychee.outputs.exit_code == 0 && steps.existing.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue close "${{ steps.existing.outputs.number }}" --repo "$GITHUB_REPOSITORY" \
+            --comment "All links passed on $(date +'%Y-%m-%d')."

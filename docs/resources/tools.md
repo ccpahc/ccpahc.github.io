@@ -8,7 +8,7 @@
 
     We provide a brief guide to some of the most important routes to access compute that UK-based AHC researchers and innovators can use **today**.
 
-    [:octicons-arrow-right-24: To the tool](../routes-to-access-compute)
+    [:octicons-arrow-right-24: To the tool](routes-to-access-compute.md)
 
 -   :material-home-search:{ .lg .middle } __UK HPC User Documentation Sites__
 
@@ -16,7 +16,7 @@
 
     Looking for a compute infrastructure in the UK but don't know where to start? CCP-AHC has developed a searchable index of the docs sites for many of the major institutional providers of HPC. 
 
-    [:octicons-arrow-right-24: To the tool](../sites)
+    [:octicons-arrow-right-24: To the tool](sites.md)
 </div>
 
 ## Software Quality
@@ -54,7 +54,7 @@ In the end, their outputs are based on assumptions which may or may not hold in 
 
     ---
 
-    What's the carbon footprint of your computations? Produced by the [Green Algorithms research project](https://www.green-algorithms.org/about/).
+    What's the carbon footprint of your computations? Produced by the [Green Algorithms research project](https://www.green-algorithms.org/).
 
     [:octicons-arrow-right-24: To the tool (external)](https://calculator.green-algorithms.org/)
 </div>
