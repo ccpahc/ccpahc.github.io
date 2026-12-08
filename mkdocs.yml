@@ -55,6 +55,7 @@ extra_css:
   - stylesheets/font.css
   - stylesheets/header.css
   - stylesheets/gcse.css
+  - stylesheets/community-codes.css
 
 extra:
   analytics:
