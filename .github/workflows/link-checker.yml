@@ -48,10 +48,30 @@ jobs:
         run: |
           echo "title=Link Checker Report - $(date +'%Y-%m-%d')" >> $GITHUB_ENV
 
-      - name: Create Issue
+      # Reuse one open report issue rather than opening a new one each week
+      - name: Find Open Link Checker Report
+        id: existing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
+            --label "automated issue" --search "Link Checker Report in:title" \
+            --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      - name: Create or Update Issue
         if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v5
         with:
           title: ${{ env.title }}
           content-filepath: ./lychee/out.md
           labels: report, automated issue
+          issue-number: ${{ steps.existing.outputs.number }}
+
+      - name: Close Issue When All Links Pass
+        if: steps.lychee.outputs.exit_code == 0 && steps.existing.outputs.number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue close "${{ steps.existing.outputs.number }}" --repo "$GITHUB_REPOSITORY" \
+            --comment "All links passed on $(date +'%Y-%m-%d')."
