@@ -1,0 +1,168 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/3.0",
+        "https://w3id.org/software-iodata",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/WISE/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@type": "Person",
+            "familyName": "Sridhar",
+            "givenName": "Prasanna"
+        },
+        {
+            "@type": "Person",
+            "familyName": "Lee",
+            "givenName": "Horace"
+        },
+        {
+            "@type": "Person",
+            "familyName": "Pinto",
+            "givenName": "David M. S."
+        },
+        {
+            "@type": "Person",
+            "familyName": "Zisserman",
+            "givenName": "Andrew"
+        },
+        {
+            "@type": "Person",
+            "familyName": "Dutta",
+            "givenName": "Abhishek"
+        }
+    ],
+    "codeRepository": "https://gitlab.com/vgg/wise/wise",
+    "contIntegration": {
+        "@id": "https://gitlab.com/vgg/wise/wise/-/blob/main/.gitlab-ci.yml"
+    },
+    "continuousIntegration": {
+        "@id": "https://gitlab.com/vgg/wise/wise/-/blob/main/.gitlab-ci.yml"
+    },
+    "dateModified": "2025-02-04",
+    "datePublished": "2023-03-16",
+    "description": "  \n    \n    \n    WISE is a search engine for images, videos, and audio powered by multimodal AI, allowing you to quickly and easily search through large collections of audiovisual media. You can search using natural language, an uploaded image/audio file, or a combination of these modalities. Use WISE locally on your own collections of images/videos.\n  \n  \n    For more details, visit\n    \n      https://www.robots.ox.ac.uk/~vgg/software/wise/ \n",
+    "downloadUrl": "https://gitlab.com/vgg/wise/wise/-/branches",
+    "funder": {
+        "@type": "Organization",
+        "name": "UKRI"
+    },
+    "funding": "EP/T028572/1",
+    "identifier": "WISE",
+    "issueTracker": "https://gitlab.com/vgg/wise/wise/issues",
+    "license": {
+        "@id": "http://spdx.org/licenses/Apache-2.0",
+        "name": "Apache License 2"
+    },
+    "name": "WISE",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/WISE/"
+    },
+    "programmingLanguage": "Python 3",
+    "referencePublication": {
+        "@type": "ScholarlyArticle",
+        "author": [
+            {
+                "@type": "Person",
+                "familyName": "Sridhar",
+                "givenName": "Prasanna"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Lee",
+                "givenName": "Horace"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Pinto",
+                "givenName": "David M. S."
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zisserman",
+                "givenName": "Andrew"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Dutta",
+                "givenName": "Abhishek"
+            }
+        ],
+        "datePublished": "2026-02-13",
+        "identifier": "doi.org/10.48550/arXiv.2602.12819",
+        "name": "WISE: A Multimodal Search Engine for Visual Scenes, Audio, Objects, Faces, Speech, and Metadata",
+        "url": "https://arxiv.org/abs/2602.12819"
+    },
+    "releaseNotes": "Features:\n- WISE CLI can now handle images. WISE projects can now contain image, videos and audios\n- WISE UI can display and search on images, videos and audio tracks in videos\n- Internal search for images (searching using an exemplar from the collection) is now supported in WISE UI\n\nBreaking changes:\n- The `--media-dir` CLI option in the `extract-features.py` script has been changed to a positional argument (in commit [a25a3346](https://gitlab.com/vgg/wise/wise/-/commit/a25a334629b45baff4d2b7f38395a9f50e14f5b3#623f8fb595224a6e9444fc31a15befd0d8fe9776_45_137)). This means instead of running the script like this:\n\n  ```python extract-features.py --media-dir /path/to/media/dir --project-dir /path/to/project/dir```\n  \n  Users should instead run the script like this (passing the media dir directly, without the `--media-dir`):\n\n  ```python extract-features.py /path/to/media/dir --project-dir /path/to/project/dir```\n\n- Internal metadata database change:\n\n  Previously, the format column of the media table in the internal metadata database was used to store the codec (e.g. h264 or opus) of each video file. From commit f54d3575 onwards, the format column is now used store the actual file format of each media file (e.g. mp4) based on its MIME type, rather than the media codec. For now, this probably won't cause any breaking changes, but it should be noted that future releases of WISE might not work with older projects (where the internal metadata database has saved the codec rather than file format of each media file).\n\nMiscellaneous:\n- Add Colab notebook\n- Docker - Dockerfile, Docker Compose Files, Multi arch Gitlab CI builds and Usage docs added. See [docs/Docker.md](https://gitlab.com/vgg/wise/wise/-/blob/wise-2.1.0/docs/Docker.md)\n- Various bug fixes",
+    "softwareRequirements": [
+        "accelerate  # used by some HuggingFace models",
+        "blas",
+        {
+            "name": "conda-forge::ffmpeg",
+            "version": "6,<7"
+        },
+        {
+            "name": "faiss-cpu",
+            "version": ">=1.7.4"
+        },
+        "fastapi[all]",
+        "filetype",
+        "huggingface_hub",
+        "insightface",
+        "libmagic",
+        {
+            "name": "msclap",
+            "version": ">=1.3.4  # 1.3.4 dropped incompatible req on torchvision see #133"
+        },
+        "numpy",
+        "onnxruntime-gpu  # undeclared dependency of insightface",
+        {
+            "name": "open-clip-torch",
+            "version": ">=2.24.0  # 2.24.0 added the SigLIP models"
+        },
+        {
+            "name": "pip",
+            "version": "24"
+        },
+        {
+            "name": "pydantic",
+            "version": ">2  # we only support 2+ syntax"
+        },
+        "pydantic-settings",
+        "python-magic",
+        {
+            "name": "pytorch::faiss-cpu",
+            "version": "1.7.4"
+        },
+        {
+            "name": "sqlalchemy",
+            "version": ">=2.0.42  # values statement support"
+        },
+        "sqlite",
+        {
+            "name": "torch",
+            "version": ">=2.2.2,<2.9"
+        },
+        {
+            "name": "torchaudio",
+            "version": ">=2.2.2,<2.9"
+        },
+        {
+            "name": "torchvision",
+            "version": ">=0.17.2,<0.24"
+        },
+        "tqdm",
+        {
+            "name": "transformers[sentencepiece]",
+            "version": ">=4.44.0"
+        },
+        "tritonclient[all]",
+        "typer",
+        "webvtt-py"
+    ],
+    "version": "wise-2.1.0"
+}

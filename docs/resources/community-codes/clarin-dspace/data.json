@@ -1,0 +1,549 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/3.0",
+        "https://w3id.org/software-iodata",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode",
+    "author": [
+        {
+            "@id": "https://github.com/ufal",
+            "@type": "Organization",
+            "name": "Institute of Formal and Applied Linguistics, Charles University"
+        }
+    ],
+    "codeRepository": "https://github.com/ufal/clarin-dspace",
+    "contIntegration": {
+        "@id": "https://github.com/ufal/clarin-dspace/actions"
+    },
+    "continuousIntegration": {
+        "@id": "https://github.com/ufal/clarin-dspace/actions"
+    },
+    "dateCreated": "2015-04-03",
+    "dateModified": "2026-02-10",
+    "datePublished": "2015-05-20",
+    "description": "clarin-dspace digital repository based on DSpace and LINDAT/CLARIN DSpace",
+    "downloadUrl": "https://github.com/ufal/clarin-dspace/releases",
+    "identifier": "clarin-dspace",
+    "issueTracker": "https://github.com/ufal/clarin-dspace/issues",
+    "keywords": [
+        "backend",
+        "digital asset management",
+        "dspace",
+        "open-source"
+    ],
+    "license": {
+        "@id": "http://spdx.org/licenses/BSD-3-Clause",
+        "name": "BSD-3-Clause"
+    },
+    "name": "clarin-dspace",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/"
+    },
+    "programmingLanguage": "Java",
+    "releaseNotes": "## [WIP] Steps to upgrade existing installations\n\ndspace-angular:\ngit pull (new docker compose files and default bind mounts)\nmodify FE_CMD (if set; start:dev needs -dev image); the images are now from Dockerfile.dist and it's now just dspace-ui.json not docker/dspace-ui.json\n\n\nto fix backend permissions on docker host:\ndocker inspect $(docker compose -p lindatrepo ps -q dspace) | jq -r '.[] | .Mounts[] | .Source' | while read -r line; do sudo test -d \"$line\" && echo \"$line\"; done | xargs -I {dir} sudo chown -c -R 1100:1100 {dir}\n\n\n/dspace/bin/dspace database migrate ignored\n\n## [WIP] random\n\nUpdated the ports to which postgres binds inside the container. No longer need to specify them when entering psql\n```\ndocker compose -p proj_name exec dspacedb psql --username=dspace\n```\n\n## [WIP] new config\n| Property Name | Default Value | Description |\n| :--- | :--- | :--- |\n| `assetstore.s3.enabled` | | |\n| `bulkedit.export.max.items` | `500` | Limits the number of items that can be exported via metadata export scripts. |\n| `clarin.token.encryption.secret` | | |\n| `clarin.token.max.expiration.time.in.days` | | |\n| `config.admin.updateable.files` | `empty / item-submission.xml` | Defines configuration files updatable via the Admin API. |\n| `curate.checklinks.max-redirect` | `0` | Sets the maximum number of redirects allowed for the link checker curation task. |\n| `curate.checklist.ignore` | | |\n| `discovery.index.item.submitter.enabled` | `false` | Controls whether submitter information is indexed in the search core. |\n| `dspace.dir` | | |\n| `dspace.name` | | |\n| `dspace.server.ssr.url` | `${dspace.server.url}` | Backend URL used by the frontend during Server-Side Rendering (SSR). |\n| `dspace.server.url` | | |\n| `dspace.ui.url` | | |\n| `handle.canonical.prefix` | | |\n| `http.proxy.host` | | |\n| `http.proxy.hosts-to-ignore` | `127.0.0.1, localhost` | List of hosts to ignore when connecting via a proxy. |\n| `http.proxy.port` | | |\n| `item.view.total.downloads.enabled` | `false` | Controls whether to show total download counts for items. |\n| `lr.pid.service.pass` | | |\n| `lr.pid.service.url` | | |\n| `lr.pid.service.user` | | |\n| `lr.statistics.api.auth.token` | `empty` | Authentication token for the statistics API. |\n| `lr.statistics.api.cached.url` |  | Cached URL for statistics. |\n| `lr.statistics.api.mode` | | |\n| `lr.statistics.api.site_id` | `5` | Site ID for the statistics provider. |\n| `lr.statistics.api.url` |  | URL for the Matomo/Statistics API. |\n| `lr.statistics.keep.reports` | | |\n| `lr.statistics.report.path` | `${dspace.dir}/matomo_reports` | Local path to store Matomo reports. |\n| `management.health.seo.enabled` | `false` | Disables the SEO health indicator for tests. |\n| `oai.harvester.acceptedHandleServer` | | |\n| `oai.harvester.rejectedHandlePrefix` | | |\n| `orcid.revoke-url` | `${orcid.domain-url}/oauth/revoke` | URL to revoke ORCID access. |\n| `Plugin Named: EmbargoInfoCheck` | `Embargo check` | Registers a health check for embargo status. |\n| `Plugin Named: ItemHandleChecker` | `checkhandles` | Registers a curation task to check item handles. |\n| `Plugin Named: ItemMetadataQAChecker` | `metadataqa` | Registers a curation task for metadata quality assurance. |\n| `rest.cors.allowed-origins` | | |\n| `s3.download.direct.enabled` | | |\n| `script.solr-database-resync.batch-size` | | |\n| `textextractor.max-array` | `1000000` | Maximum record buffer size for text extraction. (Defaulted to 1,000,000) |\n| `textextractor.max-chars` | | |\n| `user.registration` | `true` | Enables user registration for tests. |\n| `versioning.submitterCanCreateNewVersion` | `true` | Allows submitters to create new versions of items. |\n| `versioning.unarchive.previous.version` | `false` | Keeps previous item versions archived instead of unarchiving them. |\n| `webui.content_disposition_format` | | |\n| `webui.submit.upload.required` | `false` | Allows submitters to skip the file upload step. |\n| `websvc.opensearch.max_num_of_items_per_request` | `100` | Limits the number of items returned per OpenSearch request. |\n| `workflow.reviewer.file-edit` | | |\n\n## [WIP] What's Changed\n* Issue #1150 matomo reports by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1214\n* issue 1233: requiredmetadata curation task - fix NPE + few other issues by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1245\n* Add comprehensive copilot instructions for CLARIN-DSpace repository by @Copilot in https://github.com/ufal/clarin-dspace/pull/1255\n* Issue #1250 by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1251\n* Issue 1253: clarin-dspace will not unarchive previous item version, when new item version is created by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1258\n* fixes issue ufal/dspace#1267 by @kosarko in https://github.com/ufal/clarin-dspace/pull/1268\n* Fixing RequiredMetadataIT by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1273\n* Issue #1217 epic handles by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1221\n* Issue #1259 - Personal Access Tokens by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1260\n* Issue #1269 - Curation task for checking handles by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1274\n* fixed ItemHandleCheckerIT test by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1277\n* Issue 1217: EPIC Handle API fix: add links to search response by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1283\n* Fixed ResourcePolicyRestRepositoryIT test failing after clock was switched to winter time by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1289\n* Issue #1072 file previews by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1287\n* Issue-1084: allow existing users to use name/password authentication by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1288\n* Issue 1295: Allow to submit item with only metadata - with no need to set Clarin License by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1302\n* Show the (user provided) bitstream description by @kosarko in https://github.com/ufal/clarin-dspace/pull/1306\n* Issue 1266: dc.date.available and dc.relation.replaces metadata not cleared properly by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1307\n* Port ItemMetadataQAChecker curation task from v5 to v7 by @Copilot in https://github.com/ufal/clarin-dspace/pull/1312\n* Issue 1313: fixed error when file preview is not generated for bitstream with store_number = 77 by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1318\n* Issue 1315: Store file preview to database when file preview is created on Item Page load. by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1316\n* Issue 1319: do not copy dc.identifier.doi metadata when new item version is created by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1320\n* dataquest-dev/dtq-dev -> lindat sync by @kosarko in https://github.com/ufal/clarin-dspace/pull/1282\n\n## New Contributors\n* @Copilot made their first contribution in https://github.com/ufal/clarin-dspace/pull/1255\n\n**Full Changelog**: https://github.com/ufal/clarin-dspace/compare/sync-lindat-2025.07.16502729677...2026.1-rc1",
+    "runtimePlatform": "JVM",
+    "softwareRequirements": [
+        {
+            "name": "additions",
+            "version": "7.6.5"
+        },
+        {
+            "name": "annotations",
+            "version": "3.0.1u2"
+        },
+        {
+            "name": "ant",
+            "version": "1.10.15"
+        },
+        {
+            "name": "apache-jena-libs",
+            "version": "${jena.version}"
+        },
+        {
+            "name": "apache-mime4j-core",
+            "version": "0.8.12"
+        },
+        {
+            "name": "asm",
+            "version": "8.0.1"
+        },
+        {
+            "name": "bcpkix-jdk18on",
+            "version": "${bouncycastle.version}"
+        },
+        {
+            "name": "bcprov-jdk18on",
+            "version": "${bouncycastle.version}"
+        },
+        {
+            "name": "bcutil-jdk18on",
+            "version": "${bouncycastle.version}"
+        },
+        {
+            "name": "cache-api",
+            "version": "${jcache-version}"
+        },
+        {
+            "name": "classmate",
+            "version": "1.7.0"
+        },
+        {
+            "name": "cnri-servlet-container",
+            "version": "3.1.0"
+        },
+        {
+            "name": "commons-beanutils",
+            "version": "1.11.0"
+        },
+        {
+            "name": "commons-cli",
+            "version": "1.9.0"
+        },
+        {
+            "name": "commons-codec",
+            "version": "1.18.0"
+        },
+        {
+            "name": "commons-collections4",
+            "version": "4.5.0"
+        },
+        {
+            "name": "commons-compress",
+            "version": "1.27.1"
+        },
+        {
+            "name": "commons-configuration2",
+            "version": "2.12.0"
+        },
+        {
+            "name": "commons-dbcp2",
+            "version": "2.13.0"
+        },
+        {
+            "name": "commons-io",
+            "version": "2.19.0"
+        },
+        {
+            "name": "commons-lang3",
+            "version": "3.17.0"
+        },
+        {
+            "name": "commons-logging",
+            "version": "1.3.5"
+        },
+        {
+            "name": "commons-pool2",
+            "version": "2.12.1"
+        },
+        {
+            "name": "commons-text",
+            "version": "1.13.1"
+        },
+        {
+            "name": "commons-validator",
+            "version": "1.9.0"
+        },
+        {
+            "name": "dspace-api-lang",
+            "version": "[7.0.0,8.0.0)"
+        },
+        {
+            "name": "dspace-iiif",
+            "version": "7.6.5"
+        },
+        {
+            "name": "dspace-oai",
+            "version": "7.6.5"
+        },
+        {
+            "name": "dspace-rdf",
+            "version": "7.6.5"
+        },
+        {
+            "name": "dspace-server-webapp",
+            "version": "7.6.5"
+        },
+        {
+            "name": "dspace-services",
+            "version": "7.6.5"
+        },
+        {
+            "name": "dspace-sword",
+            "version": "7.6.5"
+        },
+        {
+            "name": "dspace-swordv2",
+            "version": "7.6.5"
+        },
+        {
+            "name": "error_prone_core",
+            "version": "${errorprone.version}"
+        },
+        {
+            "name": "fontbox",
+            "version": "${pdfbox-version}"
+        },
+        {
+            "name": "google-api-client",
+            "version": "1.35.2"
+        },
+        {
+            "name": "google-api-services-analytics",
+            "version": "v3-rev145-1.23.0"
+        },
+        {
+            "name": "google-http-client",
+            "version": "1.47.0"
+        },
+        {
+            "name": "google-http-client-gson",
+            "version": "1.47.0"
+        },
+        {
+            "name": "google-http-client-jackson2",
+            "version": "1.47.0"
+        },
+        {
+            "name": "google-oauth-client",
+            "version": "1.39.0"
+        },
+        {
+            "name": "grpc-context",
+            "version": "1.73.0"
+        },
+        {
+            "name": "guava",
+            "version": "32.1.3-jre"
+        },
+        {
+            "name": "h2",
+            "version": "2.3.232"
+        },
+        {
+            "name": "hamcrest",
+            "version": "2.2"
+        },
+        {
+            "name": "hamcrest-core",
+            "version": "2.2"
+        },
+        {
+            "name": "handle",
+            "version": "9.3.2"
+        },
+        {
+            "name": "hibernate-core",
+            "version": "${hibernate.version}"
+        },
+        {
+            "name": "hibernate-jcache",
+            "version": "${hibernate.version}"
+        },
+        {
+            "name": "hibernate-jpamodelgen",
+            "version": "${hibernate.version}"
+        },
+        {
+            "name": "hibernate-validator",
+            "version": "${hibernate-validator.version}"
+        },
+        {
+            "name": "http2-common",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "http2-server",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "httpclient",
+            "version": "4.5.14"
+        },
+        {
+            "name": "httpcore",
+            "version": "4.4.16"
+        },
+        {
+            "name": "httpmime",
+            "version": "4.5.14"
+        },
+        {
+            "name": "icu4j",
+            "version": "62.2"
+        },
+        {
+            "name": "jackcess",
+            "version": "4.0.8"
+        },
+        {
+            "name": "jackson-annotations",
+            "version": "${jackson.version}"
+        },
+        {
+            "name": "jackson-core",
+            "version": "${jackson.version}"
+        },
+        {
+            "name": "jackson-databind",
+            "version": "${jackson-databind.version}"
+        },
+        {
+            "name": "javax.annotation-api",
+            "version": "${javax-annotation.version}"
+        },
+        {
+            "name": "javax.mail",
+            "version": "1.6.2"
+        },
+        {
+            "name": "javax.servlet-api",
+            "version": "3.1.0"
+        },
+        {
+            "name": "jaxb-api",
+            "version": "${jaxb-api.version}"
+        },
+        {
+            "name": "jaxb-runtime",
+            "version": "${jaxb-runtime.version}"
+        },
+        {
+            "name": "jaxen",
+            "version": "2.0.0"
+        },
+        {
+            "name": "jboss-logging",
+            "version": "3.6.1.Final"
+        },
+        {
+            "name": "jcl-over-slf4j",
+            "version": "${slf4j.version}"
+        },
+        {
+            "name": "jdom2",
+            "version": "2.0.6.1"
+        },
+        {
+            "name": "jetty-alpn-java-server",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "jetty-deploy",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "jetty-http",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "jetty-io",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "jetty-server",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "jetty-servlet",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "jetty-servlets",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "jetty-util",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "jetty-webapp",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "jetty-xml",
+            "version": "${jetty.version}"
+        },
+        {
+            "name": "joda-time",
+            "version": "2.14.0"
+        },
+        {
+            "name": "json-path",
+            "version": "${json-path.version}"
+        },
+        {
+            "name": "json-path-assert",
+            "version": "${json-path.version}"
+        },
+        {
+            "name": "json-smart",
+            "version": "2.5.2"
+        },
+        {
+            "name": "jsr305",
+            "version": "3.0.2"
+        },
+        {
+            "name": "junit",
+            "version": "4.13.2"
+        },
+        {
+            "name": "log4j-1.2-api",
+            "version": "${log4j.version}"
+        },
+        {
+            "name": "log4j-api",
+            "version": "${log4j.version}"
+        },
+        {
+            "name": "log4j-core",
+            "version": "${log4j.version}"
+        },
+        {
+            "name": "log4j-over-slf4j",
+            "version": "${slf4j.version}"
+        },
+        {
+            "name": "lucene-analyzers-icu",
+            "version": "${solr.client.version}"
+        },
+        {
+            "name": "lucene-analyzers-smartcn",
+            "version": "${solr.client.version}"
+        },
+        {
+            "name": "lucene-analyzers-stempel",
+            "version": "${solr.client.version}"
+        },
+        {
+            "name": "lucene-core",
+            "version": "${solr.client.version}"
+        },
+        {
+            "name": "mets",
+            "version": "1.5.2"
+        },
+        {
+            "name": "mockito-inline",
+            "version": "3.12.4"
+        },
+        {
+            "name": "mockwebserver",
+            "version": "4.12.0"
+        },
+        {
+            "name": "oclc-harvester2",
+            "version": "1.0.0"
+        },
+        {
+            "name": "pdfbox",
+            "version": "${pdfbox-version}"
+        },
+        {
+            "name": "postgresql",
+            "version": "${postgresql.driver.version}"
+        },
+        {
+            "name": "rome",
+            "version": "${rome.version}"
+        },
+        {
+            "name": "rome-modules",
+            "version": "${rome.version}"
+        },
+        {
+            "name": "rome-utils",
+            "version": "${rome.version}"
+        },
+        {
+            "name": "slf4j-api",
+            "version": "${slf4j.version}"
+        },
+        {
+            "name": "slf4j-jdk14",
+            "version": "${slf4j.version}"
+        },
+        {
+            "name": "solr-solrj",
+            "version": "${solr.client.version}"
+        },
+        {
+            "name": "spring-aop",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "spring-beans",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "spring-boot-starter-test",
+            "version": "${spring-boot.version}"
+        },
+        {
+            "name": "spring-context",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "spring-context-support",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "spring-core",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "spring-expression",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "spring-jdbc",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "spring-orm",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "spring-test",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "spring-tx",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "spring-web",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "spring-webmvc",
+            "version": "${spring.version}"
+        },
+        {
+            "name": "tika-core",
+            "version": "${tika.version}"
+        },
+        {
+            "name": "tika-parsers-standard-package",
+            "version": "${tika.version}"
+        },
+        {
+            "name": "xercesImpl",
+            "version": "2.12.2"
+        },
+        {
+            "name": "xml-apis",
+            "version": "1.4.01"
+        },
+        {
+            "name": "xom",
+            "version": "1.3.9"
+        }
+    ],
+    "version": "2026.1-rc1"
+}

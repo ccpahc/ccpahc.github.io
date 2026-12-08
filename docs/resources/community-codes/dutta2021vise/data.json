@@ -1,0 +1,85 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/3.0",
+        "https://w3id.org/software-iodata",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Visual Geometry Group, University of Oxford"
+            },
+            "familyName": "Dutta",
+            "givenName": "Abhishek"
+        },
+        {
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Visual Geometry Group, University of Oxford"
+            },
+            "familyName": "Arandjelović",
+            "givenName": "Relja"
+        },
+        {
+            "@type": "Role",
+            "roleName": "Investigation"
+        },
+        {
+            "@type": "Role",
+            "roleName": "Conceptualization"
+        },
+        {
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Visual Geometry Group, University of Oxford"
+            },
+            "familyName": "Zisserman",
+            "givenName": "Andrew"
+        },
+        {
+            "@type": "Role",
+            "roleName": "Supervision"
+        }
+    ],
+    "codeRepository": "https://gitlab.com/vgg/vise",
+    "contIntegration": {
+        "@id": "https://gitlab.com/vgg/vise/-/blob/master/.gitlab-ci.yml"
+    },
+    "continuousIntegration": {
+        "@id": "https://gitlab.com/vgg/vise/-/blob/master/.gitlab-ci.yml"
+    },
+    "datePublished": "2021-06-14",
+    "description": "See [doc/Compiling-VISE.md](doc/Compiling-VISE.md) for instructions on\ncompiling the VISE source code in Windows, Linux and MacOS\nplatforms. A [Docker\nimage](doc/Compiling-VISE.md#building-vise-using-docker) of VISE can\nalso be build using the provided [Dockerfile](Dockerfile). For testing\nVISE source code and assessing its image retrieval performance, see\n[doc/Testing-VISE.md](doc/Testing-VISE.md). The VISE HTTP server REST\nAPI specification are described in\n[doc/HTTP-REST-API.md](doc/HTTP-REST-API.md).\n \n",
+    "downloadUrl": "https://gitlab.com/vgg/vise/-/branches",
+    "funder": {
+        "@type": "Organization",
+        "name": "UKRI, EPSRC"
+    },
+    "funding": "EP/T028572/1, EP/M013774/1",
+    "identifier": "dutta2021vise",
+    "issueTracker": "https://gitlab.com/vgg/vise//issues",
+    "keywords": [
+        "image search",
+        "visual search engine"
+    ],
+    "license": {
+        "@id": "https://gitlab.com/vgg/vise/-/blob/master/LICENSE.txt"
+    },
+    "name": "VISE",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/"
+    },
+    "programmingLanguage": "C++",
+    "releaseNotes": "## [2.0.1] - July 12, 2022\n  * fixed multiple bugs that were causing server crash\n    - handle requests for empty image asset names (e.g. GET image or GET image/)\n    - registration process of im1 and im2 transforms im2 to the im1 coordinate space, this transformation was wrongly using the size of im2 as target size when it should be using size of im1 as the target size, this crashed the server when crop bounding box fell beyond image size\n    - show error message when uploaded image exceeds size limit; removed debug messages\n    - show messages when external search returns no result\n    - thread queue now wais for all threads instead of waiting for only N-1 threads\n  * improved documentation\n    - doc/HTTP-REST-API.md :\n      - POST _search_using_features requires image features to be sent as request body\n      - added doc about performing external image search using HTTP REST API (thank you RKD team for the question)\n    - doc/Users-of-VISE.md : lists research projects and commercial products that use VISE\n    - doc/Visual-Vocabulary.md : added details about generic visual vocabulary that ships with VISE\n    - doc/FAQ.md :\n      - use hamm64 generic visual vocabulary as hamm32 slows search on large datasets; added link to generic visual vocabulary page\n      - added details about using VISE in Windows server.\n      - define the metadata fields that gets shown in the user interface\n    - doc/Testing-VISE.md : added doc for VISE tests\n    - doc/User-Guide.md : added User Guide\n  * improved build script\n    - install libjpeg and libpng libraries which are required by ImageMagick (thank you @mchesterkadwell)\n  * user uploaded images are resized before performing \"upload and search\"\n  * fixed \"undefined\" region for image search using full image\n  * rectified errors pointed by static analysis (cppcheck)\n    - close files before premature return\n    - typo in variable name\n  * removed leading space character in each line of conf.txt file entries in User-Guide (thank you leander-de-graaf)\n  * fixed Windows CI/CD build by adding double quotation to msbuild command parameter\n  * set visualization must show original image (not thumbnail) as region dimensions are only correct in original image space\n  * turn on HTTP request logging only in debug builds\n  * added visual grouping feature (available only through vise-cli command)\n  * fixed indexing time message to properly show hour field > 99\n  * fixed typo in project CSS display:flex (thank you @mchesterkadwell)\n  * improved some user interface elements based on feedback from users",
+    "url": "https://www.robots.ox.ac.uk/~vgg/software/vise/",
+    "version": "vise-2.0.1"
+}

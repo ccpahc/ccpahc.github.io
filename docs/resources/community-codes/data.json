@@ -8,6 +8,111 @@
     ],
     "@graph": [
         {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@id": "https://github.com/CloudCompare",
+                    "@type": "Organization",
+                    "name": "Cloud Compare"
+                }
+            ],
+            "codeRepository": "https://github.com/CloudCompare/CloudCompare",
+            "contIntegration": {
+                "@id": "https://raw.githubusercontent.com/CloudCompare/CloudCompare/master/.github/workflows/source-release.yml"
+            },
+            "continuousIntegration": {
+                "@id": "https://raw.githubusercontent.com/CloudCompare/CloudCompare/master/.github/workflows/source-release.yml"
+            },
+            "dateCreated": "2012-11-06",
+            "dateModified": "2026-03-27",
+            "datePublished": "2013-10-18",
+            "description": "CloudCompare main repository",
+            "downloadUrl": "https://github.com/CloudCompare/CloudCompare/releases",
+            "identifier": "CloudCompare",
+            "issueTracker": "https://github.com/CloudCompare/CloudCompare/issues",
+            "keywords": [
+                "3d-point-clouds",
+                "point-cloud"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/GPL-3.0"
+            },
+            "name": "CloudCompare",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/"
+            },
+            "programmingLanguage": "C++",
+            "releaseNotes": "Improvements:\n\n- substantial improvement of the cloud merge operation (thanks to Thomas Watson)\n\n- symbolic link files (or shortcut or alias) should now be properly handled\n\n- command line:\n  - increase the timestamp resolution of the registration matrix filename and best fit plane information filename so as to avoid overwriting them if generated too quickly\n  - new sub-option -NO_LABEL after -O\n    - prevents any label from being loaded/created automatically (in case text columns are present in the input file)\n    - for ASCCI files only\n\n- Korean translation updated (thanks to Yun-Ho Chung)\n\n- The Animation plugin now uses ffmpeg 6.1\n\n- The 'Normals computation' dialog should remember whether normals 'orientation' should be resolved or not\n\n- PCD files can now be loaded or saved with local characters. PCD files will also be saved as compressed files by default.\n\nBug fixes:\n- The LAS dialog could be be wrongly initialized with a point format of 0 in some cases (with FWF data).\n  - In command line this could result in missing waveforms when saving. Thanks to Paul Leroy for the fix ;)\n- The Rasterize tool was not letting the user use '0' as the max edge length parameter for the Delaunay-based raster interpolation mode (forcing the user to set a high value to keep all triangles)\n- The scale value in the bottom right corner of the 3D view (orthographic mode) was wrong if the screen height was larger than the width\n- After the -FEATURE command line command was run, the automatically exported filename of clouds was containing some duplicated contents\n- The Poisson Reconstruction progress dialog 'cancel' button was ineffective (the process cannot be canceled). It is now hidden.\n- Per-vertex colors were never saved in a Maya (MA) file\n- Loading a corrupted STL filter could result in a corrupted mesh or a crash\n- The Compass plugin had some minor but numerous memory leaks\n- The torus primitive mesh topology was broken\n- LAS files: the synthetic flag could be mistakenly set at save time if some non-zero classification values were present\n- The envelope/contour extraction routine of the Cross Section tool could fail or crash in some cases\n- Canupo: some scalar fields were not properly removed/cleaned in some cases",
+            "version": "v2.13.2"
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@id": "https://github.com/matildaperuzzo",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Oxford University"
+                    },
+                    "familyName": "Peruzzo",
+                    "givenName": "Matilda"
+                }
+            ],
+            "codeRepository": "https://github.com/matildaperuzzo/DiffusionEstimator",
+            "dateCreated": "2024-08-09",
+            "description": "A diffusion process implemented in src/run_model. It consists of a Monte Carlo simulation of a diffusive process where the speed of diffusion is spatially dependent. The process is then averaged over many runs.\nThe result of the diffusive process is the matrix A of dimensions size_x X size_y X n. time steps. Each entry gives the probability of the diffusion having reached point x,y at time t.\nFor each individual run an error is obtained by calculating MSE with respect to the original dataset.\nrun_model.m returns a result object which contains errors and the matrix A for the run.\n \n",
+            "identifier": "DiffusionEstimator-bottlenecks",
+            "issueTracker": "https://github.com/matildaperuzzo/DiffusionEstimator/issues",
+            "license": {
+                "@id": "http://spdx.org/licenses/MIT",
+                "name": "MIT"
+            },
+            "name": "DiffusionEstimator",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/"
+            },
+            "programmingLanguage": "MATLAB"
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@id": "https://github.com/DelphDem",
+                    "@type": "Person",
+                    "familyName": "Demelas",
+                    "givenName": "Delphine"
+                }
+            ],
+            "codeRepository": "https://github.com/DelphDem/Ed2TEI",
+            "dateCreated": "2024-10-01",
+            "description": "Python package designed to convert critical editions into structured TEI XML format",
+            "identifier": "Ed2TEI",
+            "issueTracker": "https://github.com/DelphDem/Ed2TEI/issues",
+            "license": {
+                "@id": "http://spdx.org/licenses/MIT",
+                "name": "MIT"
+            },
+            "name": "Ed2TEI",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/"
+            },
+            "programmingLanguage": "Python",
+            "softwareRequirements": [
+                {
+                    "name": "setuptools",
+                    "version": ">=45"
+                },
+                "wheel"
+            ]
+        },
+        {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/fleuron/",
             "@type": "SoftwareSourceCode",
             "author": [
@@ -85,6 +190,428 @@
                 "scipy"
             ],
             "version": "0.9.0"
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@id": "https://github.com/britishlibrary",
+                    "@type": "Organization",
+                    "name": "British Library"
+                },
+                {
+                    "@type": "Person",
+                    "familyName": "Dunford",
+                    "givenName": "Isaac"
+                }
+            ],
+            "codeRepository": "https://github.com/britishlibrary/Incunabula-Catalogue-Entry-Detection",
+            "dateCreated": "2023-04-24",
+            "dateModified": "2024-06-07",
+            "datePublished": "2024-06-07",
+            "description": "Ongoing BL development of code produced in 2022/23 by Isaac Dunford as part of a Digital Humanities Internship funded by the School of Humanities at the University of Southampton.",
+            "downloadUrl": "https://github.com/britishlibrary/Incunabula-Catalogue-Entry-Detection/releases",
+            "identifier": "British-Library-Catalogue-Entry-Detection",
+            "issueTracker": "https://github.com/britishlibrary/Incunabula-Catalogue-Entry-Detection/issues",
+            "license": {
+                "@id": "http://spdx.org/licenses/MIT",
+                "name": "MIT"
+            },
+            "name": "Incunabula-Catalogue-Entry-Detection",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/"
+            },
+            "programmingLanguage": "Jupyter Notebook",
+            "relatedLink": "https://doi.org/10.23636/ftbz-2532",
+            "releaseNotes": "This release reflects the DHNB branch of the repo at the state it was in when it was used for the [Catalogues as Data for Computational Analysis half day workshop](https://www.conftool.org/dhnb2024/index.php?page=browseSessions&form_session=106&presentations=show) at [Digital Humanities Nordic and Baltic 2024](https://dhnb.eu/conferences/dhnb2024/). \n\nThe content repo for the binder notebook is https://github.com/harrylloyd-bl/dhnb-incu-content-repo, also versioned to v1.0.0.\n\n**Full Changelog**: https://github.com/britishlibrary/Incunabula-Catalogue-Entry-Detection/commits/v1.0.0",
+            "softwareRequirements": [
+                {
+                    "name": "backcall",
+                    "version": "0.2.0=pyh9f0ad1d_0"
+                },
+                {
+                    "name": "backports",
+                    "version": "1.0=pyhd8ed1ab_3"
+                },
+                {
+                    "name": "backports.functools_lru_cache",
+                    "version": "1.6.4=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "bzip2",
+                    "version": "1.0.8=h8ffe710_4"
+                },
+                {
+                    "name": "ca-certificates",
+                    "version": "2022.12.7=h5b45459_0"
+                },
+                {
+                    "name": "colorama",
+                    "version": "0.4.6=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "comm",
+                    "version": "0.1.3=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "debugpy",
+                    "version": "1.6.6=py311h12c1d0e_0"
+                },
+                {
+                    "name": "decorator",
+                    "version": "5.1.1=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "executing",
+                    "version": "1.2.0=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "importlib-metadata",
+                    "version": "6.1.0=pyha770c72_0"
+                },
+                {
+                    "name": "importlib_metadata",
+                    "version": "6.1.0=hd8ed1ab_0"
+                },
+                {
+                    "name": "intel-openmp",
+                    "version": "2023.0.0=h57928b3_25922"
+                },
+                {
+                    "name": "ipykernel",
+                    "version": "6.22.0=pyh025b116_0"
+                },
+                {
+                    "name": "ipython",
+                    "version": "8.12.0=pyh08f2357_0"
+                },
+                {
+                    "name": "jedi",
+                    "version": "0.18.2=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "jupyter_client",
+                    "version": "8.1.0=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "jupyter_core",
+                    "version": "5.3.0=py311h1ea47a8_0"
+                },
+                {
+                    "name": "langdetect",
+                    "version": "1.0.9"
+                },
+                {
+                    "name": "libblas",
+                    "version": "3.9.0=16_win64_mkl"
+                },
+                {
+                    "name": "libcblas",
+                    "version": "3.9.0=16_win64_mkl"
+                },
+                {
+                    "name": "libexpat",
+                    "version": "2.5.0=h63175ca_1"
+                },
+                {
+                    "name": "libffi",
+                    "version": "3.4.2=h8ffe710_5"
+                },
+                {
+                    "name": "libhwloc",
+                    "version": "2.9.0=h51c2c0f_0"
+                },
+                {
+                    "name": "libiconv",
+                    "version": "1.17=h8ffe710_0"
+                },
+                {
+                    "name": "liblapack",
+                    "version": "3.9.0=16_win64_mkl"
+                },
+                {
+                    "name": "libsodium",
+                    "version": "1.0.18=h8d14728_1"
+                },
+                {
+                    "name": "libsqlite",
+                    "version": "3.40.0=hcfcfb64_0"
+                },
+                {
+                    "name": "libxml2",
+                    "version": "2.10.3=hc3477c8_6"
+                },
+                {
+                    "name": "libzlib",
+                    "version": "1.2.13=hcfcfb64_4"
+                },
+                {
+                    "name": "matplotlib-inline",
+                    "version": "0.1.6=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "mkl",
+                    "version": "2022.1.0=h6a75c08_874"
+                },
+                {
+                    "name": "nest-asyncio",
+                    "version": "1.5.6=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "numpy",
+                    "version": "1.24.2=py311h0b4df5a_0"
+                },
+                {
+                    "name": "openssl",
+                    "version": "3.1.0=hcfcfb64_0"
+                },
+                {
+                    "name": "packaging",
+                    "version": "23.0=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "pandas",
+                    "version": "2.0.0=py311hf63dbb6_0"
+                },
+                {
+                    "name": "parso",
+                    "version": "0.8.3=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "pickleshare",
+                    "version": "0.7.5=py_1003"
+                },
+                {
+                    "name": "pip",
+                    "version": "23.0.1=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "platformdirs",
+                    "version": "3.2.0=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "prompt-toolkit",
+                    "version": "3.0.38=pyha770c72_0"
+                },
+                {
+                    "name": "prompt_toolkit",
+                    "version": "3.0.38=hd8ed1ab_0"
+                },
+                {
+                    "name": "psutil",
+                    "version": "5.9.4=py311ha68e1ae_0"
+                },
+                {
+                    "name": "pthreads-win32",
+                    "version": "2.9.1=hfa6e2cd_3"
+                },
+                {
+                    "name": "pure_eval",
+                    "version": "0.2.2=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "pygments",
+                    "version": "2.14.0=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "python",
+                    "version": "3.11.2=h2628c8c_0_cpython"
+                },
+                {
+                    "name": "python-dateutil",
+                    "version": "2.8.2=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "python-tzdata",
+                    "version": "2023.3=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "python_abi",
+                    "version": "3.11=3_cp311"
+                },
+                {
+                    "name": "pytz",
+                    "version": "2023.3=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "pywin32",
+                    "version": "304=py311h12c1d0e_2"
+                },
+                {
+                    "name": "pyzmq",
+                    "version": "25.0.2=py311h7b3f143_0"
+                },
+                {
+                    "name": "setuptools",
+                    "version": "67.6.1=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "six",
+                    "version": "1.16.0=pyh6c4a22f_0"
+                },
+                {
+                    "name": "stack_data",
+                    "version": "0.6.2=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "tbb",
+                    "version": "2021.8.0=h91493d7_0"
+                },
+                {
+                    "name": "tk",
+                    "version": "8.6.12=h8ffe710_0"
+                },
+                {
+                    "name": "tornado",
+                    "version": "6.2=py311ha68e1ae_1"
+                },
+                {
+                    "name": "tqdm",
+                    "version": "4.65.0=pyhd8ed1ab_1"
+                },
+                {
+                    "name": "traitlets",
+                    "version": "5.9.0=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "typing-extensions",
+                    "version": "4.5.0=hd8ed1ab_0"
+                },
+                {
+                    "name": "typing_extensions",
+                    "version": "4.5.0=pyha770c72_0"
+                },
+                {
+                    "name": "tzdata",
+                    "version": "2023c=h71feb2d_0"
+                },
+                {
+                    "name": "ucrt",
+                    "version": "10.0.22621.0=h57928b3_0"
+                },
+                {
+                    "name": "vc",
+                    "version": "14.3=hb6edc58_10"
+                },
+                {
+                    "name": "vs2015_runtime",
+                    "version": "14.34.31931=h4c5c07a_10"
+                },
+                {
+                    "name": "wcwidth",
+                    "version": "0.2.6=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "wheel",
+                    "version": "0.40.0=pyhd8ed1ab_0"
+                },
+                {
+                    "name": "xz",
+                    "version": "5.2.6=h8d14728_0"
+                },
+                {
+                    "name": "zeromq",
+                    "version": "4.3.4=h0e60522_1"
+                },
+                {
+                    "name": "zipp",
+                    "version": "3.15.0=pyhd8ed1ab_0"
+                }
+            ],
+            "version": "v1.0.0"
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode",
+            "author": [
+                {
+                    "@id": "https://github.com/Shef-AIRE",
+                    "@type": "Organization",
+                    "name": "Sheffield AI Research Engineering",
+                    "url": "https://shef-aire.github.io/"
+                }
+            ],
+            "codeRepository": "https://github.com/Shef-AIRE/llms_post-ocr_correction",
+            "dateCreated": "2024-06-20",
+            "datePublished": "2024-05-01",
+            "description": "Leveraging LLMs for Post-OCR Correction of Historical Newspapers",
+            "identifier": "llms_post-ocr_correction",
+            "issueTracker": "https://github.com/Shef-AIRE/llms_post-ocr_correction/issues",
+            "keywords": [
+                "AI",
+                "LLM",
+                "OCR",
+                "history",
+                "large language model",
+                "newspapers"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/MIT",
+                "name": "MIT"
+            },
+            "name": "Leveraging LLMs for Post-OCR Correction of Historical Newspapers",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/"
+            },
+            "programmingLanguage": "Jupyter Notebook",
+            "referencePublication": {
+                "@type": "ScholarlyArticle",
+                "author": [
+                    {
+                        "@type": "Person",
+                        "familyName": "Thomas",
+                        "givenName": "Alan"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Gaizauskas",
+                        "givenName": "Robert"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Lu",
+                        "givenName": "Haiping"
+                    }
+                ],
+                "datePublished": "May 2024",
+                "name": "Leveraging LLMs for Post-OCR Correction of Historical Newspapers",
+                "url": "https://aclanthology.org/2024.lt4hala-1.14/"
+            },
+            "relatedLink": "https://doi.org/10.15131/shef.data.25439023",
+            "softwareRequirements": [
+                {
+                    "name": "bitsandbytes",
+                    "version": "==0.43.1"
+                },
+                {
+                    "name": "datasets",
+                    "version": "==2.20.0"
+                },
+                "levenshtein",
+                "pandas",
+                {
+                    "name": "peft",
+                    "version": "==0.11.1"
+                },
+                "pyyaml",
+                "scikit-learn",
+                {
+                    "name": "torch",
+                    "version": "==2.3.1"
+                },
+                "tqdm",
+                {
+                    "name": "transformers",
+                    "version": "==4.41.2"
+                },
+                {
+                    "name": "trl",
+                    "version": "==0.9.4"
+                }
+            ]
         },
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/",
@@ -227,6 +754,140 @@
             }
         },
         {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/PolyChron/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "Archaeology",
+            "author": [
+                {
+                    "@id": "https://orcid.org/0009-0005-8601-3164",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "University of Sheffield"
+                    },
+                    "familyName": "Moody",
+                    "givenName": "Bryony"
+                },
+                {
+                    "@id": "https://orcid.org/0000-0001-9277-8394",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Department of Computer Science, University of Sheffield"
+                    },
+                    "familyName": "Heywood",
+                    "givenName": "Peter"
+                },
+                {
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "University of Sheffield"
+                    },
+                    "familyName": "Ghosh",
+                    "givenName": "Shreyan"
+                }
+            ],
+            "codeRepository": "https://github.com/bryonymoody/PolyChron",
+            "dateCreated": "2020-03-20",
+            "dateModified": "2025-10-07",
+            "datePublished": "2025-09-10",
+            "description": "Analysis and archiving of archaeological dating evidence",
+            "downloadUrl": "https://github.com/bryonymoody/PolyChron/releases",
+            "identifier": "PolyChron",
+            "isAccessibleForFree": true,
+            "issueTracker": "https://github.com/bryonymoody/PolyChron/issues",
+            "keywords": [
+                "archaeological dating",
+                "archaeology",
+                "statistics"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/GPL-3.0"
+            },
+            "name": "PolyChron",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/PolyChron/"
+            },
+            "programmingLanguage": "Python",
+            "readme": "https://github.com/bryonymoody/PolyChron/blob/main/README.md",
+            "referencePublication": {
+                "@type": "ScholarlyArticle",
+                "author": [
+                    {
+                        "@id": "https://orcid.org/0009-0005-8601-3164",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "University of Sheffield"
+                        },
+                        "familyName": "Moody",
+                        "givenName": "Bryony"
+                    },
+                    {
+                        "@id": "https://orcid.org/0000-0001-9277-8394",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "Department of Computer Science, University of Sheffield"
+                        },
+                        "familyName": "Heywood",
+                        "givenName": "Peter"
+                    },
+                    {
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "University of Sheffield"
+                        },
+                        "familyName": "Ghosh",
+                        "givenName": "Shreyan"
+                    }
+                ],
+                "datePublished": "2023",
+                "identifier": "10.5281/zenodo.17092267",
+                "name": "PolyChron",
+                "url": "https://doi.org/10.5281/zenodo.17092267"
+            },
+            "relatedLink": "https://bryonymoody.github.io/PolyChron",
+            "releaseNotes": "# PolyChron v0.2.1\n\nPolyChron `v0.2.1` is the first release of PolyChron available via [PyPI](https://pypi.org/project/polychron/0.2.1/).\n\n---\n\nPolyChron is a GUI application designed to facilitate the analysis and archiving of archaeological dating evidence. \nIt supports the management of both relative and absolute dating evidence, enabling users to build multiple chronological models within a Bayesian modelling framework.\n\nKey features include:\n\n- Graph-theoretic representations of stratigraphic sequences, which users can explore and edit via an intuitive point-and-click interface.\n\n- The ability to input prior knowledge, such as:\n\n    - Groupings of archaeological contexts\n\n    - Identification of residual or intrusive samples\n\n    - Relationships between different groups\n\nUsing this information, PolyChron constructs a hierarchical Bayesian model and uses an MCMC (Markov Chain Monte Carlo) algorithm to estimate the posterior calendar ages of samples.\n\nAll outputs, including raw digital data (as input by the user), model representations, results, and supplementary notes are saved locally.\nThis ensures the full site archive is preserved for future use and long-term archiving with the Archaeology Data Service.\n\n## Documentation and Support\n\n- [Getting Started](https://bryonymoody.github.io/PolyChron/getting-started/)\n- [Online userguide and developer reference](https://bryonymoody.github.io/PolyChron).\n- [GitHub Issues](https://github.com/bryonymoody/PolyChron/issues)\n\n## Installing PolyChron\n\n`polychron` is a [Python package](https://pypi.org/project/polychron/) which uses [Graphviz](https://graphviz.org/) for graph rendering.\n\nBefore you install `polychron`, you should ensure a compatible version of python is available (with `pip`, `tkinter` and ideally `venv`) and should install `graphviz`.\n\n- [Python](https://www.python.org/)\n    - `3.9` - `3.13`\n\n- [Graphviz](https://www.graphviz.org/)\n    - which you can [install manually](https://graphviz.org/download/)) or through your system package manager:\n        - Linux\n            ```sh\n            # debian, ubuntu, etc.\n            sudo apt install graphviz\n            # fedora, RHEL, Rocky, etc.\n            sudo dnf install graphviz\n            ```\n        - macOS\n            ```sh\n            # using brew (if installed)\n            brew install graphviz\n            ```\n        - Windows\n            ```pwsh\n            # using chocolatey (if installed)\n            choco install graphviz --no-progress -y\n            ```\n\n- [tkinter](https://docs.python.org/3/library/tkinter.html)\n    - Although `tkinter` is part of the Python3 standard library, it is not included in all pre-compiled python distributions. If you encounter errors related to importing `tkinter`, you may need to install it.\n    - linux\n        ```bash\n        # e.g. for Ubuntu/Debian\n        apt-get install python3-tk\n        ```\n    - macOS\n        ```sh\n        # using brew (if python was installed with brew)\n        brew install python-tk\n        ```\n\n### Installing `polychron` from PyPI\n\n`polychron` is a [Python package](https://pypi.org/project/polychron/) and released versions of `polychron` can be installed from PyPI using `pip`, ideally in a [virtual environment](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/).\n\n```bash\npython3 -m pip install polychron==v0.2.1\n```\n\n### Installing `polychron` from source\n\nIf you wish to install PolyChron from source, please see the [Readme](https://github.com/bryonymoody/polychron/tree/v0.2.1?tab=readme-ov-file#installing-polychron-from-source).\n\n\n## Known Issues\n\nFor a full list of known issues, please see the [GitHub Issues](https://github.com/bryonymoody/PolyChron/issues).\n\nNotably, `uv` managed installations of python are not currently usable with `polychron`. See [bryonymoody/PolyChron#104](https://github.com/bryonymoody/PolyChron/issues/104) for more information.\n",
+            "runtimePlatform": "Python3",
+            "sameAs": "https://doi.org/10.5281/zenodo.17092267",
+            "softwareHelp": {
+                "@type": "WebSite",
+                "description": "PolyChron Documentation",
+                "url": "https://bryonymoody.github.io/PolyChron/"
+            },
+            "softwareRequirements": [
+                "hatchling",
+                {
+                    "name": "lxml",
+                    "version": ">=6"
+                },
+                "matplotlib",
+                {
+                    "name": "networkx",
+                    "version": ">=3.4 if python_version >= '3.10'; else >=2 if python_version < '3.10'"
+                },
+                {
+                    "name": "numpy",
+                    "version": ">=2"
+                },
+                "packaging",
+                {
+                    "name": "pandas",
+                    "version": ">=2"
+                },
+                {
+                    "name": "pydot",
+                    "version": "<4"
+                },
+                "pyyaml",
+                "ttkthemes"
+            ],
+            "version": "v0.2.1"
+        },
+        {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/",
             "@type": "SoftwareSourceCode",
             "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
@@ -321,6 +982,1529 @@
                 "name": "Multilingual Workflows for Semantic Change Research",
                 "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.179"
             }
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Visual Geometry Group, University of Oxford"
+                    },
+                    "familyName": "Dutta",
+                    "givenName": "Abhishek"
+                },
+                {
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Visual Geometry Group, University of Oxford"
+                    },
+                    "familyName": "Arandjelović",
+                    "givenName": "Relja"
+                },
+                {
+                    "@type": "Role",
+                    "roleName": "Investigation"
+                },
+                {
+                    "@type": "Role",
+                    "roleName": "Conceptualization"
+                },
+                {
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Visual Geometry Group, University of Oxford"
+                    },
+                    "familyName": "Zisserman",
+                    "givenName": "Andrew"
+                },
+                {
+                    "@type": "Role",
+                    "roleName": "Supervision"
+                }
+            ],
+            "codeRepository": "https://gitlab.com/vgg/vise",
+            "contIntegration": {
+                "@id": "https://gitlab.com/vgg/vise/-/blob/master/.gitlab-ci.yml"
+            },
+            "continuousIntegration": {
+                "@id": "https://gitlab.com/vgg/vise/-/blob/master/.gitlab-ci.yml"
+            },
+            "datePublished": "2021-06-14",
+            "description": "See [doc/Compiling-VISE.md](doc/Compiling-VISE.md) for instructions on\ncompiling the VISE source code in Windows, Linux and MacOS\nplatforms. A [Docker\nimage](doc/Compiling-VISE.md#building-vise-using-docker) of VISE can\nalso be build using the provided [Dockerfile](Dockerfile). For testing\nVISE source code and assessing its image retrieval performance, see\n[doc/Testing-VISE.md](doc/Testing-VISE.md). The VISE HTTP server REST\nAPI specification are described in\n[doc/HTTP-REST-API.md](doc/HTTP-REST-API.md).\n \n",
+            "downloadUrl": "https://gitlab.com/vgg/vise/-/branches",
+            "funder": {
+                "@type": "Organization",
+                "name": "UKRI, EPSRC"
+            },
+            "funding": "EP/T028572/1, EP/M013774/1",
+            "identifier": "dutta2021vise",
+            "issueTracker": "https://gitlab.com/vgg/vise//issues",
+            "keywords": [
+                "image search",
+                "visual search engine"
+            ],
+            "license": {
+                "@id": "https://gitlab.com/vgg/vise/-/blob/master/LICENSE.txt"
+            },
+            "name": "VISE",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/"
+            },
+            "programmingLanguage": "C++",
+            "releaseNotes": "## [2.0.1] - July 12, 2022\n  * fixed multiple bugs that were causing server crash\n    - handle requests for empty image asset names (e.g. GET image or GET image/)\n    - registration process of im1 and im2 transforms im2 to the im1 coordinate space, this transformation was wrongly using the size of im2 as target size when it should be using size of im1 as the target size, this crashed the server when crop bounding box fell beyond image size\n    - show error message when uploaded image exceeds size limit; removed debug messages\n    - show messages when external search returns no result\n    - thread queue now wais for all threads instead of waiting for only N-1 threads\n  * improved documentation\n    - doc/HTTP-REST-API.md :\n      - POST _search_using_features requires image features to be sent as request body\n      - added doc about performing external image search using HTTP REST API (thank you RKD team for the question)\n    - doc/Users-of-VISE.md : lists research projects and commercial products that use VISE\n    - doc/Visual-Vocabulary.md : added details about generic visual vocabulary that ships with VISE\n    - doc/FAQ.md :\n      - use hamm64 generic visual vocabulary as hamm32 slows search on large datasets; added link to generic visual vocabulary page\n      - added details about using VISE in Windows server.\n      - define the metadata fields that gets shown in the user interface\n    - doc/Testing-VISE.md : added doc for VISE tests\n    - doc/User-Guide.md : added User Guide\n  * improved build script\n    - install libjpeg and libpng libraries which are required by ImageMagick (thank you @mchesterkadwell)\n  * user uploaded images are resized before performing \"upload and search\"\n  * fixed \"undefined\" region for image search using full image\n  * rectified errors pointed by static analysis (cppcheck)\n    - close files before premature return\n    - typo in variable name\n  * removed leading space character in each line of conf.txt file entries in User-Guide (thank you leander-de-graaf)\n  * fixed Windows CI/CD build by adding double quotation to msbuild command parameter\n  * set visualization must show original image (not thumbnail) as region dimensions are only correct in original image space\n  * turn on HTTP request logging only in debug builds\n  * added visual grouping feature (available only through vise-cli command)\n  * fixed indexing time message to properly show hour field > 99\n  * fixed typo in project CSS display:flex (thank you @mchesterkadwell)\n  * improved some user interface elements based on feedback from users",
+            "url": "https://www.robots.ox.ac.uk/~vgg/software/vise/",
+            "version": "vise-2.0.1"
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/WISE/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@type": "Person",
+                    "familyName": "Sridhar",
+                    "givenName": "Prasanna"
+                },
+                {
+                    "@type": "Person",
+                    "familyName": "Lee",
+                    "givenName": "Horace"
+                },
+                {
+                    "@type": "Person",
+                    "familyName": "Pinto",
+                    "givenName": "David M. S."
+                },
+                {
+                    "@type": "Person",
+                    "familyName": "Zisserman",
+                    "givenName": "Andrew"
+                },
+                {
+                    "@type": "Person",
+                    "familyName": "Dutta",
+                    "givenName": "Abhishek"
+                }
+            ],
+            "codeRepository": "https://gitlab.com/vgg/wise/wise",
+            "contIntegration": {
+                "@id": "https://gitlab.com/vgg/wise/wise/-/blob/main/.gitlab-ci.yml"
+            },
+            "continuousIntegration": {
+                "@id": "https://gitlab.com/vgg/wise/wise/-/blob/main/.gitlab-ci.yml"
+            },
+            "dateModified": "2025-02-04",
+            "datePublished": "2023-03-16",
+            "description": "  \n    \n    \n    WISE is a search engine for images, videos, and audio powered by multimodal AI, allowing you to quickly and easily search through large collections of audiovisual media. You can search using natural language, an uploaded image/audio file, or a combination of these modalities. Use WISE locally on your own collections of images/videos.\n  \n  \n    For more details, visit\n    \n      https://www.robots.ox.ac.uk/~vgg/software/wise/ \n",
+            "downloadUrl": "https://gitlab.com/vgg/wise/wise/-/branches",
+            "funder": {
+                "@type": "Organization",
+                "name": "UKRI"
+            },
+            "funding": "EP/T028572/1",
+            "identifier": "WISE",
+            "issueTracker": "https://gitlab.com/vgg/wise/wise/issues",
+            "license": {
+                "@id": "http://spdx.org/licenses/Apache-2.0",
+                "name": "Apache License 2"
+            },
+            "name": "WISE",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/WISE/"
+            },
+            "programmingLanguage": "Python 3",
+            "referencePublication": {
+                "@type": "ScholarlyArticle",
+                "author": [
+                    {
+                        "@type": "Person",
+                        "familyName": "Sridhar",
+                        "givenName": "Prasanna"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Lee",
+                        "givenName": "Horace"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Pinto",
+                        "givenName": "David M. S."
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zisserman",
+                        "givenName": "Andrew"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Dutta",
+                        "givenName": "Abhishek"
+                    }
+                ],
+                "datePublished": "2026-02-13",
+                "identifier": "doi.org/10.48550/arXiv.2602.12819",
+                "name": "WISE: A Multimodal Search Engine for Visual Scenes, Audio, Objects, Faces, Speech, and Metadata",
+                "url": "https://arxiv.org/abs/2602.12819"
+            },
+            "releaseNotes": "Features:\n- WISE CLI can now handle images. WISE projects can now contain image, videos and audios\n- WISE UI can display and search on images, videos and audio tracks in videos\n- Internal search for images (searching using an exemplar from the collection) is now supported in WISE UI\n\nBreaking changes:\n- The `--media-dir` CLI option in the `extract-features.py` script has been changed to a positional argument (in commit [a25a3346](https://gitlab.com/vgg/wise/wise/-/commit/a25a334629b45baff4d2b7f38395a9f50e14f5b3#623f8fb595224a6e9444fc31a15befd0d8fe9776_45_137)). This means instead of running the script like this:\n\n  ```python extract-features.py --media-dir /path/to/media/dir --project-dir /path/to/project/dir```\n  \n  Users should instead run the script like this (passing the media dir directly, without the `--media-dir`):\n\n  ```python extract-features.py /path/to/media/dir --project-dir /path/to/project/dir```\n\n- Internal metadata database change:\n\n  Previously, the format column of the media table in the internal metadata database was used to store the codec (e.g. h264 or opus) of each video file. From commit f54d3575 onwards, the format column is now used store the actual file format of each media file (e.g. mp4) based on its MIME type, rather than the media codec. For now, this probably won't cause any breaking changes, but it should be noted that future releases of WISE might not work with older projects (where the internal metadata database has saved the codec rather than file format of each media file).\n\nMiscellaneous:\n- Add Colab notebook\n- Docker - Dockerfile, Docker Compose Files, Multi arch Gitlab CI builds and Usage docs added. See [docs/Docker.md](https://gitlab.com/vgg/wise/wise/-/blob/wise-2.1.0/docs/Docker.md)\n- Various bug fixes",
+            "softwareRequirements": [
+                "accelerate  # used by some HuggingFace models",
+                "blas",
+                {
+                    "name": "conda-forge::ffmpeg",
+                    "version": "6,<7"
+                },
+                {
+                    "name": "faiss-cpu",
+                    "version": ">=1.7.4"
+                },
+                "fastapi[all]",
+                "filetype",
+                "huggingface_hub",
+                "insightface",
+                "libmagic",
+                {
+                    "name": "msclap",
+                    "version": ">=1.3.4  # 1.3.4 dropped incompatible req on torchvision see #133"
+                },
+                "numpy",
+                "onnxruntime-gpu  # undeclared dependency of insightface",
+                {
+                    "name": "open-clip-torch",
+                    "version": ">=2.24.0  # 2.24.0 added the SigLIP models"
+                },
+                {
+                    "name": "pip",
+                    "version": "24"
+                },
+                {
+                    "name": "pydantic",
+                    "version": ">2  # we only support 2+ syntax"
+                },
+                "pydantic-settings",
+                "python-magic",
+                {
+                    "name": "pytorch::faiss-cpu",
+                    "version": "1.7.4"
+                },
+                {
+                    "name": "sqlalchemy",
+                    "version": ">=2.0.42  # values statement support"
+                },
+                "sqlite",
+                {
+                    "name": "torch",
+                    "version": ">=2.2.2,<2.9"
+                },
+                {
+                    "name": "torchaudio",
+                    "version": ">=2.2.2,<2.9"
+                },
+                {
+                    "name": "torchvision",
+                    "version": ">=0.17.2,<0.24"
+                },
+                "tqdm",
+                {
+                    "name": "transformers[sentencepiece]",
+                    "version": ">=4.44.0"
+                },
+                "tritonclient[all]",
+                "typer",
+                "webvtt-py"
+            ],
+            "version": "wise-2.1.0"
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@id": "https://github.com/mimbres",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Centre for Digital Music, Queen Mary University of London"
+                    },
+                    "familyName": "Chang",
+                    "givenName": "Sungkyun"
+                }
+            ],
+            "codeRepository": "https://huggingface.co/spaces/mimbres/YourMT3/tree/main",
+            "dateCreated": "2022-11-28",
+            "dateModified": "2026-03-25",
+            "description": "multi-task and multi-track music transcription for everyone",
+            "downloadUrl": "https://github.com/mimbres/YourMT3/releases",
+            "identifier": "YourMT3",
+            "issueTracker": "https://github.com/mimbres/YourMT3/issues",
+            "license": {
+                "@id": "http://spdx.org/licenses/GPL-3.0"
+            },
+            "name": "YourMT3",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/"
+            },
+            "referencePublication": {
+                "@type": "ScholarlyArticle",
+                "author": [
+                    {
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "Centre for Digital Music, Queen Mary University of London"
+                        },
+                        "familyName": "Chang",
+                        "givenName": "Sungkyun"
+                    },
+                    {
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "Centre for Digital Music, Queen Mary University of London"
+                        },
+                        "familyName": "Benetos",
+                        "givenName": "Emmanouil"
+                    },
+                    {
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "Huawei"
+                        },
+                        "familyName": "Kirchhoff",
+                        "givenName": "Holger"
+                    },
+                    {
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "Centre for Digital Music, Queen Mary University of London"
+                        },
+                        "familyName": "Dixon",
+                        "givenName": "Simon"
+                    }
+                ],
+                "datePublished": "2024-07-05",
+                "identifier": "10.48550/arXiv.2407.04822",
+                "name": "YourMT3+: Multi-instrument Music Transcription with Enhanced Transformer Architectures and Cross-dataset Stem Augmentation",
+                "url": "https://doi.org/10.48550/arXiv.2407.04822"
+            }
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YuE/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@id": "https://m-a-p.ai/",
+                    "@type": "Organization",
+                    "name": "Multimodal Art Projection"
+                }
+            ],
+            "codeRepository": "https://github.com/multimodal-art-projection/YuE",
+            "dateCreated": "2025-01-23",
+            "description": "YuE: Open Full-song Music Generation Foundation Model, something similar to Suno.ai but open",
+            "identifier": "YuE",
+            "issueTracker": "https://github.com/multimodal-art-projection/YuE/issues",
+            "keywords": [
+                "ai",
+                "audio-generation",
+                "deep-learning",
+                "foundation-models",
+                "gpt",
+                "huggingface",
+                "llama",
+                "llms",
+                "music-generation",
+                "style-transfers",
+                "voice-cloning"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/Apache-2.0",
+                "name": "Apache License 2"
+            },
+            "name": "YuE",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YuE/"
+            },
+            "programmingLanguage": "Python",
+            "referencePublication": {
+                "@type": "ScholarlyArticle",
+                "author": [
+                    {
+                        "@type": "Person",
+                        "familyName": "Yuan",
+                        "givenName": "Ruibin"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Lin",
+                        "givenName": "Hanfeng"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Guo",
+                        "givenName": "Shuyue"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhang",
+                        "givenName": "Ge"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Pan",
+                        "givenName": "Jiahao"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zang",
+                        "givenName": "Yongyi"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Liu",
+                        "givenName": "Haohe"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Liang",
+                        "givenName": "Yiming"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Ma",
+                        "givenName": "Wenye"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Du",
+                        "givenName": "Xingjian"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Du",
+                        "givenName": "Xinrun"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Ye",
+                        "givenName": "Zhen"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zheng",
+                        "givenName": "Tianyu"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Jiang",
+                        "givenName": "Zhengxuan"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Ma",
+                        "givenName": "Yinghao"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Liu",
+                        "givenName": "Minghao"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Tian",
+                        "givenName": "Zeyue"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhou",
+                        "givenName": "Ziya"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Xue",
+                        "givenName": "Liumeng"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Qu",
+                        "givenName": "Xingwei"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Li",
+                        "givenName": "Yizhi"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Wu",
+                        "givenName": "Shangda"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Shen",
+                        "givenName": "Tianhao"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Ma",
+                        "givenName": "Ziyang"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhan",
+                        "givenName": "Jun"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Wang",
+                        "givenName": "Chunhui"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Wang",
+                        "givenName": "Yatian"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Chi",
+                        "givenName": "Xiaowei"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhang",
+                        "givenName": "Xinyue"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Yang",
+                        "givenName": "Zhenzhu"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Wang",
+                        "givenName": "Xiangzhou"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Liu",
+                        "givenName": "Shansong"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Mei",
+                        "givenName": "Lingrui"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Li",
+                        "givenName": "Peng"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Wang",
+                        "givenName": "Junjie"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Yu",
+                        "givenName": "Jianwei"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Pang",
+                        "givenName": "Guojian"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Li",
+                        "givenName": "Xu"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Wang",
+                        "givenName": "Zihao"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhou",
+                        "givenName": "Xiaohuan"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Yu",
+                        "givenName": "Lijun"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Benetos",
+                        "givenName": "Emmanouil"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Chen",
+                        "givenName": "Yong"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Lin",
+                        "givenName": "Chenghua"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Chen",
+                        "givenName": "Xie"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Xia",
+                        "givenName": "Gus"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhang",
+                        "givenName": "Zhaoxiang"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhang",
+                        "givenName": "Chao"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Chen",
+                        "givenName": "Wenhu"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhou",
+                        "givenName": "Xinyu"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Qiu",
+                        "givenName": "Xipeng"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Dannenberg",
+                        "givenName": "Roger"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Liu",
+                        "givenName": "Jiaheng"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Yang",
+                        "givenName": "Jian"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Huang",
+                        "givenName": "Wenhao"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Xue",
+                        "givenName": "Wei"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Tan",
+                        "givenName": "Xu"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Guo",
+                        "givenName": "Yike"
+                    }
+                ],
+                "datePublished": "2025-09-15",
+                "identifier": "10.48550/arXiv.2503.08638",
+                "name": "YuE: Scaling Open Foundation Models for Long-Form Music Generation",
+                "url": "https://arxiv.org/abs/2503.08638"
+            },
+            "softwareRequirements": [
+                {
+                    "name": "accelerate",
+                    "version": ">=0.26.0"
+                },
+                "descript-audio-codec",
+                {
+                    "name": "descript-audiotools",
+                    "version": ">=0.7.2"
+                },
+                "einops",
+                "numpy",
+                "omegaconf",
+                "scipy",
+                "sentencepiece",
+                "tensorboard",
+                "torch",
+                "torchaudio",
+                "tqdm",
+                "transformers"
+            ]
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/amads/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@id": "https://github.com/music-computing",
+                    "@type": "Organization"
+                },
+                {
+                    "@id": "https://orcid.org/0000-0003-0722-3074",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "King's College London"
+                    },
+                    "familyName": "Gotham",
+                    "givenName": "Mark"
+                },
+                {
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Carnegie Mellon University"
+                    },
+                    "familyName": "Dannenberg",
+                    "givenName": "Roger"
+                }
+            ],
+            "codeRepository": "https://github.com/music-computing/amads",
+            "contIntegration": {
+                "@id": "https://raw.githubusercontent.com/music-computing/amads/main/.github/workflows/documentation.yml"
+            },
+            "continuousIntegration": {
+                "@id": "https://raw.githubusercontent.com/music-computing/amads/main/.github/workflows/documentation.yml"
+            },
+            "contributor": [
+                {
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Cambridge University"
+                    },
+                    "familyName": "Harrison",
+                    "givenName": "Peter"
+                }
+            ],
+            "dateCreated": "2024-02-03",
+            "dateModified": "2026-05-04",
+            "datePublished": "2025-03-30",
+            "description": "A toolkit of algorithms and resources from published literature for symbolic music analysis.",
+            "downloadUrl": "https://github.com/music-computing/amads/releases",
+            "identifier": "amads",
+            "issueTracker": "https://github.com/music-computing/amads/issues",
+            "license": {
+                "@id": "http://spdx.org/licenses/MIT",
+                "name": "MIT"
+            },
+            "maintainer": [
+                {
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Carnegie Mellon University"
+                    },
+                    "familyName": "Dannenberg",
+                    "givenName": "Roger"
+                },
+                {
+                    "@id": "https://orcid.org/0000-0003-0722-3074",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "King's College London"
+                    },
+                    "familyName": "Gotham",
+                    "givenName": "Mark"
+                }
+            ],
+            "name": "amads",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/amads/"
+            },
+            "programmingLanguage": "Python",
+            "referencePublication": {
+                "@type": "ScholarlyArticle",
+                "author": [
+                    {
+                        "@id": "https://orcid.org/0000-0003-0722-3074",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "King's College London"
+                        },
+                        "familyName": "Gotham",
+                        "givenName": "Mark"
+                    }
+                ],
+                "datePublished": "2026-03-22",
+                "identifier": "10.5281/zenodo.19182349",
+                "name": "Keeping Score: Computational Methods for the Analysis of Encoded (\"Symbolic\") Musical Scores",
+                "url": "https://zenodo.org/doi/10.5281/zenodo.14938027"
+            },
+            "softwareRequirements": [
+                "matplotlib",
+                "music21",
+                "numpy",
+                "pandas",
+                "partitura",
+                "pretty_midi",
+                {
+                    "name": "scipy",
+                    "version": ">=1.9"
+                },
+                "setuptools",
+                "tenacity",
+                "tqdm",
+                "typing_extensions",
+                "wheel"
+            ],
+            "version": "v1.0.3"
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode",
+            "author": [
+                {
+                    "@id": "https://github.com/ufal",
+                    "@type": "Organization",
+                    "name": "Institute of Formal and Applied Linguistics, Charles University"
+                }
+            ],
+            "codeRepository": "https://github.com/ufal/clarin-dspace",
+            "contIntegration": {
+                "@id": "https://github.com/ufal/clarin-dspace/actions"
+            },
+            "continuousIntegration": {
+                "@id": "https://github.com/ufal/clarin-dspace/actions"
+            },
+            "dateCreated": "2015-04-03",
+            "dateModified": "2026-02-10",
+            "datePublished": "2015-05-20",
+            "description": "clarin-dspace digital repository based on DSpace and LINDAT/CLARIN DSpace",
+            "downloadUrl": "https://github.com/ufal/clarin-dspace/releases",
+            "identifier": "clarin-dspace",
+            "issueTracker": "https://github.com/ufal/clarin-dspace/issues",
+            "keywords": [
+                "backend",
+                "digital asset management",
+                "dspace",
+                "open-source"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/BSD-3-Clause",
+                "name": "BSD-3-Clause"
+            },
+            "name": "clarin-dspace",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/"
+            },
+            "programmingLanguage": "Java",
+            "releaseNotes": "## [WIP] Steps to upgrade existing installations\n\ndspace-angular:\ngit pull (new docker compose files and default bind mounts)\nmodify FE_CMD (if set; start:dev needs -dev image); the images are now from Dockerfile.dist and it's now just dspace-ui.json not docker/dspace-ui.json\n\n\nto fix backend permissions on docker host:\ndocker inspect $(docker compose -p lindatrepo ps -q dspace) | jq -r '.[] | .Mounts[] | .Source' | while read -r line; do sudo test -d \"$line\" && echo \"$line\"; done | xargs -I {dir} sudo chown -c -R 1100:1100 {dir}\n\n\n/dspace/bin/dspace database migrate ignored\n\n## [WIP] random\n\nUpdated the ports to which postgres binds inside the container. No longer need to specify them when entering psql\n```\ndocker compose -p proj_name exec dspacedb psql --username=dspace\n```\n\n## [WIP] new config\n| Property Name | Default Value | Description |\n| :--- | :--- | :--- |\n| `assetstore.s3.enabled` | | |\n| `bulkedit.export.max.items` | `500` | Limits the number of items that can be exported via metadata export scripts. |\n| `clarin.token.encryption.secret` | | |\n| `clarin.token.max.expiration.time.in.days` | | |\n| `config.admin.updateable.files` | `empty / item-submission.xml` | Defines configuration files updatable via the Admin API. |\n| `curate.checklinks.max-redirect` | `0` | Sets the maximum number of redirects allowed for the link checker curation task. |\n| `curate.checklist.ignore` | | |\n| `discovery.index.item.submitter.enabled` | `false` | Controls whether submitter information is indexed in the search core. |\n| `dspace.dir` | | |\n| `dspace.name` | | |\n| `dspace.server.ssr.url` | `${dspace.server.url}` | Backend URL used by the frontend during Server-Side Rendering (SSR). |\n| `dspace.server.url` | | |\n| `dspace.ui.url` | | |\n| `handle.canonical.prefix` | | |\n| `http.proxy.host` | | |\n| `http.proxy.hosts-to-ignore` | `127.0.0.1, localhost` | List of hosts to ignore when connecting via a proxy. |\n| `http.proxy.port` | | |\n| `item.view.total.downloads.enabled` | `false` | Controls whether to show total download counts for items. |\n| `lr.pid.service.pass` | | |\n| `lr.pid.service.url` | | |\n| `lr.pid.service.user` | | |\n| `lr.statistics.api.auth.token` | `empty` | Authentication token for the statistics API. |\n| `lr.statistics.api.cached.url` |  | Cached URL for statistics. |\n| `lr.statistics.api.mode` | | |\n| `lr.statistics.api.site_id` | `5` | Site ID for the statistics provider. |\n| `lr.statistics.api.url` |  | URL for the Matomo/Statistics API. |\n| `lr.statistics.keep.reports` | | |\n| `lr.statistics.report.path` | `${dspace.dir}/matomo_reports` | Local path to store Matomo reports. |\n| `management.health.seo.enabled` | `false` | Disables the SEO health indicator for tests. |\n| `oai.harvester.acceptedHandleServer` | | |\n| `oai.harvester.rejectedHandlePrefix` | | |\n| `orcid.revoke-url` | `${orcid.domain-url}/oauth/revoke` | URL to revoke ORCID access. |\n| `Plugin Named: EmbargoInfoCheck` | `Embargo check` | Registers a health check for embargo status. |\n| `Plugin Named: ItemHandleChecker` | `checkhandles` | Registers a curation task to check item handles. |\n| `Plugin Named: ItemMetadataQAChecker` | `metadataqa` | Registers a curation task for metadata quality assurance. |\n| `rest.cors.allowed-origins` | | |\n| `s3.download.direct.enabled` | | |\n| `script.solr-database-resync.batch-size` | | |\n| `textextractor.max-array` | `1000000` | Maximum record buffer size for text extraction. (Defaulted to 1,000,000) |\n| `textextractor.max-chars` | | |\n| `user.registration` | `true` | Enables user registration for tests. |\n| `versioning.submitterCanCreateNewVersion` | `true` | Allows submitters to create new versions of items. |\n| `versioning.unarchive.previous.version` | `false` | Keeps previous item versions archived instead of unarchiving them. |\n| `webui.content_disposition_format` | | |\n| `webui.submit.upload.required` | `false` | Allows submitters to skip the file upload step. |\n| `websvc.opensearch.max_num_of_items_per_request` | `100` | Limits the number of items returned per OpenSearch request. |\n| `workflow.reviewer.file-edit` | | |\n\n## [WIP] What's Changed\n* Issue #1150 matomo reports by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1214\n* issue 1233: requiredmetadata curation task - fix NPE + few other issues by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1245\n* Add comprehensive copilot instructions for CLARIN-DSpace repository by @Copilot in https://github.com/ufal/clarin-dspace/pull/1255\n* Issue #1250 by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1251\n* Issue 1253: clarin-dspace will not unarchive previous item version, when new item version is created by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1258\n* fixes issue ufal/dspace#1267 by @kosarko in https://github.com/ufal/clarin-dspace/pull/1268\n* Fixing RequiredMetadataIT by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1273\n* Issue #1217 epic handles by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1221\n* Issue #1259 - Personal Access Tokens by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1260\n* Issue #1269 - Curation task for checking handles by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1274\n* fixed ItemHandleCheckerIT test by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1277\n* Issue 1217: EPIC Handle API fix: add links to search response by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1283\n* Fixed ResourcePolicyRestRepositoryIT test failing after clock was switched to winter time by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1289\n* Issue #1072 file previews by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1287\n* Issue-1084: allow existing users to use name/password authentication by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1288\n* Issue 1295: Allow to submit item with only metadata - with no need to set Clarin License by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1302\n* Show the (user provided) bitstream description by @kosarko in https://github.com/ufal/clarin-dspace/pull/1306\n* Issue 1266: dc.date.available and dc.relation.replaces metadata not cleared properly by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1307\n* Port ItemMetadataQAChecker curation task from v5 to v7 by @Copilot in https://github.com/ufal/clarin-dspace/pull/1312\n* Issue 1313: fixed error when file preview is not generated for bitstream with store_number = 77 by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1318\n* Issue 1315: Store file preview to database when file preview is created on Item Page load. by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1316\n* Issue 1319: do not copy dc.identifier.doi metadata when new item version is created by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1320\n* dataquest-dev/dtq-dev -> lindat sync by @kosarko in https://github.com/ufal/clarin-dspace/pull/1282\n\n## New Contributors\n* @Copilot made their first contribution in https://github.com/ufal/clarin-dspace/pull/1255\n\n**Full Changelog**: https://github.com/ufal/clarin-dspace/compare/sync-lindat-2025.07.16502729677...2026.1-rc1",
+            "runtimePlatform": "JVM",
+            "softwareRequirements": [
+                {
+                    "name": "additions",
+                    "version": "7.6.5"
+                },
+                {
+                    "name": "annotations",
+                    "version": "3.0.1u2"
+                },
+                {
+                    "name": "ant",
+                    "version": "1.10.15"
+                },
+                {
+                    "name": "apache-jena-libs",
+                    "version": "${jena.version}"
+                },
+                {
+                    "name": "apache-mime4j-core",
+                    "version": "0.8.12"
+                },
+                {
+                    "name": "asm",
+                    "version": "8.0.1"
+                },
+                {
+                    "name": "bcpkix-jdk18on",
+                    "version": "${bouncycastle.version}"
+                },
+                {
+                    "name": "bcprov-jdk18on",
+                    "version": "${bouncycastle.version}"
+                },
+                {
+                    "name": "bcutil-jdk18on",
+                    "version": "${bouncycastle.version}"
+                },
+                {
+                    "name": "cache-api",
+                    "version": "${jcache-version}"
+                },
+                {
+                    "name": "classmate",
+                    "version": "1.7.0"
+                },
+                {
+                    "name": "cnri-servlet-container",
+                    "version": "3.1.0"
+                },
+                {
+                    "name": "commons-beanutils",
+                    "version": "1.11.0"
+                },
+                {
+                    "name": "commons-cli",
+                    "version": "1.9.0"
+                },
+                {
+                    "name": "commons-codec",
+                    "version": "1.18.0"
+                },
+                {
+                    "name": "commons-collections4",
+                    "version": "4.5.0"
+                },
+                {
+                    "name": "commons-compress",
+                    "version": "1.27.1"
+                },
+                {
+                    "name": "commons-configuration2",
+                    "version": "2.12.0"
+                },
+                {
+                    "name": "commons-dbcp2",
+                    "version": "2.13.0"
+                },
+                {
+                    "name": "commons-io",
+                    "version": "2.19.0"
+                },
+                {
+                    "name": "commons-lang3",
+                    "version": "3.17.0"
+                },
+                {
+                    "name": "commons-logging",
+                    "version": "1.3.5"
+                },
+                {
+                    "name": "commons-pool2",
+                    "version": "2.12.1"
+                },
+                {
+                    "name": "commons-text",
+                    "version": "1.13.1"
+                },
+                {
+                    "name": "commons-validator",
+                    "version": "1.9.0"
+                },
+                {
+                    "name": "dspace-api-lang",
+                    "version": "[7.0.0,8.0.0)"
+                },
+                {
+                    "name": "dspace-iiif",
+                    "version": "7.6.5"
+                },
+                {
+                    "name": "dspace-oai",
+                    "version": "7.6.5"
+                },
+                {
+                    "name": "dspace-rdf",
+                    "version": "7.6.5"
+                },
+                {
+                    "name": "dspace-server-webapp",
+                    "version": "7.6.5"
+                },
+                {
+                    "name": "dspace-services",
+                    "version": "7.6.5"
+                },
+                {
+                    "name": "dspace-sword",
+                    "version": "7.6.5"
+                },
+                {
+                    "name": "dspace-swordv2",
+                    "version": "7.6.5"
+                },
+                {
+                    "name": "error_prone_core",
+                    "version": "${errorprone.version}"
+                },
+                {
+                    "name": "fontbox",
+                    "version": "${pdfbox-version}"
+                },
+                {
+                    "name": "google-api-client",
+                    "version": "1.35.2"
+                },
+                {
+                    "name": "google-api-services-analytics",
+                    "version": "v3-rev145-1.23.0"
+                },
+                {
+                    "name": "google-http-client",
+                    "version": "1.47.0"
+                },
+                {
+                    "name": "google-http-client-gson",
+                    "version": "1.47.0"
+                },
+                {
+                    "name": "google-http-client-jackson2",
+                    "version": "1.47.0"
+                },
+                {
+                    "name": "google-oauth-client",
+                    "version": "1.39.0"
+                },
+                {
+                    "name": "grpc-context",
+                    "version": "1.73.0"
+                },
+                {
+                    "name": "guava",
+                    "version": "32.1.3-jre"
+                },
+                {
+                    "name": "h2",
+                    "version": "2.3.232"
+                },
+                {
+                    "name": "hamcrest",
+                    "version": "2.2"
+                },
+                {
+                    "name": "hamcrest-core",
+                    "version": "2.2"
+                },
+                {
+                    "name": "handle",
+                    "version": "9.3.2"
+                },
+                {
+                    "name": "hibernate-core",
+                    "version": "${hibernate.version}"
+                },
+                {
+                    "name": "hibernate-jcache",
+                    "version": "${hibernate.version}"
+                },
+                {
+                    "name": "hibernate-jpamodelgen",
+                    "version": "${hibernate.version}"
+                },
+                {
+                    "name": "hibernate-validator",
+                    "version": "${hibernate-validator.version}"
+                },
+                {
+                    "name": "http2-common",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "http2-server",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "httpclient",
+                    "version": "4.5.14"
+                },
+                {
+                    "name": "httpcore",
+                    "version": "4.4.16"
+                },
+                {
+                    "name": "httpmime",
+                    "version": "4.5.14"
+                },
+                {
+                    "name": "icu4j",
+                    "version": "62.2"
+                },
+                {
+                    "name": "jackcess",
+                    "version": "4.0.8"
+                },
+                {
+                    "name": "jackson-annotations",
+                    "version": "${jackson.version}"
+                },
+                {
+                    "name": "jackson-core",
+                    "version": "${jackson.version}"
+                },
+                {
+                    "name": "jackson-databind",
+                    "version": "${jackson-databind.version}"
+                },
+                {
+                    "name": "javax.annotation-api",
+                    "version": "${javax-annotation.version}"
+                },
+                {
+                    "name": "javax.mail",
+                    "version": "1.6.2"
+                },
+                {
+                    "name": "javax.servlet-api",
+                    "version": "3.1.0"
+                },
+                {
+                    "name": "jaxb-api",
+                    "version": "${jaxb-api.version}"
+                },
+                {
+                    "name": "jaxb-runtime",
+                    "version": "${jaxb-runtime.version}"
+                },
+                {
+                    "name": "jaxen",
+                    "version": "2.0.0"
+                },
+                {
+                    "name": "jboss-logging",
+                    "version": "3.6.1.Final"
+                },
+                {
+                    "name": "jcl-over-slf4j",
+                    "version": "${slf4j.version}"
+                },
+                {
+                    "name": "jdom2",
+                    "version": "2.0.6.1"
+                },
+                {
+                    "name": "jetty-alpn-java-server",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "jetty-deploy",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "jetty-http",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "jetty-io",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "jetty-server",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "jetty-servlet",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "jetty-servlets",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "jetty-util",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "jetty-webapp",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "jetty-xml",
+                    "version": "${jetty.version}"
+                },
+                {
+                    "name": "joda-time",
+                    "version": "2.14.0"
+                },
+                {
+                    "name": "json-path",
+                    "version": "${json-path.version}"
+                },
+                {
+                    "name": "json-path-assert",
+                    "version": "${json-path.version}"
+                },
+                {
+                    "name": "json-smart",
+                    "version": "2.5.2"
+                },
+                {
+                    "name": "jsr305",
+                    "version": "3.0.2"
+                },
+                {
+                    "name": "junit",
+                    "version": "4.13.2"
+                },
+                {
+                    "name": "log4j-1.2-api",
+                    "version": "${log4j.version}"
+                },
+                {
+                    "name": "log4j-api",
+                    "version": "${log4j.version}"
+                },
+                {
+                    "name": "log4j-core",
+                    "version": "${log4j.version}"
+                },
+                {
+                    "name": "log4j-over-slf4j",
+                    "version": "${slf4j.version}"
+                },
+                {
+                    "name": "lucene-analyzers-icu",
+                    "version": "${solr.client.version}"
+                },
+                {
+                    "name": "lucene-analyzers-smartcn",
+                    "version": "${solr.client.version}"
+                },
+                {
+                    "name": "lucene-analyzers-stempel",
+                    "version": "${solr.client.version}"
+                },
+                {
+                    "name": "lucene-core",
+                    "version": "${solr.client.version}"
+                },
+                {
+                    "name": "mets",
+                    "version": "1.5.2"
+                },
+                {
+                    "name": "mockito-inline",
+                    "version": "3.12.4"
+                },
+                {
+                    "name": "mockwebserver",
+                    "version": "4.12.0"
+                },
+                {
+                    "name": "oclc-harvester2",
+                    "version": "1.0.0"
+                },
+                {
+                    "name": "pdfbox",
+                    "version": "${pdfbox-version}"
+                },
+                {
+                    "name": "postgresql",
+                    "version": "${postgresql.driver.version}"
+                },
+                {
+                    "name": "rome",
+                    "version": "${rome.version}"
+                },
+                {
+                    "name": "rome-modules",
+                    "version": "${rome.version}"
+                },
+                {
+                    "name": "rome-utils",
+                    "version": "${rome.version}"
+                },
+                {
+                    "name": "slf4j-api",
+                    "version": "${slf4j.version}"
+                },
+                {
+                    "name": "slf4j-jdk14",
+                    "version": "${slf4j.version}"
+                },
+                {
+                    "name": "solr-solrj",
+                    "version": "${solr.client.version}"
+                },
+                {
+                    "name": "spring-aop",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "spring-beans",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "spring-boot-starter-test",
+                    "version": "${spring-boot.version}"
+                },
+                {
+                    "name": "spring-context",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "spring-context-support",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "spring-core",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "spring-expression",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "spring-jdbc",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "spring-orm",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "spring-test",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "spring-tx",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "spring-web",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "spring-webmvc",
+                    "version": "${spring.version}"
+                },
+                {
+                    "name": "tika-core",
+                    "version": "${tika.version}"
+                },
+                {
+                    "name": "tika-parsers-standard-package",
+                    "version": "${tika.version}"
+                },
+                {
+                    "name": "xercesImpl",
+                    "version": "2.12.2"
+                },
+                {
+                    "name": "xml-apis",
+                    "version": "1.4.01"
+                },
+                {
+                    "name": "xom",
+                    "version": "1.3.9"
+                }
+            ],
+            "version": "2026.1-rc1"
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/framesense/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode",
+            "author": [
+                {
+                    "@id": "https://github.com/kingsdigitallab",
+                    "@type": "Organization",
+                    "name": "King's Digital Lab"
+                }
+            ],
+            "codeRepository": "https://github.com/kingsdigitallab/framesense",
+            "dateCreated": "2025-06-17",
+            "description": "A modular command-line tool to process video collections.",
+            "identifier": "framesense",
+            "issueTracker": "https://github.com/kingsdigitallab/framesense/issues",
+            "keywords": [
+                "command-line-tool",
+                "reusable",
+                "video-processing"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/MIT",
+                "name": "MIT"
+            },
+            "name": "framesense",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/framesense/"
+            },
+            "programmingLanguage": "Python",
+            "softwareRequirements": [
+                "* python 3.10+ * Docker or Singularity",
+                {
+                    "name": "python-dotenv",
+                    "version": "==1.1.0"
+                },
+                {
+                    "name": "spython",
+                    "version": "==0.3.14"
+                }
+            ]
+        },
+        {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "author": [
+                {
+                    "@id": "https://github.com/alexandroskoliousis",
+                    "@type": "Person",
+                    "familyName": "Koliousis",
+                    "givenName": "Alexandros"
+                },
+                {
+                    "@id": "https://github.com/amil-m",
+                    "@type": "Person",
+                    "familyName": "Mohanan",
+                    "givenName": "Amil"
+                },
+                {
+                    "@id": "https://orcid.org/0000-0003-2478-6151",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Northeastern University, London"
+                    },
+                    "familyName": "Ball",
+                    "givenName": "Brian"
+                },
+                {
+                    "@id": "https://github.com/Prudhvivuda",
+                    "@type": "Person",
+                    "familyName": "Vuda",
+                    "givenName": "Prudhvi"
+                },
+                {
+                    "@id": "https://github.com/sudopluto",
+                    "@type": "Person",
+                    "familyName": "Sharma",
+                    "givenName": "Pranav"
+                },
+                {
+                    "@id": "https://github.com/PujithaSaiTulasi",
+                    "@type": "Person",
+                    "familyName": "Muddhu",
+                    "givenName": "Pujitha Sai Tulasi"
+                }
+            ],
+            "codeRepository": "https://github.com/alexandroskoliousis/polygraphs",
+            "contIntegration": {
+                "@id": "https://raw.githubusercontent.com/alexandroskoliousis/polygraphs/main/.github/workflows/deploy.yml"
+            },
+            "continuousIntegration": {
+                "@id": "https://raw.githubusercontent.com/alexandroskoliousis/polygraphs/main/.github/workflows/deploy.yml"
+            },
+            "dateCreated": "2021-04-16",
+            "description": "Philosophical simulations (epistemology)",
+            "identifier": "polygraphs",
+            "issueTracker": "https://github.com/alexandroskoliousis/polygraphs/issues",
+            "keywords": [
+                "epistemology",
+                "philosophy",
+                "simulation"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/MIT",
+                "name": "MIT"
+            },
+            "name": "polygraphs",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/"
+            },
+            "programmingLanguage": [
+                "Jupyter Notebook",
+                "Python"
+            ],
+            "referencePublication": {
+                "@type": "ScholarlyArticle",
+                "author": [
+                    {
+                        "@id": "https://orcid.org/0000-0003-2478-6151",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "Northeastern University, London"
+                        },
+                        "familyName": "Ball",
+                        "givenName": "Brian"
+                    },
+                    {
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "Northeastern University, London"
+                        },
+                        "familyName": "Koliousis",
+                        "givenName": "Alexandros"
+                    },
+                    {
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "University of Bristol"
+                        },
+                        "familyName": "Peacey",
+                        "givenName": "Mike"
+                    }
+                ],
+                "datePublished": "2024-01-31",
+                "identifier": "https://doi.org/10.1057/s41599-024-02619-z",
+                "name": "Computational philosophy: reflections on the PolyGraphs project",
+                "url": "https://www.nature.com/articles/s41599-024-02619-z"
+            },
+            "softwareRequirements": [
+                {
+                    "name": "dgl",
+                    "version": "2.1.0"
+                },
+                "ipywidgets",
+                "jupyterlab",
+                "networkx",
+                "notebook",
+                "numpy",
+                {
+                    "name": "python",
+                    "version": "3.11"
+                },
+                {
+                    "name": "pytorch",
+                    "version": "2.2.0"
+                },
+                "pyyaml",
+                "seaborn",
+                {
+                    "name": "setuptools",
+                    "version": ">=61.0"
+                },
+                "six",
+                "torch",
+                {
+                    "name": "tqdm",
+                    "version": "4.64.1"
+                }
+            ]
         },
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/",

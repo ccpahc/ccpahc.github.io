@@ -1,0 +1,150 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/3.0",
+        "https://w3id.org/software-iodata",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@id": "https://github.com/alexandroskoliousis",
+            "@type": "Person",
+            "familyName": "Koliousis",
+            "givenName": "Alexandros"
+        },
+        {
+            "@id": "https://github.com/amil-m",
+            "@type": "Person",
+            "familyName": "Mohanan",
+            "givenName": "Amil"
+        },
+        {
+            "@id": "https://orcid.org/0000-0003-2478-6151",
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Northeastern University, London"
+            },
+            "familyName": "Ball",
+            "givenName": "Brian"
+        },
+        {
+            "@id": "https://github.com/Prudhvivuda",
+            "@type": "Person",
+            "familyName": "Vuda",
+            "givenName": "Prudhvi"
+        },
+        {
+            "@id": "https://github.com/sudopluto",
+            "@type": "Person",
+            "familyName": "Sharma",
+            "givenName": "Pranav"
+        },
+        {
+            "@id": "https://github.com/PujithaSaiTulasi",
+            "@type": "Person",
+            "familyName": "Muddhu",
+            "givenName": "Pujitha Sai Tulasi"
+        }
+    ],
+    "codeRepository": "https://github.com/alexandroskoliousis/polygraphs",
+    "contIntegration": {
+        "@id": "https://raw.githubusercontent.com/alexandroskoliousis/polygraphs/main/.github/workflows/deploy.yml"
+    },
+    "continuousIntegration": {
+        "@id": "https://raw.githubusercontent.com/alexandroskoliousis/polygraphs/main/.github/workflows/deploy.yml"
+    },
+    "dateCreated": "2021-04-16",
+    "description": "Philosophical simulations (epistemology)",
+    "identifier": "polygraphs",
+    "issueTracker": "https://github.com/alexandroskoliousis/polygraphs/issues",
+    "keywords": [
+        "epistemology",
+        "philosophy",
+        "simulation"
+    ],
+    "license": {
+        "@id": "http://spdx.org/licenses/MIT",
+        "name": "MIT"
+    },
+    "name": "polygraphs",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/"
+    },
+    "programmingLanguage": [
+        "Jupyter Notebook",
+        "Python"
+    ],
+    "referencePublication": {
+        "@type": "ScholarlyArticle",
+        "author": [
+            {
+                "@id": "https://orcid.org/0000-0003-2478-6151",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "Northeastern University, London"
+                },
+                "familyName": "Ball",
+                "givenName": "Brian"
+            },
+            {
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "Northeastern University, London"
+                },
+                "familyName": "Koliousis",
+                "givenName": "Alexandros"
+            },
+            {
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "University of Bristol"
+                },
+                "familyName": "Peacey",
+                "givenName": "Mike"
+            }
+        ],
+        "datePublished": "2024-01-31",
+        "identifier": "https://doi.org/10.1057/s41599-024-02619-z",
+        "name": "Computational philosophy: reflections on the PolyGraphs project",
+        "url": "https://www.nature.com/articles/s41599-024-02619-z"
+    },
+    "softwareRequirements": [
+        {
+            "name": "dgl",
+            "version": "2.1.0"
+        },
+        "ipywidgets",
+        "jupyterlab",
+        "networkx",
+        "notebook",
+        "numpy",
+        {
+            "name": "python",
+            "version": "3.11"
+        },
+        {
+            "name": "pytorch",
+            "version": "2.2.0"
+        },
+        "pyyaml",
+        "seaborn",
+        {
+            "name": "setuptools",
+            "version": ">=61.0"
+        },
+        "six",
+        "torch",
+        {
+            "name": "tqdm",
+            "version": "4.64.1"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/3.0",
+        "https://w3id.org/software-iodata",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@id": "https://github.com/DelphDem",
+            "@type": "Person",
+            "familyName": "Demelas",
+            "givenName": "Delphine"
+        }
+    ],
+    "codeRepository": "https://github.com/DelphDem/Ed2TEI",
+    "dateCreated": "2024-10-01",
+    "description": "Python package designed to convert critical editions into structured TEI XML format",
+    "identifier": "Ed2TEI",
+    "issueTracker": "https://github.com/DelphDem/Ed2TEI/issues",
+    "license": {
+        "@id": "http://spdx.org/licenses/MIT",
+        "name": "MIT"
+    },
+    "name": "Ed2TEI",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/"
+    },
+    "programmingLanguage": "Python",
+    "softwareRequirements": [
+        {
+            "name": "setuptools",
+            "version": ">=45"
+        },
+        "wheel"
+    ]
+}

@@ -47,44 +47,76 @@
 
 <div class="tab-panel" id="filters"><p class="cm2h-filters-title">Filters</p>
 <button x-on:click="clear_filters()">Clear all filters ▼</button>
-<ul><li><label>Interface type</label><ul>
-<li title="Sorry, we don't know what kind of interfaces this software provides. No interface types have been specified or could be automatically extracted."><input id="interfacetype_unknown" type="checkbox" x-data="{ slug: 'interfacetype_unknown' }" x-on:click="toggle_filter(slug)"/> <label for="interfacetype_unknown">Unknown</label></li>
-</ul></li></ul>
+
 
 <ul><li><label>Category (unassorted schemes)</label><ul>
+<li title="no further description available"><input id="category_archaeology" type="checkbox" x-data="{ slug: 'category_archaeology' }" x-on:click="toggle_filter(slug)"/> <label for="category_archaeology">Archaeology</label></li>
 <li title="no further description available"><input id="category_softwaresourcecode" type="checkbox" x-data="{ slug: 'category_softwaresourcecode' }" x-on:click="toggle_filter(slug)"/> <label for="category_softwaresourcecode">SoftwareSourceCode</label></li>
 <li title="no further description available"><input id="category_49ae131db03704bde3517bd1ab945fc6" type="checkbox" x-data="{ slug: 'category_49ae131db03704bde3517bd1ab945fc6' }" x-on:click="toggle_filter(slug)"/> <label for="category_49ae131db03704bde3517bd1ab945fc6">SoftwareSourceCode,SoftwareApplication</label></li>
 </ul></li></ul>
 <ul><li><label>Keywords</label><ul>
+<li title="no further description available"><input id="keywords_3d_point_clouds" type="checkbox" x-data="{ slug: 'keywords_3d_point_clouds' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_3d_point_clouds">3d-point-clouds</label></li>
 <li title="no further description available"><input id="keywords_ahrc" type="checkbox" x-data="{ slug: 'keywords_ahrc' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_ahrc">ahrc</label></li>
+<li title="no further description available"><input id="keywords_ai" type="checkbox" x-data="{ slug: 'keywords_ai' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_ai">ai</label></li>
 <li title="no further description available"><input id="keywords_ancient_greek" type="checkbox" x-data="{ slug: 'keywords_ancient_greek' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_ancient_greek">ancient greek</label></li>
+<li title="no further description available"><input id="keywords_archaeological_dating" type="checkbox" x-data="{ slug: 'keywords_archaeological_dating' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_archaeological_dating">archaeological dating</label></li>
+<li title="no further description available"><input id="keywords_archaeology" type="checkbox" x-data="{ slug: 'keywords_archaeology' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_archaeology">archaeology</label></li>
 <li title="no further description available"><input id="keywords_archives" type="checkbox" x-data="{ slug: 'keywords_archives' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_archives">archives</label></li>
+<li title="no further description available"><input id="keywords_audio_generation" type="checkbox" x-data="{ slug: 'keywords_audio_generation' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_audio_generation">audio-generation</label></li>
+<li title="no further description available"><input id="keywords_backend" type="checkbox" x-data="{ slug: 'keywords_backend' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_backend">backend</label></li>
 <li title="no further description available"><input id="keywords_book_history" type="checkbox" x-data="{ slug: 'keywords_book_history' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_book_history">book-history</label></li>
 <li title="no further description available"><input id="keywords_british_library" type="checkbox" x-data="{ slug: 'keywords_british_library' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_british_library">british library</label></li>
 <li title="no further description available"><input id="keywords_collection" type="checkbox" x-data="{ slug: 'keywords_collection' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_collection">collection</label></li>
+<li title="no further description available"><input id="keywords_command_line_tool" type="checkbox" x-data="{ slug: 'keywords_command_line_tool' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_command_line_tool">command-line-tool</label></li>
 <li title="no further description available"><input id="keywords_computer_vision" type="checkbox" x-data="{ slug: 'keywords_computer_vision' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_computer_vision">computer-vision</label></li>
 <li title="no further description available"><input id="keywords_cultural_heritage" type="checkbox" x-data="{ slug: 'keywords_cultural_heritage' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_cultural_heritage">cultural-heritage</label></li>
+<li title="no further description available"><input id="keywords_deep_learning" type="checkbox" x-data="{ slug: 'keywords_deep_learning' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_deep_learning">deep-learning</label></li>
+<li title="no further description available"><input id="keywords_digital_asset_management" type="checkbox" x-data="{ slug: 'keywords_digital_asset_management' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_digital_asset_management">digital asset management</label></li>
 <li title="no further description available"><input id="keywords_dinov2" type="checkbox" x-data="{ slug: 'keywords_dinov2' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_dinov2">dinov2</label></li>
 <li title="no further description available"><input id="keywords_discovering" type="checkbox" x-data="{ slug: 'keywords_discovering' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_discovering">discovering</label></li>
+<li title="no further description available"><input id="keywords_dspace" type="checkbox" x-data="{ slug: 'keywords_dspace' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_dspace">dspace</label></li>
 <li title="no further description available"><input id="keywords_ecco" type="checkbox" x-data="{ slug: 'keywords_ecco' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_ecco">ecco</label></li>
 <li title="no further description available"><input id="keywords_eighteenth_century" type="checkbox" x-data="{ slug: 'keywords_eighteenth_century' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_eighteenth_century">eighteenth-century</label></li>
+<li title="no further description available"><input id="keywords_epistemology" type="checkbox" x-data="{ slug: 'keywords_epistemology' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_epistemology">epistemology</label></li>
 <li title="no further description available"><input id="keywords_extracting" type="checkbox" x-data="{ slug: 'keywords_extracting' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_extracting">extracting</label></li>
 <li title="no further description available"><input id="keywords_fine_tuning" type="checkbox" x-data="{ slug: 'keywords_fine_tuning' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_fine_tuning">fine-tuning</label></li>
+<li title="no further description available"><input id="keywords_foundation_models" type="checkbox" x-data="{ slug: 'keywords_foundation_models' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_foundation_models">foundation-models</label></li>
 <li title="no further description available"><input id="keywords_glam" type="checkbox" x-data="{ slug: 'keywords_glam' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_glam">glam</label></li>
+<li title="no further description available"><input id="keywords_gpt" type="checkbox" x-data="{ slug: 'keywords_gpt' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_gpt">gpt</label></li>
 <li title="no further description available"><input id="keywords_historical_linguistics" type="checkbox" x-data="{ slug: 'keywords_historical_linguistics' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_historical_linguistics">historical linguistics</label></li>
+<li title="no further description available"><input id="keywords_history" type="checkbox" x-data="{ slug: 'keywords_history' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_history">history</label></li>
 <li title="no further description available"><input id="keywords_hpc" type="checkbox" x-data="{ slug: 'keywords_hpc' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_hpc">hpc</label></li>
+<li title="no further description available"><input id="keywords_huggingface" type="checkbox" x-data="{ slug: 'keywords_huggingface' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_huggingface">huggingface</label></li>
+<li title="no further description available"><input id="keywords_image_search" type="checkbox" x-data="{ slug: 'keywords_image_search' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_image_search">image search</label></li>
 <li title="no further description available"><input id="keywords_image_classification" type="checkbox" x-data="{ slug: 'keywords_image_classification' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_image_classification">image-classification</label></li>
 <li title="no further description available"><input id="keywords_image_processing" type="checkbox" x-data="{ slug: 'keywords_image_processing' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_image_processing">image-processing</label></li>
 <li title="no further description available"><input id="keywords_internet_archive" type="checkbox" x-data="{ slug: 'keywords_internet_archive' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_internet_archive">internet-archive</label></li>
+<li title="no further description available"><input id="keywords_large_language_model" type="checkbox" x-data="{ slug: 'keywords_large_language_model' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_large_language_model">large language model</label></li>
 <li title="no further description available"><input id="keywords_latin" type="checkbox" x-data="{ slug: 'keywords_latin' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_latin">latin</label></li>
+<li title="no further description available"><input id="keywords_llama" type="checkbox" x-data="{ slug: 'keywords_llama' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_llama">llama</label></li>
+<li title="no further description available"><input id="keywords_llm" type="checkbox" x-data="{ slug: 'keywords_llm' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_llm">llm</label></li>
+<li title="no further description available"><input id="keywords_llms" type="checkbox" x-data="{ slug: 'keywords_llms' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_llms">llms</label></li>
 <li title="no further description available"><input id="keywords_mapping" type="checkbox" x-data="{ slug: 'keywords_mapping' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_mapping">mapping</label></li>
 <li title="no further description available"><input id="keywords_memento" type="checkbox" x-data="{ slug: 'keywords_memento' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_memento">memento</label></li>
 <li title="no further description available"><input id="keywords_museums" type="checkbox" x-data="{ slug: 'keywords_museums' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_museums">museums</label></li>
+<li title="no further description available"><input id="keywords_music_generation" type="checkbox" x-data="{ slug: 'keywords_music_generation' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_music_generation">music-generation</label></li>
+<li title="no further description available"><input id="keywords_newspapers" type="checkbox" x-data="{ slug: 'keywords_newspapers' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_newspapers">newspapers</label></li>
+<li title="no further description available"><input id="keywords_ocr" type="checkbox" x-data="{ slug: 'keywords_ocr' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_ocr">ocr</label></li>
+<li title="no further description available"><input id="keywords_open_source" type="checkbox" x-data="{ slug: 'keywords_open_source' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_open_source">open-source</label></li>
+<li title="no further description available"><input id="keywords_philosophy" type="checkbox" x-data="{ slug: 'keywords_philosophy' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_philosophy">philosophy</label></li>
+<li title="no further description available"><input id="keywords_point_cloud" type="checkbox" x-data="{ slug: 'keywords_point_cloud' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_point_cloud">point-cloud</label></li>
 <li title="no further description available"><input id="keywords_printers_ornaments" type="checkbox" x-data="{ slug: 'keywords_printers_ornaments' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_printers_ornaments">printers-ornaments</label></li>
+<li title="no further description available"><input id="keywords_reusable" type="checkbox" x-data="{ slug: 'keywords_reusable' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_reusable">reusable</label></li>
 <li title="no further description available"><input id="keywords_semantic" type="checkbox" x-data="{ slug: 'keywords_semantic' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_semantic">semantic</label></li>
 <li title="no further description available"><input id="keywords_semantic_change" type="checkbox" x-data="{ slug: 'keywords_semantic_change' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_semantic_change">semantic-change</label></li>
+<li title="no further description available"><input id="keywords_simulation" type="checkbox" x-data="{ slug: 'keywords_simulation' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_simulation">simulation</label></li>
 <li title="no further description available"><input id="keywords_slurm" type="checkbox" x-data="{ slug: 'keywords_slurm' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_slurm">slurm</label></li>
+<li title="no further description available"><input id="keywords_statistics" type="checkbox" x-data="{ slug: 'keywords_statistics' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_statistics">statistics</label></li>
+<li title="no further description available"><input id="keywords_style_transfers" type="checkbox" x-data="{ slug: 'keywords_style_transfers' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_style_transfers">style-transfers</label></li>
+<li title="no further description available"><input id="keywords_video_processing" type="checkbox" x-data="{ slug: 'keywords_video_processing' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_video_processing">video-processing</label></li>
+<li title="no further description available"><input id="keywords_visual_search_engine" type="checkbox" x-data="{ slug: 'keywords_visual_search_engine' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_visual_search_engine">visual search engine</label></li>
 <li title="no further description available"><input id="keywords_visualisation" type="checkbox" x-data="{ slug: 'keywords_visualisation' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_visualisation">visualisation</label></li>
+<li title="no further description available"><input id="keywords_voice_cloning" type="checkbox" x-data="{ slug: 'keywords_voice_cloning' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_voice_cloning">voice-cloning</label></li>
 <li title="no further description available"><input id="keywords_wayback_machine" type="checkbox" x-data="{ slug: 'keywords_wayback_machine' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_wayback_machine">wayback-machine</label></li>
 <li title="no further description available"><input id="keywords_web_archives" type="checkbox" x-data="{ slug: 'keywords_web_archives' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_web_archives">web-archives</label></li>
 <li title="no further description available"><input id="keywords_webpage_metrics" type="checkbox" x-data="{ slug: 'keywords_webpage_metrics' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_webpage_metrics">webpage-metrics</label></li>
@@ -94,8 +126,444 @@
 </div>
 </div>
 <div class="maincolumn">
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/amads/" class="card softwaresourcecode" id="amads" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="amads/" title="Go to the overview page for this tool">
+
+            amads
+
+            </a>
+</span>
+<span class="version">
+<span property="schema:version">v1.0.3
+</span>
+</span></h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/music-computing" typeof="http://schema.org/Organization">
+<i class="fa fa-users"></i> 
+                         </span>
+</li>
+<li class="maintainer"> <span about="https://orcid.org/0000-0003-0722-3074" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Mark</span>
+<span property="schema:familyName">Gotham</span>
+</span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H52a12cc28f1f689a" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Roger</span>
+<span property="schema:familyName">Dannenberg</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">A toolkit of algorithms and resources from published literature for symbolic music analysis.</em> [<a href="amads/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/MIT"><i class="fa fa-copyright" title="License: MIT"></i></a>
+<a href="https://raw.githubusercontent.com/music-computing/amads/main/.github/workflows/documentation.yml"><i class="fa fa-check" title="Continuous Integration (icon not indicative of results!)"></i></a>
+<a href="https://zenodo.org/doi/10.5281/zenodo.14938027"><i class="fa fa-quote-right" title='Reference Publication: Keeping Score: Computational Methods for the Analysis of Encoded ("Symbolic") Musical Scores'></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/music-computing/amads" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2024-02-03</span>
+</div>
+<div class="dateModified">
+        Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2026-05-04</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/" class="card softwaresourcecode" id="clarin-dspace" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_open_source', 'keywords_dspace', 'keywords_backend', 'keywords_digital_asset_management']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="clarin-dspace/" title="Go to the overview page for this tool">
+
+            clarin-dspace
+
+            </a>
+</span>
+<span class="version">
+<a href="## [WIP] Steps to upgrade existing installations
+
+dspace-angular:
+git pull (new docker compose files and default bind mounts)
+modify FE_CMD (if set; start:dev needs -dev image); the images are now from Dockerfile.dist and it's now just dspace-ui.json not docker/dspace-ui.json
+
+
+to fix backend permissions on docker host:
+docker inspect $(docker compose -p lindatrepo ps -q dspace) | jq -r '.[] | .Mounts[] | .Source' | while read -r line; do sudo test -d &quot;$line&quot; &amp;&amp; echo &quot;$line&quot;; done | xargs -I {dir} sudo chown -c -R 1100:1100 {dir}
+
+
+/dspace/bin/dspace database migrate ignored
+
+## [WIP] random
+
+Updated the ports to which postgres binds inside the container. No longer need to specify them when entering psql
+```
+docker compose -p proj_name exec dspacedb psql --username=dspace
+```
+
+## [WIP] new config
+| Property Name | Default Value | Description |
+| :--- | :--- | :--- |
+| `assetstore.s3.enabled` | | |
+| `bulkedit.export.max.items` | `500` | Limits the number of items that can be exported via metadata export scripts. |
+| `clarin.token.encryption.secret` | | |
+| `clarin.token.max.expiration.time.in.days` | | |
+| `config.admin.updateable.files` | `empty / item-submission.xml` | Defines configuration files updatable via the Admin API. |
+| `curate.checklinks.max-redirect` | `0` | Sets the maximum number of redirects allowed for the link checker curation task. |
+| `curate.checklist.ignore` | | |
+| `discovery.index.item.submitter.enabled` | `false` | Controls whether submitter information is indexed in the search core. |
+| `dspace.dir` | | |
+| `dspace.name` | | |
+| `dspace.server.ssr.url` | `${dspace.server.url}` | Backend URL used by the frontend during Server-Side Rendering (SSR). |
+| `dspace.server.url` | | |
+| `dspace.ui.url` | | |
+| `handle.canonical.prefix` | | |
+| `http.proxy.host` | | |
+| `http.proxy.hosts-to-ignore` | `127.0.0.1, localhost` | List of hosts to ignore when connecting via a proxy. |
+| `http.proxy.port` | | |
+| `item.view.total.downloads.enabled` | `false` | Controls whether to show total download counts for items. |
+| `lr.pid.service.pass` | | |
+| `lr.pid.service.url` | | |
+| `lr.pid.service.user` | | |
+| `lr.statistics.api.auth.token` | `empty` | Authentication token for the statistics API. |
+| `lr.statistics.api.cached.url` |  | Cached URL for statistics. |
+| `lr.statistics.api.mode` | | |
+| `lr.statistics.api.site_id` | `5` | Site ID for the statistics provider. |
+| `lr.statistics.api.url` |  | URL for the Matomo/Statistics API. |
+| `lr.statistics.keep.reports` | | |
+| `lr.statistics.report.path` | `${dspace.dir}/matomo_reports` | Local path to store Matomo reports. |
+| `management.health.seo.enabled` | `false` | Disables the SEO health indicator for tests. |
+| `oai.harvester.acceptedHandleServer` | | |
+| `oai.harvester.rejectedHandlePrefix` | | |
+| `orcid.revoke-url` | `${orcid.domain-url}/oauth/revoke` | URL to revoke ORCID access. |
+| `Plugin Named: EmbargoInfoCheck` | `Embargo check` | Registers a health check for embargo status. |
+| `Plugin Named: ItemHandleChecker` | `checkhandles` | Registers a curation task to check item handles. |
+| `Plugin Named: ItemMetadataQAChecker` | `metadataqa` | Registers a curation task for metadata quality assurance. |
+| `rest.cors.allowed-origins` | | |
+| `s3.download.direct.enabled` | | |
+| `script.solr-database-resync.batch-size` | | |
+| `textextractor.max-array` | `1000000` | Maximum record buffer size for text extraction. (Defaulted to 1,000,000) |
+| `textextractor.max-chars` | | |
+| `user.registration` | `true` | Enables user registration for tests. |
+| `versioning.submitterCanCreateNewVersion` | `true` | Allows submitters to create new versions of items. |
+| `versioning.unarchive.previous.version` | `false` | Keeps previous item versions archived instead of unarchiving them. |
+| `webui.content_disposition_format` | | |
+| `webui.submit.upload.required` | `false` | Allows submitters to skip the file upload step. |
+| `websvc.opensearch.max_num_of_items_per_request` | `100` | Limits the number of items returned per OpenSearch request. |
+| `workflow.reviewer.file-edit` | | |
+
+## [WIP] What's Changed
+* Issue #1150 matomo reports by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1214
+* issue 1233: requiredmetadata curation task - fix NPE + few other issues by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1245
+* Add comprehensive copilot instructions for CLARIN-DSpace repository by @Copilot in https://github.com/ufal/clarin-dspace/pull/1255
+* Issue #1250 by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1251
+* Issue 1253: clarin-dspace will not unarchive previous item version, when new item version is created by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1258
+* fixes issue ufal/dspace#1267 by @kosarko in https://github.com/ufal/clarin-dspace/pull/1268
+* Fixing RequiredMetadataIT by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1273
+* Issue #1217 epic handles by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1221
+* Issue #1259 - Personal Access Tokens by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1260
+* Issue #1269 - Curation task for checking handles by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1274
+* fixed ItemHandleCheckerIT test by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1277
+* Issue 1217: EPIC Handle API fix: add links to search response by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1283
+* Fixed ResourcePolicyRestRepositoryIT test failing after clock was switched to winter time by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1289
+* Issue #1072 file previews by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1287
+* Issue-1084: allow existing users to use name/password authentication by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1288
+* Issue 1295: Allow to submit item with only metadata - with no need to set Clarin License by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1302
+* Show the (user provided) bitstream description by @kosarko in https://github.com/ufal/clarin-dspace/pull/1306
+* Issue 1266: dc.date.available and dc.relation.replaces metadata not cleared properly by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1307
+* Port ItemMetadataQAChecker curation task from v5 to v7 by @Copilot in https://github.com/ufal/clarin-dspace/pull/1312
+* Issue 1313: fixed error when file preview is not generated for bitstream with store_number = 77 by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1318
+* Issue 1315: Store file preview to database when file preview is created on Item Page load. by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1316
+* Issue 1319: do not copy dc.identifier.doi metadata when new item version is created by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1320
+* dataquest-dev/dtq-dev -&gt; lindat sync by @kosarko in https://github.com/ufal/clarin-dspace/pull/1282
+
+## New Contributors
+* @Copilot made their first contribution in https://github.com/ufal/clarin-dspace/pull/1255
+
+**Full Changelog**: https://github.com/ufal/clarin-dspace/compare/sync-lindat-2025.07.16502729677...2026.1-rc1" rel="schema:releaseNotes" title="release notes for this version">
+<span property="schema:version">2026.1-rc1</span></a>
+
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/ufal" typeof="http://schema.org/Organization">
+<i class="fa fa-users"></i> 
+                                 <span property="schema:name">Institute of Formal and Applied Linguistics, Charles University</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">clarin-dspace digital repository based on DSpace and LINDAT/CLARIN DSpace</em> [<a href="clarin-dspace/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">backend</li>
+<li property="schema:keywords">digital asset management</li>
+<li property="schema:keywords">dspace</li>
+<li property="schema:keywords">open-source</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/BSD-3-Clause"><i class="fa fa-copyright" title="License: BSD-3-Clause"></i></a>
+<a href="https://github.com/ufal/clarin-dspace/actions"><i class="fa fa-check" title="Continuous Integration (icon not indicative of results!)"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/ufal/clarin-dspace" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2015-04-03</span>
+</div>
+<div class="dateModified">
+        Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2026-02-10</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/" class="card softwaresourcecode" id="CloudCompare" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_3d_point_clouds', 'keywords_point_cloud']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="CloudCompare/" title="Go to the overview page for this tool">
+
+            CloudCompare
+
+            </a>
+</span>
+<span class="version">
+
+<span property="schema:version">v2.13.2</span>
+
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/CloudCompare" typeof="http://schema.org/Organization">
+<i class="fa fa-users"></i> 
+                                 <span property="schema:name">Cloud Compare</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">CloudCompare main repository</em> [<a href="CloudCompare/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">3d-point-clouds</li>
+<li property="schema:keywords">point-cloud</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/GPL-3.0"><i class="fa fa-copyright" title="License: http://spdx.org/licenses/GPL-3.0"></i></a>
+<a href="https://raw.githubusercontent.com/CloudCompare/CloudCompare/master/.github/workflows/source-release.yml"><i class="fa fa-check" title="Continuous Integration (icon not indicative of results!)"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/CloudCompare/CloudCompare" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2012-11-06</span>
+</div>
+<div class="dateModified">
+        Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2026-03-27</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/" class="card softwaresourcecode" id="DiffusionEstimator-bottlenecks" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="DiffusionEstimator-bottlenecks/" title="Go to the overview page for this tool">
+
+            DiffusionEstimator
+
+            </a>
+</span>
+<span class="version">
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/matildaperuzzo" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Matilda</span>
+<span property="schema:familyName">Peruzzo</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">A diffusion process implemented in src/run_model. It consists of a Monte Carlo simulation of a diffusive process where the speed of diffusion is spatially dependent. The process is then averaged over many runs.
+The result of the diffusive process is the matrix A of dimensions size_x X size_y X n. time steps. Each entry gives the probability of the diffusion having reached point x,y at time t.
+For each individual run an error is obtained by calculating MSE with respect to the original dataset.
+run_model.m returns a result object which contains errors and the matrix A for the run.
+ 
+</em> [<a href="DiffusionEstimator-bottlenecks/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/MIT"><i class="fa fa-copyright" title="License: MIT"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/matildaperuzzo/DiffusionEstimator" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2024-08-09</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/" class="card softwaresourcecode" id="Ed2TEI" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="Ed2TEI/" title="Go to the overview page for this tool">
+
+            Ed2TEI
+
+            </a>
+</span>
+<span class="version">
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/DelphDem" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Delphine</span>
+<span property="schema:familyName">Demelas</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">Python package designed to convert critical editions into structured TEI XML format</em> [<a href="Ed2TEI/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/MIT"><i class="fa fa-copyright" title="License: MIT"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/DelphDem/Ed2TEI" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2024-10-01</span>
+</div>
+</div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/fleuron/" class="card softwaresourcecode" id="fleuron" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'keywords': ['keywords_printers_ornaments', 'keywords_ecco', 'keywords_book_history', 'keywords_computer_vision', 'keywords_image_processing', 'keywords_eighteenth_century']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'keywords': ['keywords_image_processing', 'keywords_computer_vision', 'keywords_ecco', 'keywords_book_history', 'keywords_printers_ornaments', 'keywords_eighteenth_century']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -123,7 +591,7 @@
 </span></h2>
 <div class="author">
 <ul>
-<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-184b94094baa8021" typeof="http://schema.org/Person">
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H471aaff311a9c7fd" typeof="http://schema.org/Person">
 <i class="fa fa-user"></i> 
                                 <span property="schema:givenName">Dirk</span>
 <span property="schema:familyName">Gorissen</span>
@@ -160,8 +628,211 @@
         Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2017-09-30</span>
 </div>
 </div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/framesense/" class="card softwaresourcecode" id="framesense" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_command_line_tool', 'keywords_video_processing', 'keywords_reusable']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="framesense/" title="Go to the overview page for this tool">
+
+            framesense
+
+            </a>
+</span>
+<span class="version">
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/kingsdigitallab" typeof="http://schema.org/Organization">
+<i class="fa fa-users"></i> 
+                                 <span property="schema:name">King's Digital Lab</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">A modular command-line tool to process video collections.</em> [<a href="framesense/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">command-line-tool</li>
+<li property="schema:keywords">reusable</li>
+<li property="schema:keywords">video-processing</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/MIT"><i class="fa fa-copyright" title="License: MIT"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/kingsdigitallab/framesense" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2025-06-17</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/" class="card softwaresourcecode" id="British-Library-Catalogue-Entry-Detection" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="British-Library-Catalogue-Entry-Detection/" title="Go to the overview page for this tool">
+
+            Incunabula-Catalogue-Entry-Detection
+
+            </a>
+</span>
+<span class="version">
+
+<span property="schema:version">v1.0.0</span>
+
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/britishlibrary" typeof="http://schema.org/Organization">
+<i class="fa fa-users"></i> 
+                                 <span property="schema:name">British Library</span>
+</span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H424cd4d9c80a8760" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Isaac</span>
+<span property="schema:familyName">Dunford</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">Ongoing BL development of code produced in 2022/23 by Isaac Dunford as part of a Digital Humanities Internship funded by the School of Humanities at the University of Southampton.</em> [<a href="British-Library-Catalogue-Entry-Detection/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/MIT"><i class="fa fa-copyright" title="License: MIT"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/britishlibrary/Incunabula-Catalogue-Entry-Detection" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2023-04-24</span>
+</div>
+<div class="dateModified">
+        Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2024-06-07</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/" class="card softwaresourcecode" id="llms_post-ocr_correction" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_large_language_model', 'keywords_llm', 'keywords_newspapers', 'keywords_history', 'keywords_ai', 'keywords_ocr']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="llms_post-ocr_correction/" title="Go to the overview page for this tool">
+
+            Leveraging LLMs for Post-OCR Correction of Historical Newspapers
+
+            </a>
+</span>
+<span class="version">
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/Shef-AIRE" typeof="http://schema.org/Organization">
+<i class="fa fa-users"></i> 
+                                <a href="https://shef-aire.github.io/" rel="schema:url">
+<span property="schema:name">Sheffield AI Research Engineering</span>
+</a>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">Leveraging LLMs for Post-OCR Correction of Historical Newspapers</em> [<a href="llms_post-ocr_correction/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">AI</li>
+<li property="schema:keywords">history</li>
+<li property="schema:keywords">large language model</li>
+<li property="schema:keywords">LLM</li>
+<li property="schema:keywords">newspapers</li>
+<li property="schema:keywords">OCR</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/MIT"><i class="fa fa-copyright" title="License: MIT"></i></a>
+<a href="https://aclanthology.org/2024.lt4hala-1.14/"><i class="fa fa-quote-right" title="Reference Publication: Leveraging LLMs for Post-OCR Correction of Historical Newspapers"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/Shef-AIRE/llms_post-ocr_correction" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2024-06-20</span>
+</div>
+</div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/" class="card softwaresourcecode" id="10.1145-3771993-mlclassification-archives" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_hpc', 'keywords_dinov2', 'keywords_cultural_heritage', 'keywords_archives', 'keywords_image_classification', 'keywords_slurm', 'keywords_glam', 'keywords_computer_vision', 'keywords_fine_tuning', 'keywords_museums']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_archives', 'keywords_glam', 'keywords_computer_vision', 'keywords_dinov2', 'keywords_hpc', 'keywords_cultural_heritage', 'keywords_image_classification', 'keywords_fine_tuning', 'keywords_slurm', 'keywords_museums']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -235,7 +906,7 @@
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/peripleo/" class="card softwaresourcecode" id="peripleo" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_british_library', 'keywords_ahrc', 'keywords_visualisation', 'keywords_collection', 'keywords_mapping']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_collection', 'keywords_ahrc', 'keywords_mapping', 'keywords_british_library', 'keywords_visualisation']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -303,8 +974,283 @@
         Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2026-01-02</span>
 </div>
 </div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/PolyChron/" class="card softwaresourcecode" id="PolyChron" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_archaeology'], 'keywords': ['keywords_archaeological_dating', 'keywords_statistics', 'keywords_archaeology']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="PolyChron/" title="Go to the overview page for this tool">
+
+            PolyChron
+
+            </a>
+</span>
+<span class="version">
+<a href="# PolyChron v0.2.1
+
+PolyChron `v0.2.1` is the first release of PolyChron available via [PyPI](https://pypi.org/project/polychron/0.2.1/).
+
+---
+
+PolyChron is a GUI application designed to facilitate the analysis and archiving of archaeological dating evidence. 
+It supports the management of both relative and absolute dating evidence, enabling users to build multiple chronological models within a Bayesian modelling framework.
+
+Key features include:
+
+- Graph-theoretic representations of stratigraphic sequences, which users can explore and edit via an intuitive point-and-click interface.
+
+- The ability to input prior knowledge, such as:
+
+    - Groupings of archaeological contexts
+
+    - Identification of residual or intrusive samples
+
+    - Relationships between different groups
+
+Using this information, PolyChron constructs a hierarchical Bayesian model and uses an MCMC (Markov Chain Monte Carlo) algorithm to estimate the posterior calendar ages of samples.
+
+All outputs, including raw digital data (as input by the user), model representations, results, and supplementary notes are saved locally.
+This ensures the full site archive is preserved for future use and long-term archiving with the Archaeology Data Service.
+
+## Documentation and Support
+
+- [Getting Started](https://bryonymoody.github.io/PolyChron/getting-started/)
+- [Online userguide and developer reference](https://bryonymoody.github.io/PolyChron).
+- [GitHub Issues](https://github.com/bryonymoody/PolyChron/issues)
+
+## Installing PolyChron
+
+`polychron` is a [Python package](https://pypi.org/project/polychron/) which uses [Graphviz](https://graphviz.org/) for graph rendering.
+
+Before you install `polychron`, you should ensure a compatible version of python is available (with `pip`, `tkinter` and ideally `venv`) and should install `graphviz`.
+
+- [Python](https://www.python.org/)
+    - `3.9` - `3.13`
+
+- [Graphviz](https://www.graphviz.org/)
+    - which you can [install manually](https://graphviz.org/download/)) or through your system package manager:
+        - Linux
+            ```sh
+            # debian, ubuntu, etc.
+            sudo apt install graphviz
+            # fedora, RHEL, Rocky, etc.
+            sudo dnf install graphviz
+            ```
+        - macOS
+            ```sh
+            # using brew (if installed)
+            brew install graphviz
+            ```
+        - Windows
+            ```pwsh
+            # using chocolatey (if installed)
+            choco install graphviz --no-progress -y
+            ```
+
+- [tkinter](https://docs.python.org/3/library/tkinter.html)
+    - Although `tkinter` is part of the Python3 standard library, it is not included in all pre-compiled python distributions. If you encounter errors related to importing `tkinter`, you may need to install it.
+    - linux
+        ```bash
+        # e.g. for Ubuntu/Debian
+        apt-get install python3-tk
+        ```
+    - macOS
+        ```sh
+        # using brew (if python was installed with brew)
+        brew install python-tk
+        ```
+
+### Installing `polychron` from PyPI
+
+`polychron` is a [Python package](https://pypi.org/project/polychron/) and released versions of `polychron` can be installed from PyPI using `pip`, ideally in a [virtual environment](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/).
+
+```bash
+python3 -m pip install polychron==v0.2.1
+```
+
+### Installing `polychron` from source
+
+If you wish to install PolyChron from source, please see the [Readme](https://github.com/bryonymoody/polychron/tree/v0.2.1?tab=readme-ov-file#installing-polychron-from-source).
+
+
+## Known Issues
+
+For a full list of known issues, please see the [GitHub Issues](https://github.com/bryonymoody/PolyChron/issues).
+
+Notably, `uv` managed installations of python are not currently usable with `polychron`. See [bryonymoody/PolyChron#104](https://github.com/bryonymoody/PolyChron/issues/104) for more information.
+" rel="schema:releaseNotes" title="release notes for this version">
+<span property="schema:version">v0.2.1</span></a>
+
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://orcid.org/0009-0005-8601-3164" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Bryony</span>
+<span property="schema:familyName">Moody</span>
+</span>
+</li>
+<li> <span about="https://orcid.org/0000-0001-9277-8394" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Peter</span>
+<span property="schema:familyName">Heywood</span>
+</span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-682cdb109fb5bc83" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Shreyan</span>
+<span property="schema:familyName">Ghosh</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">Analysis and archiving of archaeological dating evidence</em> [<a href="PolyChron/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">Archaeology</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">archaeological dating</li>
+<li property="schema:keywords">archaeology</li>
+<li property="schema:keywords">statistics</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/GPL-3.0"><i class="fa fa-copyright" title="License: http://spdx.org/licenses/GPL-3.0"></i></a>
+<a href="https://github.com/bryonymoody/PolyChron/blob/main/README.md"><i class="fa fa-file" title="Readme"></i></a>
+<a href="https://bryonymoody.github.io/PolyChron/"><i class="fa fa-book" title="Documentation: https://bryonymoody.github.io/PolyChron/"></i></a>
+<a href="https://doi.org/10.5281/zenodo.17092267"><i class="fa fa-quote-right" title="Reference Publication: PolyChron"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/bryonymoody/PolyChron" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2020-03-20</span>
+</div>
+<div class="dateModified">
+        Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2025-10-07</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/" class="card softwaresourcecode" id="polygraphs" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_simulation', 'keywords_epistemology', 'keywords_philosophy']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="polygraphs/" title="Go to the overview page for this tool">
+
+            polygraphs
+
+            </a>
+</span>
+<span class="version">
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/alexandroskoliousis" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Alexandros</span>
+<span property="schema:familyName">Koliousis</span>
+</span>
+</li>
+<li> <span about="https://github.com/amil-m" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Amil</span>
+<span property="schema:familyName">Mohanan</span>
+</span>
+</li>
+<li> <span about="https://orcid.org/0000-0003-2478-6151" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Brian</span>
+<span property="schema:familyName">Ball</span>
+</span>
+</li>
+<li> <span about="https://github.com/Prudhvivuda" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Prudhvi</span>
+<span property="schema:familyName">Vuda</span>
+</span>
+</li>
+<li> <span about="https://github.com/sudopluto" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Pranav</span>
+<span property="schema:familyName">Sharma</span>
+</span>
+</li>
+<li> <span about="https://github.com/PujithaSaiTulasi" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Pujitha Sai Tulasi</span>
+<span property="schema:familyName">Muddhu</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">Philosophical simulations (epistemology)</em> [<a href="polygraphs/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">epistemology</li>
+<li property="schema:keywords">philosophy</li>
+<li property="schema:keywords">simulation</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/MIT"><i class="fa fa-copyright" title="License: MIT"></i></a>
+<a href="https://raw.githubusercontent.com/alexandroskoliousis/polygraphs/main/.github/workflows/deploy.yml"><i class="fa fa-check" title="Continuous Integration (icon not indicative of results!)"></i></a>
+<a href="https://www.nature.com/articles/s41599-024-02619-z"><i class="fa fa-quote-right" title="Reference Publication: Computational philosophy: reflections on the PolyGraphs project"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/alexandroskoliousis/polygraphs" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2021-04-16</span>
+</div>
+</div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/" class="card softwaresourcecode" id="yStoh2" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_discovering', 'keywords_semantic_change', 'keywords_ancient_greek', 'keywords_latin', 'keywords_extracting', 'keywords_historical_linguistics', 'keywords_semantic']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_ancient_greek', 'keywords_latin', 'keywords_historical_linguistics', 'keywords_extracting', 'keywords_semantic_change', 'keywords_discovering', 'keywords_semantic']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -387,8 +1333,142 @@ Background. Starting with a specific semantic field and a list of words associat
         Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2023-10-27</span>
 </div>
 </div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/" class="card softwaresourcecode" id="dutta2021vise" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_visual_search_engine', 'keywords_image_search']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="dutta2021vise/" title="Go to the overview page for this tool">
+
+            VISE
+
+            </a>
+</span>
+<span class="version">
+<a href='## [2.0.1] - July 12, 2022
+  * fixed multiple bugs that were causing server crash
+    - handle requests for empty image asset names (e.g. GET image or GET image/)
+    - registration process of im1 and im2 transforms im2 to the im1 coordinate space, this transformation was wrongly using the size of im2 as target size when it should be using size of im1 as the target size, this crashed the server when crop bounding box fell beyond image size
+    - show error message when uploaded image exceeds size limit; removed debug messages
+    - show messages when external search returns no result
+    - thread queue now wais for all threads instead of waiting for only N-1 threads
+  * improved documentation
+    - doc/HTTP-REST-API.md :
+      - POST _search_using_features requires image features to be sent as request body
+      - added doc about performing external image search using HTTP REST API (thank you RKD team for the question)
+    - doc/Users-of-VISE.md : lists research projects and commercial products that use VISE
+    - doc/Visual-Vocabulary.md : added details about generic visual vocabulary that ships with VISE
+    - doc/FAQ.md :
+      - use hamm64 generic visual vocabulary as hamm32 slows search on large datasets; added link to generic visual vocabulary page
+      - added details about using VISE in Windows server.
+      - define the metadata fields that gets shown in the user interface
+    - doc/Testing-VISE.md : added doc for VISE tests
+    - doc/User-Guide.md : added User Guide
+  * improved build script
+    - install libjpeg and libpng libraries which are required by ImageMagick (thank you @mchesterkadwell)
+  * user uploaded images are resized before performing "upload and search"
+  * fixed "undefined" region for image search using full image
+  * rectified errors pointed by static analysis (cppcheck)
+    - close files before premature return
+    - typo in variable name
+  * removed leading space character in each line of conf.txt file entries in User-Guide (thank you leander-de-graaf)
+  * fixed Windows CI/CD build by adding double quotation to msbuild command parameter
+  * set visualization must show original image (not thumbnail) as region dimensions are only correct in original image space
+  * turn on HTTP request logging only in debug builds
+  * added visual grouping feature (available only through vise-cli command)
+  * fixed indexing time message to properly show hour field &gt; 99
+  * fixed typo in project CSS display:flex (thank you @mchesterkadwell)
+  * improved some user interface elements based on feedback from users' rel="schema:releaseNotes" title="release notes for this version">
+<span property="schema:version">vise-2.0.1</span></a>
+
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-1c04bef489416d9b" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Abhishek</span>
+<span property="schema:familyName">Dutta</span>
+</span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H0b8fc4010d97abb1" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Relja</span>
+<span property="schema:familyName">Arandjelović</span>
+</span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-362ada0fd94394c" typeof="http://schema.org/Role">
+<i class="fa fa-user"></i> 
+                         </span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-1272ec8bfdd2a3a7" typeof="http://schema.org/Role">
+<i class="fa fa-user"></i> 
+                         </span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-4d0da298502f8ba" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Andrew</span>
+<span property="schema:familyName">Zisserman</span>
+</span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-f95ffde07d0070a" typeof="http://schema.org/Role">
+<i class="fa fa-user"></i> 
+                         </span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">See [doc/Compiling-VISE.md](doc/Compiling-VISE.md) for instructions on
+compiling the VISE source code in Windows, Linux and MacOS
+platforms. A [Docker
+image](doc/Compiling-VISE.md#building-vise-using-docker) of VISE can
+also be build using the provided [Dockerfile](Dockerfile). For testing
+VISE source code and assessing its image retrieval performance, see
+[doc/Testing-VISE.md](doc/Testing-VISE.md). The VISE HTTP server REST
+API specification are described in
+[doc/HTTP-REST-API.md](doc/HTTP-REST-API.md).
+ 
+</em> [<a href="dutta2021vise/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">image search</li>
+<li property="schema:keywords">visual search engine</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="https://gitlab.com/vgg/vise/-/blob/master/LICENSE.txt"><i class="fa fa-copyright" title="License: https://gitlab.com/vgg/vise/-/blob/master/LICENSE.txt"></i></a>
+<a href="https://gitlab.com/vgg/vise/-/blob/master/.gitlab-ci.yml"><i class="fa fa-check" title="Continuous Integration (icon not indicative of results!)"></i></a>
+<i class="fa fa-dollar-sign" title="Funding: UKRI, EPSRC"></i>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-home"></i> <a href="https://www.robots.ox.ac.uk/~vgg/software/vise/" rel="schema:url" title="This is the project website associated with this software">Website</a></li>
+<li><i class="fa fa-code-branch"></i> <a href="https://gitlab.com/vgg/vise" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+</div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/" class="card softwaresourcecode" id="wasteback-machine" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_webpage_metrics', 'keywords_wayback_machine', 'keywords_website_analysis', 'keywords_web_archives', 'keywords_memento', 'keywords_internet_archive']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_webpage_metrics', 'keywords_website_analysis', 'keywords_web_archives', 'keywords_internet_archive', 'keywords_wayback_machine', 'keywords_memento']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -455,6 +1535,238 @@ Background. Starting with a specific semantic field and a list of words associat
 </div>
 <div class="dateCreated">
         Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2025-09-02</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/WISE/" class="card softwaresourcecode" id="WISE" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="WISE/" title="Go to the overview page for this tool">
+
+            WISE
+
+            </a>
+</span>
+<span class="version">
+
+<span property="schema:version">wise-2.1.0</span>
+
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H521e107eb41825e7" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Prasanna</span>
+<span property="schema:familyName">Sridhar</span>
+</span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-490647cb704e7ba8" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Horace</span>
+<span property="schema:familyName">Lee</span>
+</span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-64a73f4b0d75aa5f" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">David M. S.</span>
+<span property="schema:familyName">Pinto</span>
+</span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H08e3d5e1ac4008b2" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Andrew</span>
+<span property="schema:familyName">Zisserman</span>
+</span>
+</li>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-673f3b9c4acfd196" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Abhishek</span>
+<span property="schema:familyName">Dutta</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">  
+    
+    
+    WISE is a search engine for images, videos, and audio powered by multimodal AI, allowing you to quickly and easily search through large collections of audiovisual media. You can search using natural language, an uploaded image/audio file, or a combination of these modalities. Use WISE locally on your own collections of images/videos.
+  
+  
+    For more details, visit
+    
+      https://www.robots.ox.ac.uk/~vgg/software/wise/ 
+</em> [<a href="WISE/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/Apache-2.0"><i class="fa fa-copyright" title="License: Apache License 2"></i></a>
+<a href="https://gitlab.com/vgg/wise/wise/-/blob/main/.gitlab-ci.yml"><i class="fa fa-check" title="Continuous Integration (icon not indicative of results!)"></i></a>
+<a href="https://arxiv.org/abs/2602.12819"><i class="fa fa-quote-right" title="Reference Publication: WISE: A Multimodal Search Engine for Visual Scenes, Audio, Objects, Faces, Speech, and Metadata"></i></a>
+<i class="fa fa-dollar-sign" title="Funding: UKRI"></i>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://gitlab.com/vgg/wise/wise" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateModified">
+        Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2025-02-04</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/" class="card softwaresourcecode" id="YourMT3" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="YourMT3/" title="Go to the overview page for this tool">
+
+            YourMT3
+
+            </a>
+</span>
+<span class="version">
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://github.com/mimbres" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Sungkyun</span>
+<span property="schema:familyName">Chang</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">multi-task and multi-track music transcription for everyone</em> [<a href="YourMT3/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/GPL-3.0"><i class="fa fa-copyright" title="License: http://spdx.org/licenses/GPL-3.0"></i></a>
+<a href="https://doi.org/10.48550/arXiv.2407.04822"><i class="fa fa-quote-right" title="Reference Publication: YourMT3+: Multi-instrument Music Transcription with Enhanced Transformer Architectures and Cross-dataset Stem Augmentation"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://huggingface.co/spaces/mimbres/YourMT3/tree/main" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2022-11-28</span>
+</div>
+<div class="dateModified">
+        Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2026-03-25</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/YuE/" class="card softwaresourcecode" id="YuE" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_style_transfers', 'keywords_music_generation', 'keywords_foundation_models', 'keywords_huggingface', 'keywords_llms', 'keywords_llama', 'keywords_ai', 'keywords_audio_generation', 'keywords_deep_learning', 'keywords_voice_cloning', 'keywords_gpt']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="YuE/" title="Go to the overview page for this tool">
+
+            YuE
+
+            </a>
+</span>
+<span class="version">
+</span>
+</h2>
+<div class="author">
+<ul>
+<li> <span about="https://m-a-p.ai/" typeof="http://schema.org/Organization">
+<i class="fa fa-users"></i> 
+                                 <span property="schema:name">Multimodal Art Projection</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">YuE: Open Full-song Music Generation Foundation Model, something similar to Suno.ai but open</em> [<a href="YuE/">view more</a>]
+    </div>
+<div class="category">
+<i class="fa fa-sitemap" title="Category"></i> <ul>
+<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</div>
+<div class="keywords">
+<i class="fa fa-tags" title="Keywords"></i> <ul>
+<li property="schema:keywords">ai</li>
+<li property="schema:keywords">audio-generation</li>
+<li property="schema:keywords">deep-learning</li>
+<li property="schema:keywords">foundation-models</li>
+<li property="schema:keywords">gpt</li>
+<li property="schema:keywords">huggingface</li>
+<li property="schema:keywords">llama</li>
+<li property="schema:keywords">llms</li>
+<li property="schema:keywords">music-generation</li>
+<li property="schema:keywords">style-transfers</li>
+<li property="schema:keywords">voice-cloning</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/Apache-2.0"><i class="fa fa-copyright" title="License: Apache License 2"></i></a>
+<a href="https://arxiv.org/abs/2503.08638"><i class="fa fa-quote-right" title="Reference Publication: YuE: Scaling Open Foundation Models for Long-Form Music Generation"></i></a>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><i class="fa fa-code-branch"></i> <a href="https://github.com/multimodal-art-projection/YuE" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2025-01-23</span>
 </div>
 </div>
 </div>

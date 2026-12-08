@@ -1,0 +1,309 @@
+<div class="cm2h cm2h-page">
+
+
+
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/PolyChron/" class="softwaresourcecode" typeof="schema:SoftwareSourceCode">
+<div class="leftcolumn">
+<h1 property="schema:name">PolyChron</h1>
+<div class="description" property="schema:description">Analysis and archiving of archaeological dating evidence</div>
+<div class="go">
+<i class="fa fa-code-branch"></i>
+<a href="https://github.com/bryonymoody/PolyChron" rel="schema:url">
+<strong>Go to the source repository</strong>
+<tt property="schema:codeRepository">https://github.com/bryonymoody/PolyChron</tt>
+</a>
+</div>
+<h3 id="references">References</h3>
+<div class="references">
+<ul>
+<li content="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-ccd7d30343fe9a9" property="codemeta:referencePublication"><div about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-ccd7d30343fe9a9" class="reference" typeof="http://schema.org/ScholarlyArticle">
+<ul>
+<li property="schema:author">
+<span about="https://orcid.org/0009-0005-8601-3164" typeof="http://schema.org/Person">
+<span property="schema:familyName">Moody</span>,
+                                 <span property="schema:givenName">Bryony</span>
+</span>
+</li>
+<li property="schema:author">
+<span about="https://orcid.org/0000-0001-9277-8394" typeof="http://schema.org/Person">
+<span property="schema:familyName">Heywood</span>,
+                                 <span property="schema:givenName">Peter</span>
+</span>
+</li>
+<li property="schema:author">
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-8bd6f759641be04" typeof="http://schema.org/Person">
+<span property="schema:familyName">Ghosh</span>,
+                                 <span property="schema:givenName">Shreyan</span>
+</span>
+</li>
+</ul>
+
+(<span property="schema:datePublished">2023</span>)
+
+
+<a href="https://doi.org/10.5281/zenodo.17092267" rel="schema:url">
+<span property="schema:name"><strong>PolyChron</strong></span>
+</a>
+</div></li>
+</ul>
+</div>
+<h3 id="citation">Citation</h3>
+<p>
+    Please use one of the above reference publications to cite the software, if you want to cite the software directly, you can use the following citation generated from the metadata:
+    </p>
+<div class="reference">
+<ul>
+<li>
+<span about="https://orcid.org/0009-0005-8601-3164" typeof="http://schema.org/Person">
+<span property="schema:familyName">Moody</span>,
+                                 <span property="schema:givenName">Bryony</span>
+</span>
+</li>
+<li>
+<span about="https://orcid.org/0000-0001-9277-8394" typeof="http://schema.org/Person">
+<span property="schema:familyName">Heywood</span>,
+                                 <span property="schema:givenName">Peter</span>
+</span>
+</li>
+<li>
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-682cdb109fb5bc83" typeof="http://schema.org/Person">
+<span property="schema:familyName">Ghosh</span>,
+                                 <span property="schema:givenName">Shreyan</span>
+</span>
+</li>
+</ul>
+
+    (<span>2025</span>)
+
+
+    <a href="https://github.com/bryonymoody/PolyChron">
+<strong>PolyChron v0.2.1</strong>
+</a>
+    .
+
+
+</div>
+
+
+
+</div>
+<div class="properties rightcolumn">
+<h3>Metadata Properties</h3>
+<dl>
+<dt class="version" title="The latest version of this software">Version</dt>
+<dd class="version"><span property="schema:version">
+            v0.2.1</span>
+
+                (<a href="# PolyChron v0.2.1
+
+PolyChron `v0.2.1` is the first release of PolyChron available via [PyPI](https://pypi.org/project/polychron/0.2.1/).
+
+---
+
+PolyChron is a GUI application designed to facilitate the analysis and archiving of archaeological dating evidence. 
+It supports the management of both relative and absolute dating evidence, enabling users to build multiple chronological models within a Bayesian modelling framework.
+
+Key features include:
+
+- Graph-theoretic representations of stratigraphic sequences, which users can explore and edit via an intuitive point-and-click interface.
+
+- The ability to input prior knowledge, such as:
+
+    - Groupings of archaeological contexts
+
+    - Identification of residual or intrusive samples
+
+    - Relationships between different groups
+
+Using this information, PolyChron constructs a hierarchical Bayesian model and uses an MCMC (Markov Chain Monte Carlo) algorithm to estimate the posterior calendar ages of samples.
+
+All outputs, including raw digital data (as input by the user), model representations, results, and supplementary notes are saved locally.
+This ensures the full site archive is preserved for future use and long-term archiving with the Archaeology Data Service.
+
+## Documentation and Support
+
+- [Getting Started](https://bryonymoody.github.io/PolyChron/getting-started/)
+- [Online userguide and developer reference](https://bryonymoody.github.io/PolyChron).
+- [GitHub Issues](https://github.com/bryonymoody/PolyChron/issues)
+
+## Installing PolyChron
+
+`polychron` is a [Python package](https://pypi.org/project/polychron/) which uses [Graphviz](https://graphviz.org/) for graph rendering.
+
+Before you install `polychron`, you should ensure a compatible version of python is available (with `pip`, `tkinter` and ideally `venv`) and should install `graphviz`.
+
+- [Python](https://www.python.org/)
+    - `3.9` - `3.13`
+
+- [Graphviz](https://www.graphviz.org/)
+    - which you can [install manually](https://graphviz.org/download/)) or through your system package manager:
+        - Linux
+            ```sh
+            # debian, ubuntu, etc.
+            sudo apt install graphviz
+            # fedora, RHEL, Rocky, etc.
+            sudo dnf install graphviz
+            ```
+        - macOS
+            ```sh
+            # using brew (if installed)
+            brew install graphviz
+            ```
+        - Windows
+            ```pwsh
+            # using chocolatey (if installed)
+            choco install graphviz --no-progress -y
+            ```
+
+- [tkinter](https://docs.python.org/3/library/tkinter.html)
+    - Although `tkinter` is part of the Python3 standard library, it is not included in all pre-compiled python distributions. If you encounter errors related to importing `tkinter`, you may need to install it.
+    - linux
+        ```bash
+        # e.g. for Ubuntu/Debian
+        apt-get install python3-tk
+        ```
+    - macOS
+        ```sh
+        # using brew (if python was installed with brew)
+        brew install python-tk
+        ```
+
+### Installing `polychron` from PyPI
+
+`polychron` is a [Python package](https://pypi.org/project/polychron/) and released versions of `polychron` can be installed from PyPI using `pip`, ideally in a [virtual environment](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/).
+
+```bash
+python3 -m pip install polychron==v0.2.1
+```
+
+### Installing `polychron` from source
+
+If you wish to install PolyChron from source, please see the [Readme](https://github.com/bryonymoody/polychron/tree/v0.2.1?tab=readme-ov-file#installing-polychron-from-source).
+
+
+## Known Issues
+
+For a full list of known issues, please see the [GitHub Issues](https://github.com/bryonymoody/PolyChron/issues).
+
+Notably, `uv` managed installations of python are not currently usable with `polychron`. See [bryonymoody/PolyChron#104](https://github.com/bryonymoody/PolyChron/issues/104) for more information.
+" rel="schema:releaseNotes">release notes</a>)
+
+        </dd>
+<dt class="interface" title="Interface types">Interface types</dt>
+<dd class="interface">
+<ul>
+<li title="Sorry, we don't know what kind of interfaces this software provides. No interface types have been specified or could be automatically extracted.">Unknown</li>
+</ul>
+</dd>
+<dt class="codeRepository" title="A version controlled repository where the source code of the software is available">Source code repository</dt>
+<dd class="codeRepository"><i class="fa fa-code-branch"></i> <a href="https://github.com/bryonymoody/PolyChron" rel="schema:codeRepository">https://github.com/bryonymoody/PolyChron</a>
+<img alt=" Stars are an indicator of the popularity of this project on GitHub" class="badge" src="https://img.shields.io/github/stars/bryonymoody/PolyChron.svg?style=flat&amp;color=5c7297" title="Stars are an indicator of the popularity of this project on GitHub "/>
+</dd>
+<dt class="category">Category</dt>
+<dd class="category">
+<ul>
+<li property="schema:applicationCategory" title="">Archaeology</li>
+</ul>
+</dd>
+<dt class="keywords">Keywords <i class="fa fa-tags"></i></dt>
+<dd class="keywords">
+<ul>
+<li property="schema:keywords">archaeological dating</li>
+<li property="schema:keywords">archaeology</li>
+<li property="schema:keywords">statistics</li>
+</ul>
+</dd>
+<dt class="issueTracker" title="A bug-reporting and feature tracking system for this software">Issue Tracker (Support)</dt>
+<dd class="issueTracker"><a href="https://github.com/bryonymoody/PolyChron/issues" rel="schema:issueTracker">https://github.com/bryonymoody/PolyChron/issues</a>
+<img alt=" The number of open issues on the issue tracker" class="badge" src="https://img.shields.io/github/issues/bryonymoody/PolyChron.svg?style=flat&amp;color=5c7297" title="The number of open issues on the issue tracker "/>
+<img alt=" The number of closes issues on the issue tracker" class="badge" src="https://img.shields.io/github/issues-closed/bryonymoody/PolyChron.svg?style=flat&amp;color=5c7297" title="The number of closes issues on the issue tracker "/>
+</dd>
+<dt class="documentation">Documentation</dt>
+<dd class="documentation">
+<ul>
+<li><i class="fa fa-file"></i> <a href="https://github.com/bryonymoody/PolyChron/blob/main/README.md" rel="codemeta:readme">README</a></li>
+<li about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H18fca167d6bac426" typeof="http://schema.org/WebSite"><i class="fa fa-book"></i> <a href="https://bryonymoody.github.io/PolyChron/" rel="schema:url">https://bryonymoody.github.io/PolyChron/</a></li>
+</ul>
+</dd>
+<dt class="license" title="The license under which the source code is published">License</dt>
+<dd class="license">
+<ul>
+<li><a href="http://spdx.org/licenses/GPL-3.0" rel="schema:license">http://spdx.org/licenses/GPL-3.0</a></li>
+</ul>
+</dd>
+<dt class="author" title="The main people that developed the software">Author(s)</dt>
+<dd class="author">
+<ul>
+<li property="schema:author">
+<span about="https://orcid.org/0009-0005-8601-3164" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Bryony</span>
+<span property="schema:familyName">Moody</span>
+<span class="affiliation" property="schema:affiliation">
+<em>(University of Sheffield)</em>
+</span>
+</span>
+</li>
+<li property="schema:author">
+<span about="https://orcid.org/0000-0001-9277-8394" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Peter</span>
+<span property="schema:familyName">Heywood</span>
+<span class="affiliation" property="schema:affiliation">
+<em>(Department of Computer Science, University of Sheffield)</em>
+</span>
+</span>
+</li>
+<li property="schema:author">
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/H-682cdb109fb5bc83" typeof="http://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Shreyan</span>
+<span property="schema:familyName">Ghosh</span>
+<span class="affiliation" property="schema:affiliation">
+<em>(University of Sheffield)</em>
+</span>
+</span>
+</li>
+</ul>
+</dd>
+<dt class="programmingLanguage">Programming Language</dt>
+<dd class="programmingLanguage">
+<ul>
+<li property="schema:programmingLanguage">Python</li>
+</ul>
+</dd>
+<dt class="runtimePlatform" title="The required environment needed for the software to run">Runtime Platform</dt>
+<dd class="runtimePlatform">
+<ul>
+<li property="schema:runtimePlatform">Python3</li>
+</ul>
+</dd>
+<dt class="softwareRequirements" title="Software upon which this software relies to run and/or build">Software dependencies</dt>
+<dd class="softwareRequirements">
+<ul>
+<li property="schema:softwareRequirements">matplotlib</li>
+<li property="schema:softwareRequirements">packaging</li>
+<li property="schema:softwareRequirements">pyyaml</li>
+<li property="schema:softwareRequirements">ttkthemes</li>
+<li property="schema:softwareRequirements">hatchling</li>
+<li property="schema:softwareRequirements">pandas</li>
+<li property="schema:softwareRequirements">pydot</li>
+<li property="schema:softwareRequirements">lxml</li>
+<li property="schema:softwareRequirements">networkx</li>
+<li property="schema:softwareRequirements">numpy</li>
+</ul>
+</dd>
+<dt class="dateCreated" title="The date and time at which the software (all versions) was first created">Created</dt>
+<dd class="dateCreated">
+            2020-03-20
+        </dd>
+<dt class="dateModified" title="The date and time at which the software (this specific version, when available) was last modified">Last modified</dt>
+<dd class="dateModified">
+            2025-10-07
+
+                <img alt=" Last commit (main branch). Gives an indication of project development activity and rough indication of how up-to-date the latest release is." class="badge" src="https://img.shields.io/github/last-commit/bryonymoody/PolyChron.svg?style=flat&amp;color=5c7297" title="Last commit (main branch). Gives an indication of project development activity and rough indication of how up-to-date the latest release is. "/>
+<img alt=" Number of commits since the last release. Gives an indication of project development activity and rough indication of how up-to-date the latest release is." class="badge" src="https://img.shields.io/github/commits-since/bryonymoody/PolyChron/latest.svg?style=flat&amp;color=5c7297&amp;sort=semver" title="Number of commits since the last release. Gives an indication of project development activity and rough indication of how up-to-date the latest release is. "/>
+</dd>
+</dl>
+</div>
+</div>  </div>
