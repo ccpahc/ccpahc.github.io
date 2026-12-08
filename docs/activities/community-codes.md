@@ -2,7 +2,7 @@
 In our first round of submissions, we have engaged with code owners to create codemeta files and merge them to repositories, and to bring code owners into the discussion of what this community should be.
 The following list includes those who have given permission to be listed here as members of the CCP-AHC community.
 
-Their software is also described in the [Community Codes Directory](../resources/community-codes/index.md), a provisional technical demonstration built from CodeMeta metadata.
+The [Community Codes Directory](../resources/community-codes/index.md) describes these and the other codes submitted to CCP-AHC, as a provisional technical demonstration built from CodeMeta metadata.
 
 We expect to extend this list with more community codes from the first submission round, and soon we will be reaching out to code owners to invite them to submit for the second round.
 
