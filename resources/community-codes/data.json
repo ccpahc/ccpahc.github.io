@@ -192,6 +192,85 @@
             "version": "0.9.0"
         },
         {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/framesense/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "SoftwareSourceCode",
+            "author": [
+                {
+                    "@id": "https://kdl.kcl.ac.uk/",
+                    "@type": "Organization",
+                    "name": "King's Digital Lab"
+                },
+                {
+                    "@id": "https://github.com/geoffroy-noel-ddh",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "King's Digital Lab, King's College London"
+                    },
+                    "familyName": "Noël",
+                    "givenName": "Geoffroy"
+                }
+            ],
+            "codeRepository": "https://github.com/kingsdigitallab/framesense",
+            "contributor": [
+                {
+                    "@id": "https://orcid.org/0000-0002-9877-7496",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Department of Digital Humanities, King's College London"
+                    },
+                    "familyName": "Chavez",
+                    "givenName": "Daniel"
+                }
+            ],
+            "dateCreated": "2025-06-17",
+            "dateModified": "2026-05-04",
+            "description": "A modular command-line tool to process video collections.",
+            "developmentStatus": {
+                "@id": "https://www.repostatus.org/#active",
+                "@type": "skos:Concept",
+                "og:image": "https://www.repostatus.org/badges/latest/active.svg",
+                "skos:definition": "The project has reached a stable, usable state and is being actively developed.",
+                "skos:inScheme": "https://www.repostatus.org",
+                "skos:prefLabel": "Active"
+            },
+            "downloadUrl": "https://github.com/kingsdigitallab/framesense/archive/refs/tags/v1.0.0.tar.gz",
+            "funder": {
+                "@type": "Organization",
+                "name": "King's College London"
+            },
+            "identifier": "framesense",
+            "issueTracker": "https://github.com/kingsdigitallab/framesense/issues",
+            "keywords": [
+                "command-line-tool",
+                "video-processing"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/MIT",
+                "name": "MIT"
+            },
+            "name": "FrameSense",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/framesense/"
+            },
+            "programmingLanguage": "Python",
+            "softwareRequirements": [
+                "Docker or Singularity",
+                "LLM inference engine",
+                {
+                    "name": "python-dotenv",
+                    "version": "==1.1.0"
+                },
+                {
+                    "name": "spython",
+                    "version": "==0.3.14"
+                }
+            ],
+            "version": "1.0.0"
+        },
+        {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/",
             "@type": "SoftwareSourceCode",
             "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
@@ -2320,48 +2399,6 @@
                 }
             ],
             "version": "2026.1-rc1"
-        },
-        {
-            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/framesense/",
-            "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode",
-            "author": [
-                {
-                    "@id": "https://github.com/kingsdigitallab",
-                    "@type": "Organization",
-                    "name": "King's Digital Lab"
-                }
-            ],
-            "codeRepository": "https://github.com/kingsdigitallab/framesense",
-            "dateCreated": "2025-06-17",
-            "description": "A modular command-line tool to process video collections.",
-            "identifier": "framesense",
-            "issueTracker": "https://github.com/kingsdigitallab/framesense/issues",
-            "keywords": [
-                "command-line-tool",
-                "reusable",
-                "video-processing"
-            ],
-            "license": {
-                "@id": "http://spdx.org/licenses/MIT",
-                "name": "MIT"
-            },
-            "name": "framesense",
-            "owl:sameAs": {
-                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/framesense/"
-            },
-            "programmingLanguage": "Python",
-            "softwareRequirements": [
-                "* python 3.10+ * Docker or Singularity",
-                {
-                    "name": "python-dotenv",
-                    "version": "==1.1.0"
-                },
-                {
-                    "name": "spython",
-                    "version": "==0.3.14"
-                }
-            ]
         },
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/",

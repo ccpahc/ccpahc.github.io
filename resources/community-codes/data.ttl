@@ -131,12 +131,6 @@ stype:executableName a rdf:Property ;
     skos:inScheme "https://www.repostatus.org" ;
     skos:prefLabel "Abandoned" .
 
-<https://www.repostatus.org/#active> a skos:Concept ;
-    og:image "https://www.repostatus.org/badges/latest/active.svg" ;
-    skos:definition "The project has reached a stable, usable state and is being actively developed." ;
-    skos:inScheme "https://www.repostatus.org" ;
-    skos:prefLabel "Active" .
-
 <https://www.repostatus.org/#concept> a skos:Concept ;
     og:image "https://www.repostatus.org/badges/latest/concept.svg" ;
     skos:definition "Minimal or no implementation has been done yet, or the repository is only intended to be a limited example, demo, or proof-of-concept." ;
@@ -205,13 +199,15 @@ stype:executableName a rdf:Property ;
     sdo:familyName "Gadd" ;
     sdo:givenName "Stephen" .
 
+<https://github.com/geoffroy-noel-ddh> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/55b49cea3a0924bd> ;
+    sdo:familyName "Noël" ;
+    sdo:givenName "Geoffroy" .
+
 <https://github.com/karina-rodriguez> a sdo:Person ;
     sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/251863feb2f7384b> ;
     sdo:familyName "Rodriguez" ;
     sdo:givenName "Karina" .
-
-<https://github.com/kingsdigitallab> a sdo:Organization ;
-    sdo:name "King's Digital Lab" .
 
 <https://github.com/matildaperuzzo> a sdo:Person ;
     sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/8ff14e4ae06975a7> ;
@@ -240,6 +236,9 @@ stype:executableName a rdf:Property ;
 <https://github.com/ufal> a sdo:Organization ;
     sdo:name "Institute of Formal and Applied Linguistics, Charles University" .
 
+<https://kdl.kcl.ac.uk/> a sdo:Organization ;
+    sdo:name "King's Digital Lab" .
+
 <https://m-a-p.ai/> a sdo:Organization ;
     sdo:name "Multimodal Art Projection" .
 
@@ -267,6 +266,11 @@ stype:executableName a rdf:Property ;
     sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/251863feb2f7384b> ;
     sdo:familyName "Rodriguez Echavarria" ;
     sdo:givenName "Karina" .
+
+<https://orcid.org/0000-0002-9877-7496> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/a6c23eb6117cc9c6> ;
+    sdo:familyName "Chavez" ;
+    sdo:givenName "Daniel" .
 
 sdo:WebSite rdfs:label "Website" ;
     rdfs:comment "A set of related web pages" .
@@ -1149,20 +1153,26 @@ API specification are described in
 <https://www.ccpahc.ac.uk/resources/community-codes/framesense/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/framesense/> ;
     sdo:applicationCategory "SoftwareSourceCode" ;
-    sdo:author ( <https://github.com/kingsdigitallab> ) ;
+    sdo:author ( <https://github.com/geoffroy-noel-ddh> <https://kdl.kcl.ac.uk/> ) ;
     sdo:codeRepository "https://github.com/kingsdigitallab/framesense" ;
+    sdo:contributor ( <https://orcid.org/0000-0002-9877-7496> ) ;
     sdo:dateCreated "2025-06-17" ;
+    sdo:dateModified "2026-05-04" ;
     sdo:description "A modular command-line tool to process video collections." ;
+    sdo:downloadUrl "https://github.com/kingsdigitallab/framesense/archive/refs/tags/v1.0.0.tar.gz" ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/44a3c5920ac906e3> ;
     sdo:identifier "framesense" ;
     sdo:keywords "command-line-tool",
-        "reusable",
         "video-processing" ;
     sdo:license <http://spdx.org/licenses/MIT> ;
-    sdo:name "framesense" ;
+    sdo:name "FrameSense" ;
     sdo:programmingLanguage "Python" ;
     sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/0e6d562aa2025677>,
         <https://www.ccpahc.ac.uk/resources/community-codes/stub/ade777b1187f943d>,
-        "* python 3.10+ * Docker or Singularity" ;
+        "Docker or Singularity",
+        "LLM inference engine" ;
+    sdo:version "1.0.0" ;
+    codemeta:developmentStatus <https://www.repostatus.org/#active> ;
     codemeta:issueTracker <https://github.com/kingsdigitallab/framesense/issues> .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/> a sdo:SoftwareSourceCode ;
@@ -1533,9 +1543,6 @@ API specification are described in
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/448022e18eba3e38> sdo:name "tika-core" ;
     sdo:version "${tika.version}" .
 
-<https://www.ccpahc.ac.uk/resources/community-codes/stub/44a3c5920ac906e3> a sdo:Organization ;
-    sdo:name "King's College London" .
-
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/459e5be4428a5c35> a sdo:Person ;
     sdo:familyName "Zhang" ;
     sdo:givenName "Zhaoxiang" .
@@ -1614,6 +1621,9 @@ API specification are described in
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/55b24f495f1872c0> sdo:name "xz" ;
     sdo:version "5.2.6=h8d14728_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/55b49cea3a0924bd> a sdo:Organization ;
+    sdo:name "King's Digital Lab, King's College London" .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/571bac9ce9ecde54> sdo:name "javax.mail" ;
     sdo:version "1.6.2" .
@@ -1976,6 +1986,9 @@ API specification are described in
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/a54ec9b5ed1245d1> sdo:name "pywin32" ;
     sdo:version "304=py311h12c1d0e_2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a6c23eb6117cc9c6> a sdo:Organization ;
+    sdo:name "Department of Digital Humanities, King's College London" .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/a7894c60eabf31e9> a sdo:Person ;
     sdo:familyName "Guo" ;
@@ -2438,6 +2451,12 @@ Background. Starting with a specific semantic field and a list of words associat
     sdo:name "Semantic change analysis for lexicological studies" ;
     codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/ab686dc42da65572> .
 
+<https://www.repostatus.org/#active> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/active.svg" ;
+    skos:definition "The project has reached a stable, usable state and is being actively developed." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Active" .
+
 <http://spdx.org/licenses/BSD-3-Clause> sdo:name "BSD-3-Clause" .
 
 <https://github.com/britishlibrary> a sdo:Organization ;
@@ -2490,6 +2509,9 @@ Background. Starting with a specific semantic field and a list of words associat
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/41803b2d3babb30f> a sdo:Person ;
     sdo:familyName "Dutta" ;
     sdo:givenName "Abhishek" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/44a3c5920ac906e3> a sdo:Organization ;
+    sdo:name "King's College London" .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/52493ed71a3bb840> a sdo:Person ;
     sdo:familyName "Lee" ;

@@ -1261,6 +1261,9 @@
 <div class="tab-panel" id="filters"><p class="cm2h-filters-title">Filters</p>
 <button x-on:click="clear_filters()">Clear all filters ▼</button>
 
+<ul><li><label>Development status</label><ul>
+<li title="The project has reached a stable, usable state and is being actively developed."><input id="developmentstatus_ef331e50d38b6a8f94d97110e57c9a8d" type="checkbox" x-data="{ slug: 'developmentstatus_ef331e50d38b6a8f94d97110e57c9a8d' }" x-on:click="toggle_filter(slug)"/> <label for="developmentstatus_ef331e50d38b6a8f94d97110e57c9a8d">Active</label></li>
+</ul></li></ul>
 
 <ul><li><label>Category (unassorted schemes)</label><ul>
 <li title="no further description available"><input id="category_archaeology" type="checkbox" x-data="{ slug: 'category_archaeology' }" x-on:click="toggle_filter(slug)"/> <label for="category_archaeology">Archaeology</label></li>
@@ -1319,7 +1322,6 @@
 <li title="no further description available"><input id="keywords_philosophy" type="checkbox" x-data="{ slug: 'keywords_philosophy' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_philosophy">philosophy</label></li>
 <li title="no further description available"><input id="keywords_point_cloud" type="checkbox" x-data="{ slug: 'keywords_point_cloud' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_point_cloud">point-cloud</label></li>
 <li title="no further description available"><input id="keywords_printers_ornaments" type="checkbox" x-data="{ slug: 'keywords_printers_ornaments' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_printers_ornaments">printers-ornaments</label></li>
-<li title="no further description available"><input id="keywords_reusable" type="checkbox" x-data="{ slug: 'keywords_reusable' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_reusable">reusable</label></li>
 <li title="no further description available"><input id="keywords_semantic" type="checkbox" x-data="{ slug: 'keywords_semantic' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_semantic">semantic</label></li>
 <li title="no further description available"><input id="keywords_semantic_change" type="checkbox" x-data="{ slug: 'keywords_semantic_change' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_semantic_change">semantic-change</label></li>
 <li title="no further description available"><input id="keywords_simulation" type="checkbox" x-data="{ slug: 'keywords_simulation' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_simulation">simulation</label></li>
@@ -1842,7 +1844,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/framesense/" class="card softwaresourcecode" id="framesense" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_reusable', 'keywords_video_processing', 'keywords_command_line_tool']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'developmentstatus': ['developmentstatus_ef331e50d38b6a8f94d97110e57c9a8d'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_video_processing', 'keywords_command_line_tool']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -1851,6 +1853,9 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 <div class="developmentStatus">
 <ul>
+<li>
+<a href="https://www.repostatus.org/#active" rel="codemeta:developmentStatus"><img alt="Active: The project has reached a stable, usable state and is being actively developed." src="https://www.repostatus.org/badges/latest/active.svg" title="Active: The project has reached a stable, usable state and is being actively developed."/></a>
+</li>
 </ul>
 </div>
 </div>
@@ -1860,16 +1865,23 @@ run_model.m returns a result object which contains errors and the matrix A for t
 <span class="name" property="schema:name">
 <a href="framesense/" title="Go to the overview page for this tool">
 
-            framesense
+            FrameSense
 
             </a>
 </span>
 <span class="version">
+<span property="schema:version">1.0.0
 </span>
-</h2>
+</span></h2>
 <div class="author">
 <ul>
-<li> <span about="https://github.com/kingsdigitallab" typeof="https://schema.org/Organization">
+<li> <span about="https://github.com/geoffroy-noel-ddh" typeof="https://schema.org/Person">
+<span class="twemoji cm2h-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M224 248a120 120 0 1 0 0-240 120 120 0 1 0 0 240m-29.7 56C95.8 304 16 383.8 16 482.3c0 16.4 13.3 29.7 29.7 29.7h356.6c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3z"/></svg></span> 
+                                <span property="schema:givenName">Geoffroy</span>
+<span property="schema:familyName">Noël</span>
+</span>
+</li>
+<li> <span about="https://kdl.kcl.ac.uk/" typeof="https://schema.org/Organization">
 <span class="twemoji cm2h-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M320 16a104 104 0 1 1 0 208 104 104 0 1 1 0-208M96 88a72 72 0 1 1 0 144 72 72 0 1 1 0-144M0 416c0-70.7 57.3-128 128-128 12.8 0 25.2 1.9 36.9 5.4C132 330.2 112 378.8 112 432v16c0 11.4 2.4 22.2 6.7 32H32c-17.7 0-32-14.3-32-32zm521.3 64c4.3-9.8 6.7-20.6 6.7-32v-16c0-53.2-20-101.8-52.9-138.6 11.7-3.5 24.1-5.4 36.9-5.4 70.7 0 128 57.3 128 128v32c0 17.7-14.3 32-32 32zM472 160a72 72 0 1 1 144 0 72 72 0 1 1-144 0M160 432c0-88.4 71.6-160 160-160s160 71.6 160 160v16c0 17.7-14.3 32-32 32H192c-17.7 0-32-14.3-32-32z"/></svg></span> 
                                  <span property="schema:name">King's Digital Lab</span>
 </span>
@@ -1887,12 +1899,12 @@ run_model.m returns a result object which contains errors and the matrix A for t
 <div class="keywords">
 <span class="twemoji cm2h-icon" title="Keywords" aria-label="Keywords"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="m401.2 39.1 148.2 150.3c27.7 28.1 27.7 73.1 0 101.2L393 448.9c-9.3 9.4-24.5 9.5-33.9.2s-9.5-24.5-.2-33.9l156.4-158.4c9.2-9.3 9.2-24.4 0-33.7L367 72.9c-9.3-9.4-9.2-24.6.2-33.9s24.6-9.2 33.9.2zM32.1 229.5V96c0-35.3 28.7-64 64-64h133.5c17 0 33.3 6.7 45.3 18.7l144 144c25 25 25 65.5 0 90.5L285.4 418.7c-25 25-65.5 25-90.5 0l-144-144c-12-12-18.7-28.3-18.7-45.3zm144-85.5a32 32 0 1 0-64 0 32 32 0 1 0 64 0"/></svg></span> <ul>
 <li property="schema:keywords">command-line-tool</li>
-<li property="schema:keywords">reusable</li>
 <li property="schema:keywords">video-processing</li>
 </ul>
 </div>
 <div class="minilinks">
 <a href="http://spdx.org/licenses/MIT"><span class="twemoji cm2h-icon" title="License: MIT" aria-label="License: MIT"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M256 512a256 256 0 1 0 0-512 256 256 0 1 0 0 512m-50.9-205.1c28.1 28.1 73.7 28.1 101.8 0 9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9c-46.9 46.9-122.8 46.9-169.7 0s-46.9-122.8 0-169.7 122.8-46.9 169.7 0c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0c-28.1-28.1-73.7-28.1-101.8 0s-28.1 73.7 0 101.8z"/></svg></span></a>
+<span class="twemoji cm2h-icon" title="Funding: King&#x27;s College London" aria-label="Funding: King&#x27;s College London"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M136 24c0-13.3 10.7-24 24-24s24 10.7 24 24v40h56c17.7 0 32 14.3 32 32s-14.3 32-32 32H125.1c-24.9 0-45.1 20.2-45.1 45.1 0 22.5 16.5 41.5 38.7 44.7l91.6 13.1c53.8 7.7 93.7 53.7 93.7 108 0 60.3-48.9 109.1-109.1 109.1H184v40c0 13.3-10.7 24-24 24s-24-10.7-24-24v-40H64c-17.7 0-32-14.3-32-32s14.3-32 32-32h130.9c24.9 0 45.1-20.2 45.1-45.1 0-22.5-16.5-41.5-38.7-44.7l-91.6-13.1c-53.8-7.6-93.7-53.7-93.7-108C16 112.9 64.9 64 125.1 64H136z"/></svg></span>
 </div>
 </div>
 <div class="links">
@@ -1903,6 +1915,9 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 <div class="dateCreated">
         Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2025-06-17</span>
+</div>
+<div class="dateModified">
+        Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2026-05-04</span>
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/" class="card softwaresourcecode" id="British-Library-Catalogue-Entry-Detection" typeof="schema:SoftwareSourceCode" x-data="{
