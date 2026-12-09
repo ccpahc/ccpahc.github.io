@@ -24,25 +24,6 @@
     "codeRepository": "https://github.com/kingsdigitallab/kdl-vqa.git",
     "contributor": [
         {
-            "@id": "https://orcid.org/0000-0002-9877-7496",
-            "@type": "Person",
-            "affiliation": [
-                {
-                    "@type": "Organization",
-                    "name": "Department of Digital Humanities, King's College London"
-                },
-                {
-                    "@type": "Organization",
-                    "name": "Department of Digital Humanities, King's College London"
-                }
-            ],
-            "familyName": [
-                "Chavez",
-                "Chávez Heras"
-            ],
-            "givenName": "Daniel"
-        },
-        {
             "@id": "https://orcid.org/0000-0002-8255-9937",
             "@type": "Person",
             "affiliation": {
@@ -51,6 +32,19 @@
             },
             "familyName": "Chester-Kadwell",
             "givenName": "Mary"
+        },
+        {
+            "@id": "https://orcid.org/0000-0002-9877-7496",
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Digital Humanities, King's College London"
+            },
+            "familyName": [
+                "Chavez",
+                "Chávez Heras"
+            ],
+            "givenName": "Daniel"
         }
     ],
     "dateCreated": "2024-10-01",

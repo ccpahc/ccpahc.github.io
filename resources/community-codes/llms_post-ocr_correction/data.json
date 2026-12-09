@@ -8,7 +8,7 @@
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/",
     "@type": "SoftwareSourceCode",
-    "applicationCategory": "SoftwareSourceCode",
+    "applicationCategory": "OCR Correction",
     "author": [
         {
             "@id": "https://github.com/Shef-AIRE",

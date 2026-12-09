@@ -8,7 +8,7 @@
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/",
     "@type": "SoftwareSourceCode",
-    "applicationCategory": "SoftwareSourceCode",
+    "applicationCategory": "Research Data Repository",
     "author": [
         {
             "@id": "https://github.com/ufal",

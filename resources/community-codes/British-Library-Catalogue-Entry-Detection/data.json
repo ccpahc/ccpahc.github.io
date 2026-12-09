@@ -8,7 +8,7 @@
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/",
     "@type": "SoftwareSourceCode",
-    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "applicationCategory": "Library Catalogue Digitisation",
     "author": [
         {
             "@id": "https://github.com/britishlibrary",
