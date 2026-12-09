@@ -1,0 +1,93 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@id": "https://github.com/karina-rodriguez",
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "University of Brighton"
+            },
+            "familyName": "Rodriguez",
+            "givenName": "Karina"
+        }
+    ],
+    "codeRepository": "https://github.com/karina-rodriguez/MLclassification-archives",
+    "dateCreated": "2025-12-16",
+    "description": "Supplementary code for the paper \"Expanding Perspectives to Improve Access to Visual Archives through Multimodal Image Enrichment\". It presents a workflow for improving the discovery of large-scale visual collections within the cultural heritage domain, particularly in museums and archives. It fine-tunes the DINOv2 foundation model to classify images against an expert taxonomy (by default the Design Council's) or a user-created one, with SLURM scripts for training and classification on an HPC cluster.",
+    "identifier": "10.1145-3771993-mlclassification-archives",
+    "issueTracker": "https://github.com/karina-rodriguez/MLclassification-archives/issues",
+    "keywords": [
+        "DINOv2",
+        "GLAM",
+        "HPC",
+        "SLURM",
+        "archives",
+        "computer-vision",
+        "cultural-heritage",
+        "fine-tuning",
+        "image-classification",
+        "museums"
+    ],
+    "license": {
+        "@id": "http://spdx.org/licenses/Apache-2.0",
+        "name": "Apache License 2"
+    },
+    "name": "MLclassification-archives",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/"
+    },
+    "programmingLanguage": "Python",
+    "readme": "https://github.com/karina-rodriguez/MLclassification-archives/blob/main/README.md",
+    "referencePublication": {
+        "@type": "ScholarlyArticle",
+        "author": [
+            {
+                "@id": "https://orcid.org/0000-0002-8679-1602",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "University of Brighton"
+                },
+                "familyName": "Rodriguez Echavarria",
+                "givenName": "Karina"
+            },
+            {
+                "@id": "https://orcid.org/0000-0002-6716-4208",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "University of Brighton"
+                },
+                "familyName": "Samaroudi",
+                "givenName": "Myrsini"
+            }
+        ],
+        "datePublished": "2026-01-22",
+        "identifier": "10.1145/3771993",
+        "name": "Expanding Perspectives to Improve Access to Visual Archives through Multimodal Image Enrichment",
+        "url": "https://dl.acm.org/doi/10.1145/3771993"
+    },
+    "runtimePlatform": "Python 3.10",
+    "softwareRequirements": [
+        "Pillow",
+        "numpy",
+        "pandas",
+        "scikit-learn",
+        "tensorboard",
+        {
+            "name": "torch",
+            "version": "1.13.1"
+        },
+        "torchvision"
+    ]
+}

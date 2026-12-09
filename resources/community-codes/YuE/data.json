@@ -1,0 +1,366 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YuE/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@id": "https://m-a-p.ai/",
+            "@type": "Organization",
+            "name": "Multimodal Art Projection"
+        }
+    ],
+    "codeRepository": "https://github.com/multimodal-art-projection/YuE",
+    "dateCreated": "2025-01-23",
+    "description": "YuE: Open Full-song Music Generation Foundation Model, something similar to Suno.ai but open",
+    "identifier": "YuE",
+    "issueTracker": "https://github.com/multimodal-art-projection/YuE/issues",
+    "keywords": [
+        "ai",
+        "audio-generation",
+        "deep-learning",
+        "foundation-models",
+        "gpt",
+        "huggingface",
+        "llama",
+        "llms",
+        "music-generation",
+        "style-transfers",
+        "voice-cloning"
+    ],
+    "license": {
+        "@id": "http://spdx.org/licenses/Apache-2.0",
+        "name": "Apache License 2"
+    },
+    "name": "YuE",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YuE/"
+    },
+    "programmingLanguage": "Python",
+    "referencePublication": {
+        "@type": "ScholarlyArticle",
+        "author": [
+            {
+                "@type": "Person",
+                "familyName": "Benetos",
+                "givenName": "Emmanouil"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Chen",
+                "givenName": "Wenhu"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Chen",
+                "givenName": "Xie"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Chen",
+                "givenName": "Yong"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Chi",
+                "givenName": "Xiaowei"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Dannenberg",
+                "givenName": "Roger"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Du",
+                "givenName": "Xingjian"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Du",
+                "givenName": "Xinrun"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Guo",
+                "givenName": "Shuyue"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Guo",
+                "givenName": "Yike"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Huang",
+                "givenName": "Wenhao"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Jiang",
+                "givenName": "Zhengxuan"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Li",
+                "givenName": "Peng"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Li",
+                "givenName": "Xu"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Li",
+                "givenName": "Yizhi"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Liang",
+                "givenName": "Yiming"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Lin",
+                "givenName": "Chenghua"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Lin",
+                "givenName": "Hanfeng"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Liu",
+                "givenName": "Haohe"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Liu",
+                "givenName": "Jiaheng"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Liu",
+                "givenName": "Minghao"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Liu",
+                "givenName": "Shansong"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Ma",
+                "givenName": "Wenye"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Ma",
+                "givenName": "Yinghao"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Ma",
+                "givenName": "Ziyang"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Mei",
+                "givenName": "Lingrui"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Pan",
+                "givenName": "Jiahao"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Pang",
+                "givenName": "Guojian"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Qiu",
+                "givenName": "Xipeng"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Qu",
+                "givenName": "Xingwei"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Shen",
+                "givenName": "Tianhao"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Tan",
+                "givenName": "Xu"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Tian",
+                "givenName": "Zeyue"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Wang",
+                "givenName": "Chunhui"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Wang",
+                "givenName": "Junjie"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Wang",
+                "givenName": "Xiangzhou"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Wang",
+                "givenName": "Yatian"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Wang",
+                "givenName": "Zihao"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Wu",
+                "givenName": "Shangda"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Xia",
+                "givenName": "Gus"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Xue",
+                "givenName": "Liumeng"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Xue",
+                "givenName": "Wei"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Yang",
+                "givenName": "Jian"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Yang",
+                "givenName": "Zhenzhu"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Ye",
+                "givenName": "Zhen"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Yu",
+                "givenName": "Jianwei"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Yu",
+                "givenName": "Lijun"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Yuan",
+                "givenName": "Ruibin"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zang",
+                "givenName": "Yongyi"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhan",
+                "givenName": "Jun"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhang",
+                "givenName": "Chao"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhang",
+                "givenName": "Ge"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhang",
+                "givenName": "Xinyue"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhang",
+                "givenName": "Zhaoxiang"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zheng",
+                "givenName": "Tianyu"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhou",
+                "givenName": "Xiaohuan"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhou",
+                "givenName": "Xinyu"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhou",
+                "givenName": "Ziya"
+            }
+        ],
+        "datePublished": "2025-09-15",
+        "identifier": "10.48550/arXiv.2503.08638",
+        "name": "YuE: Scaling Open Foundation Models for Long-Form Music Generation",
+        "url": "https://arxiv.org/abs/2503.08638"
+    },
+    "softwareRequirements": [
+        {
+            "name": "accelerate",
+            "version": ">=0.26.0"
+        },
+        "descript-audio-codec",
+        {
+            "name": "descript-audiotools",
+            "version": ">=0.7.2"
+        },
+        "einops",
+        "numpy",
+        "omegaconf",
+        "scipy",
+        "sentencepiece",
+        "tensorboard",
+        "torch",
+        "torchaudio",
+        "tqdm",
+        "transformers"
+    ]
+}

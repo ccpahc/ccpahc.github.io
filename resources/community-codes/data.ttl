@@ -1,0 +1,2542 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix og: <http://ogp.me/ns#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sdo: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix stype: <https://w3id.org/software-types#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+stype:CommandLineApplication a rdfs:Class ;
+    rdfs:label "Command-line Application" ;
+    rdfs:comment "A software application offering a command-line interface." ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+stype:DesktopApplication a rdfs:Class ;
+    rdfs:label "Desktop Application" ;
+    rdfs:comment "A software application offering a graphical user interface on the desktop." ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+stype:NotebookApplication a rdfs:Class ;
+    rdfs:label "Notebook Application" ;
+    rdfs:comment "A web application in the form of a notebook (e.g. Jupyter Notebook, R Notebook) or data story." ;
+    rdfs:subClassOf "WebApplication" .
+
+stype:ServerApplication a rdfs:Class ;
+    rdfs:label "Server Application" ;
+    rdfs:comment "A software application running as a daemon providing a service, either locally or over a network, running in the background." ;
+    rdfs:subClassOf "ServerApplication" .
+
+stype:SoftwareImage a rdfs:Class ;
+    rdfs:label "Software Image" ;
+    rdfs:comment "A software application in the form of an image (such as a container image or virtual machine image), distributes the application along with its wider dependency context." ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+stype:SoftwareLibrary a rdfs:Class ;
+    rdfs:label "Software Library" ;
+    rdfs:comment "A software application offering an Application Programming Interface (API) for developers" ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+stype:SoftwarePackage a rdfs:Class ;
+    rdfs:label "Software Package" ;
+    rdfs:comment "A software application in the form of a package for any particular package manager, distributes the application but not its wider dependency context." ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+stype:TerminalApplication a rdfs:Class ;
+    rdfs:label "Terminal Application" ;
+    rdfs:comment "A software application offering a terminal text-based user interface (e.g. ncurses)." ;
+    rdfs:subClassOf "SoftwareApplication" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/consumesData> a rdf:Property ;
+    rdfs:label "Consumes Data" ;
+    rdfs:comment "The software may take the specified data as input. The target object is typically interpreted as a template describing a class of data. For example, a Dataset in NetCDF format containing precipitation and time variables (in their respective units)" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/producesData> a rdf:Property ;
+    rdfs:label "Produces Data" ;
+    rdfs:comment "The software may deliver the specified data as output. The target object is typically interpreted as a template describing a class of data. For example, a text document in CSV format." .
+
+<http://spdx.org/licenses/AGPL-3.0-only> sdo:name "GNU Affero General Public License v3" .
+
+<http://spdx.org/licenses/AGPL-3.0-or-later> sdo:name "GNU Affero General Public License v3.0 or later" .
+
+<http://spdx.org/licenses/Apache-1.1> sdo:name "Apache License" .
+
+<http://spdx.org/licenses/BSD-2-Clause> sdo:name "BSD-2-Clause" .
+
+<http://spdx.org/licenses/CC-BY-SA-4.0> sdo:name "Creative Commons Attribution Share Alike 4.0 International" .
+
+<http://spdx.org/licenses/CPAL-1.0> sdo:name "Common Public Attribution License" .
+
+<http://spdx.org/licenses/EPL-1.0> sdo:name "Eclipse Public License 1" .
+
+<http://spdx.org/licenses/EPL-2.0> sdo:name "Eclipse Public License" .
+
+<http://spdx.org/licenses/EUPL-1.1> sdo:name "European Union Public License 1.1" .
+
+<http://spdx.org/licenses/EUPL-1.2> sdo:name "European Union Public License" .
+
+<http://spdx.org/licenses/GPL-2.0-only> sdo:name "GNU General Public License v2" .
+
+<http://spdx.org/licenses/GPL-2.0-or-later> sdo:name "GNU General Public License v2.0 or later" .
+
+<http://spdx.org/licenses/GPL-3.0-only> sdo:name "GNU General Public License v3" .
+
+<http://spdx.org/licenses/GPL-3.0-or-later> sdo:name "GNU General Public License v3.0 or later" .
+
+<http://spdx.org/licenses/LGPL-2.0-only> sdo:name "GNU Lesser General Public License v2" .
+
+<http://spdx.org/licenses/LGPL-2.0-or-later> sdo:name "GNU Lesser General Public License v2 or later" .
+
+<http://spdx.org/licenses/LGPL-2.1-only> sdo:name "GNU Lesser General Public License v2.1" .
+
+<http://spdx.org/licenses/LGPL-2.1-or-later> sdo:name "GNU Lesser General Public License v2.1 or later" .
+
+<http://spdx.org/licenses/LGPL-3.0-only> sdo:name "GNU Lesser General Public License v3" .
+
+<http://spdx.org/licenses/LGPL-3.0-or-later> sdo:name "GNU Lesser General Public License v3.0 or later" .
+
+<http://spdx.org/licenses/MIT-0> sdo:name "MIT No Attribution" .
+
+<http://spdx.org/licenses/MPL-1.0> sdo:name "Mozilla Public License 1" .
+
+<http://spdx.org/licenses/MPL-1.1> sdo:name "Mozilla Public License 1.1" .
+
+<http://spdx.org/licenses/MPL-2.0> sdo:name "Mozilla Public License" .
+
+sdo:MobileApplication rdfs:label "Mobile App" ;
+    rdfs:comment "A software application for mobile devices" .
+
+sdo:WebAPI rdfs:label "Web API" .
+
+sdo:WebApplication rdfs:label "Web Application" ;
+    rdfs:comment "A software application served as a service over the web with an interface for human end-users" .
+
+sdo:WebPage rdfs:label "Webpage" ;
+    rdfs:comment "A very particular page on the web" .
+
+stype:executableName a rdf:Property ;
+    rdfs:label "Executable Name" ;
+    rdfs:comment "Filename of the executable for the software application." .
+
+<https://www.repostatus.org> a skos:ConceptScheme ;
+    dct:creator "Jason Antman" ;
+    dct:description "A standard to easily communicate to humans and machines the development/support and usability status of software repositories/projects." ;
+    dct:title "repostatus.org" .
+
+<https://www.repostatus.org/#abandoned> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/abandoned.svg" ;
+    skos:definition "Initial development has started, but there has not yet been a stable, usable release; the project has been abandoned and the author(s) do not intend on continuing development." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Abandoned" .
+
+<https://www.repostatus.org/#active> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/active.svg" ;
+    skos:definition "The project has reached a stable, usable state and is being actively developed." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Active" .
+
+<https://www.repostatus.org/#concept> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/concept.svg" ;
+    skos:definition "Minimal or no implementation has been done yet, or the repository is only intended to be a limited example, demo, or proof-of-concept." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Concept" .
+
+<https://www.repostatus.org/#inactive> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/inactive.svg" ;
+    skos:definition "The project has reached a stable, usable state but is no longer being actively developed; support/maintenance will be provided as time allows." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Inactive" .
+
+<https://www.repostatus.org/#moved> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/moved.svg" ;
+    skos:definition "The project has been moved to a new location, and the version at that location should be considered authoritative." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Moved" .
+
+<https://www.repostatus.org/#suspended> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/suspended.svg" ;
+    skos:definition "Initial development has started, but there has not yet been a stable, usable release; work has been stopped for the time being but the author(s) intend on resuming work." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Suspended" .
+
+<https://www.repostatus.org/#unsupported> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/unsupported.svg" ;
+    skos:definition "The project has reached a stable, usable state but the author(s) have ceased all work on it. A new maintainer may be desired." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Unsupported" .
+
+<https://www.repostatus.org/#wip> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/wip.svg" ;
+    skos:altLabel "Work in Progress" ;
+    skos:definition "Initial development is in progress, but there has not yet been a stable, usable release suitable for the public." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "WIP" .
+
+<https://github.com/CloudCompare> a sdo:Organization ;
+    sdo:name "Cloud Compare" .
+
+<https://github.com/DelphDem> a sdo:Person ;
+    sdo:familyName "Demelas" ;
+    sdo:givenName "Delphine" .
+
+<https://github.com/Prudhvivuda> a sdo:Person ;
+    sdo:familyName "Vuda" ;
+    sdo:givenName "Prudhvi" .
+
+<https://github.com/PujithaSaiTulasi> a sdo:Person ;
+    sdo:familyName "Muddhu" ;
+    sdo:givenName "Pujitha Sai Tulasi" .
+
+<https://github.com/Shef-AIRE> a sdo:Organization ;
+    sdo:name "Sheffield AI Research Engineering" ;
+    sdo:url "https://shef-aire.github.io/" .
+
+<https://github.com/alexandroskoliousis> a sdo:Person ;
+    sdo:familyName "Koliousis" ;
+    sdo:givenName "Alexandros" .
+
+<https://github.com/amil-m> a sdo:Person ;
+    sdo:familyName "Mohanan" ;
+    sdo:givenName "Amil" .
+
+<https://github.com/docuracy> a sdo:Person ;
+    sdo:familyName "Gadd" ;
+    sdo:givenName "Stephen" .
+
+<https://github.com/karina-rodriguez> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/251863feb2f7384b> ;
+    sdo:familyName "Rodriguez" ;
+    sdo:givenName "Karina" .
+
+<https://github.com/kingsdigitallab> a sdo:Organization ;
+    sdo:name "King's Digital Lab" .
+
+<https://github.com/matildaperuzzo> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/8ff14e4ae06975a7> ;
+    sdo:familyName "Peruzzo" ;
+    sdo:givenName "Matilda" .
+
+<https://github.com/mimbres> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/9b04a6658c56715d> ;
+    sdo:familyName "Chang" ;
+    sdo:givenName "Sungkyun" .
+
+<https://github.com/music-computing> a sdo:Organization .
+
+<https://github.com/rsimon> a sdo:Person ;
+    sdo:familyName "Simon" ;
+    sdo:givenName "Rainer" .
+
+<https://github.com/sudopluto> a sdo:Person ;
+    sdo:familyName "Sharma" ;
+    sdo:givenName "Pranav" .
+
+<https://github.com/thegsi> a sdo:Person ;
+    sdo:familyName "Rees" ;
+    sdo:givenName "Gethin" .
+
+<https://github.com/ufal> a sdo:Organization ;
+    sdo:name "Institute of Formal and Applied Linguistics, Charles University" .
+
+<https://m-a-p.ai/> a sdo:Organization ;
+    sdo:name "Multimodal Art Projection" .
+
+<https://orcid.org/0000-0001-6496-3197> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/5280166ffbd3aa84> ;
+    sdo:familyName "Terras" ;
+    sdo:givenName "Melissa" .
+
+<https://orcid.org/0000-0001-6835-2529> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/5280166ffbd3aa84> ;
+    sdo:familyName "Zeller" ;
+    sdo:givenName "Frauke" .
+
+<https://orcid.org/0000-0002-0914-2975> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/5280166ffbd3aa84> ;
+    sdo:familyName "Lee" ;
+    sdo:givenName "John" .
+
+<https://orcid.org/0000-0002-6716-4208> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/251863feb2f7384b> ;
+    sdo:familyName "Samaroudi" ;
+    sdo:givenName "Myrsini" .
+
+<https://orcid.org/0000-0002-8679-1602> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/251863feb2f7384b> ;
+    sdo:familyName "Rodriguez Echavarria" ;
+    sdo:givenName "Karina" .
+
+sdo:WebSite rdfs:label "Website" ;
+    rdfs:comment "A set of related web pages" .
+
+<https://spdx.org/licenses/Apache-2.0> a <https://www.ccpahc.ac.uk/resources/community-codes/@id> .
+
+codemeta: a <https://www.ccpahc.ac.uk/resources/community-codes/@id>,
+        sdo:CreativeWork ;
+    sdo:dateCreated "2017-01-06" ;
+    sdo:dateModified "2026-06-23" ;
+    sdo:description "CodeMeta provides a shared, minimal metadata vocabulary for software, designed to support research, discovery, citation, and interoperability across platforms." ;
+    sdo:identifier codemeta: ;
+    sdo:license <https://spdx.org/licenses/Apache-2.0> ;
+    sdo:name "CodeMeta" ;
+    sdo:schemaVersion "https://schema.org/docs/releases.html#v30.0" ;
+    sdo:version "4.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://github.com/karina-rodriguez> ) ;
+    sdo:codeRepository "https://github.com/karina-rodriguez/MLclassification-archives" ;
+    sdo:dateCreated "2025-12-16" ;
+    sdo:description "Supplementary code for the paper \"Expanding Perspectives to Improve Access to Visual Archives through Multimodal Image Enrichment\". It presents a workflow for improving the discovery of large-scale visual collections within the cultural heritage domain, particularly in museums and archives. It fine-tunes the DINOv2 foundation model to classify images against an expert taxonomy (by default the Design Council's) or a user-created one, with SLURM scripts for training and classification on an HPC cluster." ;
+    sdo:identifier "10.1145-3771993-mlclassification-archives" ;
+    sdo:keywords "DINOv2",
+        "GLAM",
+        "HPC",
+        "SLURM",
+        "archives",
+        "computer-vision",
+        "cultural-heritage",
+        "fine-tuning",
+        "image-classification",
+        "museums" ;
+    sdo:license <http://spdx.org/licenses/Apache-2.0> ;
+    sdo:name "MLclassification-archives" ;
+    sdo:programmingLanguage "Python" ;
+    sdo:runtimePlatform "Python 3.10" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/38858b2c2495e799>,
+        "Pillow",
+        "numpy",
+        "pandas",
+        "scikit-learn",
+        "tensorboard",
+        "torchvision" ;
+    codemeta:issueTracker <https://github.com/karina-rodriguez/MLclassification-archives/issues> ;
+    codemeta:readme <https://github.com/karina-rodriguez/MLclassification-archives/blob/main/README.md> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/7e6ff898e78df0e9> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://github.com/britishlibrary> <https://www.ccpahc.ac.uk/resources/community-codes/stub/f29247370cabe612> ) ;
+    sdo:codeRepository "https://github.com/britishlibrary/Incunabula-Catalogue-Entry-Detection" ;
+    sdo:dateCreated "2023-04-24" ;
+    sdo:dateModified "2024-06-07" ;
+    sdo:datePublished "2024-06-07" ;
+    sdo:description "Ongoing BL development of code produced in 2022/23 by Isaac Dunford as part of a Digital Humanities Internship funded by the School of Humanities at the University of Southampton." ;
+    sdo:downloadUrl "https://github.com/britishlibrary/Incunabula-Catalogue-Entry-Detection/releases" ;
+    sdo:identifier "British-Library-Catalogue-Entry-Detection" ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:name "Incunabula-Catalogue-Entry-Detection" ;
+    sdo:programmingLanguage "Jupyter Notebook" ;
+    sdo:relatedLink "https://doi.org/10.23636/ftbz-2532" ;
+    sdo:releaseNotes """This release reflects the DHNB branch of the repo at the state it was in when it was used for the [Catalogues as Data for Computational Analysis half day workshop](https://www.conftool.org/dhnb2024/index.php?page=browseSessions&form_session=106&presentations=show) at [Digital Humanities Nordic and Baltic 2024](https://dhnb.eu/conferences/dhnb2024/). 
+
+The content repo for the binder notebook is https://github.com/harrylloyd-bl/dhnb-incu-content-repo, also versioned to v1.0.0.
+
+**Full Changelog**: https://github.com/britishlibrary/Incunabula-Catalogue-Entry-Detection/commits/v1.0.0""" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/00bd3df97673351c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/08d4d228d2c07f8b>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/0949be0dbb8379cd>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/0e549889f12c0a60>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1f777876347f4429>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1fe1120683a0750d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/28d5ca4ad7ebcc54>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/2f67da0eb1729d65>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/32c530535999bcfa>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/395a92ca9a2d72ac>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3b23b53281c91b17>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3e65b66871002098>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4441313c421bbc4e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/45d4bf2ab12aa393>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/465037f7884eddb5>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/47c08b18abfd43fc>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4d5c47be1e89c229>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4dfd0508b8c03838>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/5453c7f24e7fdf7f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/549e307c298b604f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/54a155c796279780>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/55b24f495f1872c0>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/57ac6a73aa245f36>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/58f10d85b77b7e44>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6378896c05e32a43>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/646af164cd8fe27c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/653900719f0f00e5>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/65e2cb1637f8e4e7>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6660191ff3e0f153>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6b572eef80a4cd5b>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6b8566e4fb5d3ad1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6cc0eace8b91a8d7>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6e2c94f0777b8c68>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/703662ac2297c101>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/719c33a34338c4dd>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/71edf6ee2485960f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/74e3dbe70b60b1d8>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7b82d619a94964ad>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/83bba150e5585655>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/84d37fc3ebf76914>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/85a89c934c9bd73f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/8c064a344db56451>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/8f08ef107da3f468>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/9d3f7506d4c87586>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/9df32e16cee57bc3>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/a0de84fc27feddc8>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/a54ec9b5ed1245d1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/af3887ba9e135cc0>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/b3d2fdd776f377d4>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/b85236e11b675f76>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ba606be4feb1f02c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c073064ec64fe12b>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c2ab4baf68fb05fa>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c49db4c43a69adf1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c926d25ab01057e1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c9636def3a2ddfb9>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d0cc99e1de5b950a>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d18b200362813bb5>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d2d91f47c1a0530b>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d782aa3a89b5e3fc>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d91cda990c20a572>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/db0e0dc3736fc249>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/dd8177e924f6a8b6>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/dea20d3577088664>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/e1359c5d2098f326>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/e25a28e0c71cb748>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/eb80b100f0ced688>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/eb97ccec40822849>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/f1563908778b4486>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/f7683255c3270628>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/fca32a31c6219e4e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/fdefc70d2e0bb4b2>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/feabdcb347357937> ;
+    sdo:version "v1.0.0" ;
+    codemeta:issueTracker <https://github.com/britishlibrary/Incunabula-Catalogue-Entry-Detection/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://github.com/CloudCompare> ) ;
+    sdo:codeRepository "https://github.com/CloudCompare/CloudCompare" ;
+    sdo:dateCreated "2012-11-06" ;
+    sdo:dateModified "2026-03-27" ;
+    sdo:datePublished "2013-10-18" ;
+    sdo:description "CloudCompare main repository" ;
+    sdo:downloadUrl "https://github.com/CloudCompare/CloudCompare/releases" ;
+    sdo:identifier "CloudCompare" ;
+    sdo:keywords "3d-point-clouds",
+        "point-cloud" ;
+    sdo:license <http://spdx.org/licenses/GPL-3.0> ;
+    sdo:name "CloudCompare" ;
+    sdo:programmingLanguage "C++" ;
+    sdo:releaseNotes """Improvements:
+
+- substantial improvement of the cloud merge operation (thanks to Thomas Watson)
+
+- symbolic link files (or shortcut or alias) should now be properly handled
+
+- command line:
+  - increase the timestamp resolution of the registration matrix filename and best fit plane information filename so as to avoid overwriting them if generated too quickly
+  - new sub-option -NO_LABEL after -O
+    - prevents any label from being loaded/created automatically (in case text columns are present in the input file)
+    - for ASCCI files only
+
+- Korean translation updated (thanks to Yun-Ho Chung)
+
+- The Animation plugin now uses ffmpeg 6.1
+
+- The 'Normals computation' dialog should remember whether normals 'orientation' should be resolved or not
+
+- PCD files can now be loaded or saved with local characters. PCD files will also be saved as compressed files by default.
+
+Bug fixes:
+- The LAS dialog could be be wrongly initialized with a point format of 0 in some cases (with FWF data).
+  - In command line this could result in missing waveforms when saving. Thanks to Paul Leroy for the fix ;)
+- The Rasterize tool was not letting the user use '0' as the max edge length parameter for the Delaunay-based raster interpolation mode (forcing the user to set a high value to keep all triangles)
+- The scale value in the bottom right corner of the 3D view (orthographic mode) was wrong if the screen height was larger than the width
+- After the -FEATURE command line command was run, the automatically exported filename of clouds was containing some duplicated contents
+- The Poisson Reconstruction progress dialog 'cancel' button was ineffective (the process cannot be canceled). It is now hidden.
+- Per-vertex colors were never saved in a Maya (MA) file
+- Loading a corrupted STL filter could result in a corrupted mesh or a crash
+- The Compass plugin had some minor but numerous memory leaks
+- The torus primitive mesh topology was broken
+- LAS files: the synthetic flag could be mistakenly set at save time if some non-zero classification values were present
+- The envelope/contour extraction routine of the Cross Section tool could fail or crash in some cases
+- Canupo: some scalar fields were not properly removed/cleaned in some cases""" ;
+    sdo:version "v2.13.2" ;
+    codemeta:contIntegration <https://raw.githubusercontent.com/CloudCompare/CloudCompare/master/.github/workflows/source-release.yml> ;
+    codemeta:continuousIntegration <https://raw.githubusercontent.com/CloudCompare/CloudCompare/master/.github/workflows/source-release.yml> ;
+    codemeta:issueTracker <https://github.com/CloudCompare/CloudCompare/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://github.com/matildaperuzzo> ) ;
+    sdo:codeRepository "https://github.com/matildaperuzzo/DiffusionEstimator" ;
+    sdo:dateCreated "2024-08-09" ;
+    sdo:description """A diffusion process implemented in src/run_model. It consists of a Monte Carlo simulation of a diffusive process where the speed of diffusion is spatially dependent. The process is then averaged over many runs.
+The result of the diffusive process is the matrix A of dimensions size_x X size_y X n. time steps. Each entry gives the probability of the diffusion having reached point x,y at time t.
+For each individual run an error is obtained by calculating MSE with respect to the original dataset.
+run_model.m returns a result object which contains errors and the matrix A for the run.
+ 
+""" ;
+    sdo:identifier "DiffusionEstimator-bottlenecks" ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:name "DiffusionEstimator" ;
+    sdo:programmingLanguage "MATLAB" ;
+    codemeta:issueTracker <https://github.com/matildaperuzzo/DiffusionEstimator/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://github.com/DelphDem> ) ;
+    sdo:codeRepository "https://github.com/DelphDem/Ed2TEI" ;
+    sdo:dateCreated "2024-10-01" ;
+    sdo:description "Python package designed to convert critical editions into structured TEI XML format" ;
+    sdo:identifier "Ed2TEI" ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:name "Ed2TEI" ;
+    sdo:programmingLanguage "Python" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/90bb1c9975e74ad0>,
+        "wheel" ;
+    codemeta:issueTracker <https://github.com/DelphDem/Ed2TEI/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/PolyChron/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/PolyChron/> ;
+    sdo:applicationCategory "Archaeology" ;
+    sdo:author ( <https://orcid.org/0009-0005-8601-3164> <https://orcid.org/0000-0001-9277-8394> <https://www.ccpahc.ac.uk/resources/community-codes/stub/bdc4bf2135225cb2> ) ;
+    sdo:codeRepository "https://github.com/bryonymoody/PolyChron" ;
+    sdo:dateCreated "2020-03-20" ;
+    sdo:dateModified "2025-10-07" ;
+    sdo:datePublished "2025-09-10" ;
+    sdo:description "Analysis and archiving of archaeological dating evidence" ;
+    sdo:downloadUrl "https://github.com/bryonymoody/PolyChron/releases" ;
+    sdo:identifier "PolyChron" ;
+    sdo:isAccessibleForFree true ;
+    sdo:keywords "archaeological dating",
+        "archaeology",
+        "statistics" ;
+    sdo:license <http://spdx.org/licenses/GPL-3.0> ;
+    sdo:name "PolyChron" ;
+    sdo:programmingLanguage "Python" ;
+    sdo:relatedLink "https://bryonymoody.github.io/PolyChron" ;
+    sdo:releaseNotes """# PolyChron v0.2.1
+
+PolyChron `v0.2.1` is the first release of PolyChron available via [PyPI](https://pypi.org/project/polychron/0.2.1/).
+
+---
+
+PolyChron is a GUI application designed to facilitate the analysis and archiving of archaeological dating evidence. 
+It supports the management of both relative and absolute dating evidence, enabling users to build multiple chronological models within a Bayesian modelling framework.
+
+Key features include:
+
+- Graph-theoretic representations of stratigraphic sequences, which users can explore and edit via an intuitive point-and-click interface.
+
+- The ability to input prior knowledge, such as:
+
+    - Groupings of archaeological contexts
+
+    - Identification of residual or intrusive samples
+
+    - Relationships between different groups
+
+Using this information, PolyChron constructs a hierarchical Bayesian model and uses an MCMC (Markov Chain Monte Carlo) algorithm to estimate the posterior calendar ages of samples.
+
+All outputs, including raw digital data (as input by the user), model representations, results, and supplementary notes are saved locally.
+This ensures the full site archive is preserved for future use and long-term archiving with the Archaeology Data Service.
+
+## Documentation and Support
+
+- [Getting Started](https://bryonymoody.github.io/PolyChron/getting-started/)
+- [Online userguide and developer reference](https://bryonymoody.github.io/PolyChron).
+- [GitHub Issues](https://github.com/bryonymoody/PolyChron/issues)
+
+## Installing PolyChron
+
+`polychron` is a [Python package](https://pypi.org/project/polychron/) which uses [Graphviz](https://graphviz.org/) for graph rendering.
+
+Before you install `polychron`, you should ensure a compatible version of python is available (with `pip`, `tkinter` and ideally `venv`) and should install `graphviz`.
+
+- [Python](https://www.python.org/)
+    - `3.9` - `3.13`
+
+- [Graphviz](https://www.graphviz.org/)
+    - which you can [install manually](https://graphviz.org/download/)) or through your system package manager:
+        - Linux
+            ```sh
+            # debian, ubuntu, etc.
+            sudo apt install graphviz
+            # fedora, RHEL, Rocky, etc.
+            sudo dnf install graphviz
+            ```
+        - macOS
+            ```sh
+            # using brew (if installed)
+            brew install graphviz
+            ```
+        - Windows
+            ```pwsh
+            # using chocolatey (if installed)
+            choco install graphviz --no-progress -y
+            ```
+
+- [tkinter](https://docs.python.org/3/library/tkinter.html)
+    - Although `tkinter` is part of the Python3 standard library, it is not included in all pre-compiled python distributions. If you encounter errors related to importing `tkinter`, you may need to install it.
+    - linux
+        ```bash
+        # e.g. for Ubuntu/Debian
+        apt-get install python3-tk
+        ```
+    - macOS
+        ```sh
+        # using brew (if python was installed with brew)
+        brew install python-tk
+        ```
+
+### Installing `polychron` from PyPI
+
+`polychron` is a [Python package](https://pypi.org/project/polychron/) and released versions of `polychron` can be installed from PyPI using `pip`, ideally in a [virtual environment](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/).
+
+```bash
+python3 -m pip install polychron==v0.2.1
+```
+
+### Installing `polychron` from source
+
+If you wish to install PolyChron from source, please see the [Readme](https://github.com/bryonymoody/polychron/tree/v0.2.1?tab=readme-ov-file#installing-polychron-from-source).
+
+
+## Known Issues
+
+For a full list of known issues, please see the [GitHub Issues](https://github.com/bryonymoody/PolyChron/issues).
+
+Notably, `uv` managed installations of python are not currently usable with `polychron`. See [bryonymoody/PolyChron#104](https://github.com/bryonymoody/PolyChron/issues/104) for more information.
+""" ;
+    sdo:runtimePlatform "Python3" ;
+    sdo:sameAs "https://doi.org/10.5281/zenodo.17092267" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/36b17cbdcdd4b777>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4d5b2a7bf553cccd>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7037eeb96f6c903d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7b493bdcc9cb2187>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ac32ebbc30f7df3e>,
+        "hatchling",
+        "matplotlib",
+        "packaging",
+        "pyyaml",
+        "ttkthemes" ;
+    sdo:version "v0.2.1" ;
+    codemeta:documentation <https://www.ccpahc.ac.uk/resources/community-codes/stub/71ac39c6c4b654dc> ;
+    codemeta:issueTracker <https://github.com/bryonymoody/PolyChron/issues> ;
+    codemeta:readme <https://github.com/bryonymoody/PolyChron/blob/main/README.md> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/f36df6926f3e1cf8> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/WISE/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/WISE/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/62654834cb36dddb> <https://www.ccpahc.ac.uk/resources/community-codes/stub/52493ed71a3bb840> <https://www.ccpahc.ac.uk/resources/community-codes/stub/2cd164d5ef00acb6> <https://www.ccpahc.ac.uk/resources/community-codes/stub/1c8bcc7df6d0cc0c> <https://www.ccpahc.ac.uk/resources/community-codes/stub/41803b2d3babb30f> ) ;
+    sdo:codeRepository "https://gitlab.com/vgg/wise/wise" ;
+    sdo:dateModified "2025-02-04" ;
+    sdo:datePublished "2023-03-16" ;
+    sdo:description """  
+    
+    
+    WISE is a search engine for images, videos, and audio powered by multimodal AI, allowing you to quickly and easily search through large collections of audiovisual media. You can search using natural language, an uploaded image/audio file, or a combination of these modalities. Use WISE locally on your own collections of images/videos.
+  
+  
+    For more details, visit
+    
+      https://www.robots.ox.ac.uk/~vgg/software/wise/ 
+""" ;
+    sdo:downloadUrl "https://gitlab.com/vgg/wise/wise/-/branches" ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/28dfc91fb3e54382> ;
+    sdo:funding "EP/T028572/1" ;
+    sdo:identifier "WISE" ;
+    sdo:license <http://spdx.org/licenses/Apache-2.0> ;
+    sdo:name "WISE" ;
+    sdo:programmingLanguage "Python 3" ;
+    sdo:releaseNotes """Features:
+- WISE CLI can now handle images. WISE projects can now contain image, videos and audios
+- WISE UI can display and search on images, videos and audio tracks in videos
+- Internal search for images (searching using an exemplar from the collection) is now supported in WISE UI
+
+Breaking changes:
+- The `--media-dir` CLI option in the `extract-features.py` script has been changed to a positional argument (in commit [a25a3346](https://gitlab.com/vgg/wise/wise/-/commit/a25a334629b45baff4d2b7f38395a9f50e14f5b3#623f8fb595224a6e9444fc31a15befd0d8fe9776_45_137)). This means instead of running the script like this:
+
+  ```python extract-features.py --media-dir /path/to/media/dir --project-dir /path/to/project/dir```
+  
+  Users should instead run the script like this (passing the media dir directly, without the `--media-dir`):
+
+  ```python extract-features.py /path/to/media/dir --project-dir /path/to/project/dir```
+
+- Internal metadata database change:
+
+  Previously, the format column of the media table in the internal metadata database was used to store the codec (e.g. h264 or opus) of each video file. From commit f54d3575 onwards, the format column is now used store the actual file format of each media file (e.g. mp4) based on its MIME type, rather than the media codec. For now, this probably won't cause any breaking changes, but it should be noted that future releases of WISE might not work with older projects (where the internal metadata database has saved the codec rather than file format of each media file).
+
+Miscellaneous:
+- Add Colab notebook
+- Docker - Dockerfile, Docker Compose Files, Multi arch Gitlab CI builds and Usage docs added. See [docs/Docker.md](https://gitlab.com/vgg/wise/wise/-/blob/wise-2.1.0/docs/Docker.md)
+- Various bug fixes""" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/05355a7e94d45fd4>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/069daaf08959f729>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/09d705d4c18f4048>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/200ef2f4e90ced68>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3edf6d3a3a0e9da4>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/5f9332f64d7c1c79>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/626bcadbe3387935>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6aa92e059704272f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7148f93c9807c580>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/9797ed80153d278e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/af3e7abc6499fa4c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c1c0e3809af8487f>,
+        "accelerate  # used by some HuggingFace models",
+        "blas",
+        "fastapi[all]",
+        "filetype",
+        "huggingface_hub",
+        "insightface",
+        "libmagic",
+        "numpy",
+        "onnxruntime-gpu  # undeclared dependency of insightface",
+        "pydantic-settings",
+        "python-magic",
+        "sqlite",
+        "tqdm",
+        "tritonclient[all]",
+        "typer",
+        "webvtt-py" ;
+    sdo:version "wise-2.1.0" ;
+    codemeta:contIntegration <https://gitlab.com/vgg/wise/wise/-/blob/main/.gitlab-ci.yml> ;
+    codemeta:continuousIntegration <https://gitlab.com/vgg/wise/wise/-/blob/main/.gitlab-ci.yml> ;
+    codemeta:issueTracker <https://gitlab.com/vgg/wise/wise/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/13acfea549bf65ba> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://github.com/mimbres> ) ;
+    sdo:codeRepository "https://huggingface.co/spaces/mimbres/YourMT3/tree/main" ;
+    sdo:dateCreated "2022-11-28" ;
+    sdo:dateModified "2026-03-25" ;
+    sdo:description "multi-task and multi-track music transcription for everyone" ;
+    sdo:downloadUrl "https://github.com/mimbres/YourMT3/releases" ;
+    sdo:identifier "YourMT3" ;
+    sdo:license <http://spdx.org/licenses/GPL-3.0> ;
+    sdo:name "YourMT3" ;
+    codemeta:issueTracker <https://github.com/mimbres/YourMT3/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/3dcb5ec398333f32> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/YuE/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/YuE/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://m-a-p.ai/> ) ;
+    sdo:codeRepository "https://github.com/multimodal-art-projection/YuE" ;
+    sdo:dateCreated "2025-01-23" ;
+    sdo:description "YuE: Open Full-song Music Generation Foundation Model, something similar to Suno.ai but open" ;
+    sdo:identifier "YuE" ;
+    sdo:keywords "ai",
+        "audio-generation",
+        "deep-learning",
+        "foundation-models",
+        "gpt",
+        "huggingface",
+        "llama",
+        "llms",
+        "music-generation",
+        "style-transfers",
+        "voice-cloning" ;
+    sdo:license <http://spdx.org/licenses/Apache-2.0> ;
+    sdo:name "YuE" ;
+    sdo:programmingLanguage "Python" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/5ebc24d6b657114c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/8b10a0e9ca6ee4d0>,
+        "descript-audio-codec",
+        "einops",
+        "numpy",
+        "omegaconf",
+        "scipy",
+        "sentencepiece",
+        "tensorboard",
+        "torch",
+        "torchaudio",
+        "tqdm",
+        "transformers" ;
+    codemeta:issueTracker <https://github.com/multimodal-art-projection/YuE/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/f53cc21fccb761ad> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/amads/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/amads/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://github.com/music-computing> <https://orcid.org/0000-0003-0722-3074> <https://www.ccpahc.ac.uk/resources/community-codes/stub/56eacdcd77e10075> ) ;
+    sdo:codeRepository "https://github.com/music-computing/amads" ;
+    sdo:contributor ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/afdcae775f8b8924> ) ;
+    sdo:dateCreated "2024-02-03" ;
+    sdo:dateModified "2026-05-04" ;
+    sdo:datePublished "2025-03-30" ;
+    sdo:description "A toolkit of algorithms and resources from published literature for symbolic music analysis." ;
+    sdo:downloadUrl "https://github.com/music-computing/amads/releases" ;
+    sdo:identifier "amads" ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:maintainer <https://orcid.org/0000-0003-0722-3074>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/56eacdcd77e10075> ;
+    sdo:name "amads" ;
+    sdo:programmingLanguage "Python" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/daf643542ec94181>,
+        "matplotlib",
+        "music21",
+        "numpy",
+        "pandas",
+        "partitura",
+        "pretty_midi",
+        "setuptools",
+        "tenacity",
+        "tqdm",
+        "typing_extensions",
+        "wheel" ;
+    sdo:version "v1.0.3" ;
+    codemeta:contIntegration <https://raw.githubusercontent.com/music-computing/amads/main/.github/workflows/documentation.yml> ;
+    codemeta:continuousIntegration <https://raw.githubusercontent.com/music-computing/amads/main/.github/workflows/documentation.yml> ;
+    codemeta:issueTracker <https://github.com/music-computing/amads/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/9b34d3a500380ffc> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/> ;
+    sdo:applicationCategory "SoftwareSourceCode" ;
+    sdo:author ( <https://github.com/ufal> ) ;
+    sdo:codeRepository "https://github.com/ufal/clarin-dspace" ;
+    sdo:dateCreated "2015-04-03" ;
+    sdo:dateModified "2026-02-10" ;
+    sdo:datePublished "2015-05-20" ;
+    sdo:description "clarin-dspace digital repository based on DSpace and LINDAT/CLARIN DSpace" ;
+    sdo:downloadUrl "https://github.com/ufal/clarin-dspace/releases" ;
+    sdo:identifier "clarin-dspace" ;
+    sdo:keywords "backend",
+        "digital asset management",
+        "dspace",
+        "open-source" ;
+    sdo:license <http://spdx.org/licenses/BSD-3-Clause> ;
+    sdo:name "clarin-dspace" ;
+    sdo:programmingLanguage "Java" ;
+    sdo:releaseNotes """## [WIP] Steps to upgrade existing installations
+
+dspace-angular:
+git pull (new docker compose files and default bind mounts)
+modify FE_CMD (if set; start:dev needs -dev image); the images are now from Dockerfile.dist and it's now just dspace-ui.json not docker/dspace-ui.json
+
+
+to fix backend permissions on docker host:
+docker inspect $(docker compose -p lindatrepo ps -q dspace) | jq -r '.[] | .Mounts[] | .Source' | while read -r line; do sudo test -d "$line" && echo "$line"; done | xargs -I {dir} sudo chown -c -R 1100:1100 {dir}
+
+
+/dspace/bin/dspace database migrate ignored
+
+## [WIP] random
+
+Updated the ports to which postgres binds inside the container. No longer need to specify them when entering psql
+```
+docker compose -p proj_name exec dspacedb psql --username=dspace
+```
+
+## [WIP] new config
+| Property Name | Default Value | Description |
+| :--- | :--- | :--- |
+| `assetstore.s3.enabled` | | |
+| `bulkedit.export.max.items` | `500` | Limits the number of items that can be exported via metadata export scripts. |
+| `clarin.token.encryption.secret` | | |
+| `clarin.token.max.expiration.time.in.days` | | |
+| `config.admin.updateable.files` | `empty / item-submission.xml` | Defines configuration files updatable via the Admin API. |
+| `curate.checklinks.max-redirect` | `0` | Sets the maximum number of redirects allowed for the link checker curation task. |
+| `curate.checklist.ignore` | | |
+| `discovery.index.item.submitter.enabled` | `false` | Controls whether submitter information is indexed in the search core. |
+| `dspace.dir` | | |
+| `dspace.name` | | |
+| `dspace.server.ssr.url` | `${dspace.server.url}` | Backend URL used by the frontend during Server-Side Rendering (SSR). |
+| `dspace.server.url` | | |
+| `dspace.ui.url` | | |
+| `handle.canonical.prefix` | | |
+| `http.proxy.host` | | |
+| `http.proxy.hosts-to-ignore` | `127.0.0.1, localhost` | List of hosts to ignore when connecting via a proxy. |
+| `http.proxy.port` | | |
+| `item.view.total.downloads.enabled` | `false` | Controls whether to show total download counts for items. |
+| `lr.pid.service.pass` | | |
+| `lr.pid.service.url` | | |
+| `lr.pid.service.user` | | |
+| `lr.statistics.api.auth.token` | `empty` | Authentication token for the statistics API. |
+| `lr.statistics.api.cached.url` |  | Cached URL for statistics. |
+| `lr.statistics.api.mode` | | |
+| `lr.statistics.api.site_id` | `5` | Site ID for the statistics provider. |
+| `lr.statistics.api.url` |  | URL for the Matomo/Statistics API. |
+| `lr.statistics.keep.reports` | | |
+| `lr.statistics.report.path` | `${dspace.dir}/matomo_reports` | Local path to store Matomo reports. |
+| `management.health.seo.enabled` | `false` | Disables the SEO health indicator for tests. |
+| `oai.harvester.acceptedHandleServer` | | |
+| `oai.harvester.rejectedHandlePrefix` | | |
+| `orcid.revoke-url` | `${orcid.domain-url}/oauth/revoke` | URL to revoke ORCID access. |
+| `Plugin Named: EmbargoInfoCheck` | `Embargo check` | Registers a health check for embargo status. |
+| `Plugin Named: ItemHandleChecker` | `checkhandles` | Registers a curation task to check item handles. |
+| `Plugin Named: ItemMetadataQAChecker` | `metadataqa` | Registers a curation task for metadata quality assurance. |
+| `rest.cors.allowed-origins` | | |
+| `s3.download.direct.enabled` | | |
+| `script.solr-database-resync.batch-size` | | |
+| `textextractor.max-array` | `1000000` | Maximum record buffer size for text extraction. (Defaulted to 1,000,000) |
+| `textextractor.max-chars` | | |
+| `user.registration` | `true` | Enables user registration for tests. |
+| `versioning.submitterCanCreateNewVersion` | `true` | Allows submitters to create new versions of items. |
+| `versioning.unarchive.previous.version` | `false` | Keeps previous item versions archived instead of unarchiving them. |
+| `webui.content_disposition_format` | | |
+| `webui.submit.upload.required` | `false` | Allows submitters to skip the file upload step. |
+| `websvc.opensearch.max_num_of_items_per_request` | `100` | Limits the number of items returned per OpenSearch request. |
+| `workflow.reviewer.file-edit` | | |
+
+## [WIP] What's Changed
+* Issue #1150 matomo reports by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1214
+* issue 1233: requiredmetadata curation task - fix NPE + few other issues by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1245
+* Add comprehensive copilot instructions for CLARIN-DSpace repository by @Copilot in https://github.com/ufal/clarin-dspace/pull/1255
+* Issue #1250 by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1251
+* Issue 1253: clarin-dspace will not unarchive previous item version, when new item version is created by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1258
+* fixes issue ufal/dspace#1267 by @kosarko in https://github.com/ufal/clarin-dspace/pull/1268
+* Fixing RequiredMetadataIT by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1273
+* Issue #1217 epic handles by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1221
+* Issue #1259 - Personal Access Tokens by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1260
+* Issue #1269 - Curation task for checking handles by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1274
+* fixed ItemHandleCheckerIT test by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1277
+* Issue 1217: EPIC Handle API fix: add links to search response by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1283
+* Fixed ResourcePolicyRestRepositoryIT test failing after clock was switched to winter time by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1289
+* Issue #1072 file previews by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1287
+* Issue-1084: allow existing users to use name/password authentication by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1288
+* Issue 1295: Allow to submit item with only metadata - with no need to set Clarin License by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1302
+* Show the (user provided) bitstream description by @kosarko in https://github.com/ufal/clarin-dspace/pull/1306
+* Issue 1266: dc.date.available and dc.relation.replaces metadata not cleared properly by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1307
+* Port ItemMetadataQAChecker curation task from v5 to v7 by @Copilot in https://github.com/ufal/clarin-dspace/pull/1312
+* Issue 1313: fixed error when file preview is not generated for bitstream with store_number = 77 by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1318
+* Issue 1315: Store file preview to database when file preview is created on Item Page load. by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1316
+* Issue 1319: do not copy dc.identifier.doi metadata when new item version is created by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1320
+* dataquest-dev/dtq-dev -> lindat sync by @kosarko in https://github.com/ufal/clarin-dspace/pull/1282
+
+## New Contributors
+* @Copilot made their first contribution in https://github.com/ufal/clarin-dspace/pull/1255
+
+**Full Changelog**: https://github.com/ufal/clarin-dspace/compare/sync-lindat-2025.07.16502729677...2026.1-rc1""" ;
+    sdo:runtimePlatform "JVM" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/046d6a20a9c3d875>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/0ade67ea03f224fd>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/0c82debfe7772640>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/0ce6493eaca6b6ac>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/0e3d5066a1d9c2be>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1062684b731fa6e6>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/10e74da3568d80c6>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1501a04f84162377>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1920cdeec967ca72>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1a49772482d19a30>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1a8838b6a7e3771a>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1b892dd7c3d4b7e0>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/227eb0fd64a6b090>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/23b44dfc0d9f57be>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/28b0b6ccb8204a57>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/28ffc3010d4c325c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/2ac01584227ef597>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/2e69370ab98da133>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/30bc8069ec573838>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3448a74ed0180d90>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3981c29b660fd4a2>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3a0ff54eeb20571d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3aa240ee2074a67c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3d8c20be5fd012d9>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3e009a89149b866c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/406fa1b10f3c5b39>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/40e95b89d4affee1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4233f871a898f77c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/448022e18eba3e38>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4aabc40594289156>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4c081234c52e14b1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4dc061700631eb31>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/521f32d52e877980>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/571bac9ce9ecde54>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/57cfa1097bb277a2>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/5a3741d2368ae99e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/5afcabb874fce822>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/5d14053f0b263862>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/5e6409a3a92d4074>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/5f8f37dbc560f823>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/62935b9a4fc94136>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6442f02d221ea196>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6764dbb6d842ce36>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/67e8abbdb436262f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/690015a351f05b62>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6982c15ac0993ba3>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6b51f5a8b14038cd>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6d635c4735e434cb>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6f8822cc9877bf1a>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/75d127c5556513ae>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/766ed0cd55be45bd>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7692df72854b7995>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/76db78e34170b3ea>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/773caa372330743d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7cdd5daef14e90ad>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7dac0d854c2e3f94>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7ea2ae6f92be8db0>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7eee2f80d720aa95>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7efce20960df193d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7f53f61a2fb0282a>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7f8e9d9d97b76bec>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7fcce64e67e669f8>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/806670bbbb203868>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/820664d134e7c4c5>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/8a7cba4202941d70>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/8bcfa696654654fc>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/8c4dc1ce2d6af4d5>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/8e00979b0a701018>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/92eb2ff7eed69274>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/9426f1679ff197f1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/949ece789ebd40a2>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/9ce89052c61b2922>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/a7972dc81e55e1b6>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/a8fbe8e72d150c71>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/aa5f3e939b527881>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/aac085e43d38c415>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/b0a7fffa574c67f3>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/b2e3bcf7929b6e57>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/b4bb72c332257217>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/b6f5e81403663c58>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/b9b4fd23eb0639f6>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/bc62a835fd542a14>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/bd138f5e8fa83f05>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/bf84759f6f98185e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c5ffcb91ad062e13>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c652dcd894a467e6>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c797b7bae4cd4787>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ca4a6eb8925f4fc3>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/cbbf2a922200e250>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ce2ffbc619b80c25>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ce9157011b5a692d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/cff735bf6c1f2156>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d14cc445976d6ffe>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d15d05c23874d499>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d18e81ea5bb27b42>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d24d6b269fb6fc33>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d25e92785fe15472>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d354b023b2af5ee0>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d3c5064a82e0d0d1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d944bb3eaafc7232>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/dad4b89d770e5a88>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/deee2f97c5427b6d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/e1ed688d92edbb98>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/e263f2fc1ef663c1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/e602f0654846ed4f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/e6fd87a37d2c6347>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/e936dbf731a80c7e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/eafc7386dc5e9f41>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ebed213b11fddf4b>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ed989e416d769012>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ee45c3b6de337a6e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ef34be60595f6206>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/f1b882ac2c5714b4>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/f502ae0394e4821d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/f7768de311ddf6e8>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/f7b500615bedff07>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/faf374fa34e24826>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/fb336984b9b938b2>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/fbb20bbc749a5440>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/fd4549ffc75688e7>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/fd7d15aa58b17e49>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/fde52d0b2c50f159>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/fef9743cc81f0819>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ff322795822d8aec> ;
+    sdo:version "2026.1-rc1" ;
+    codemeta:contIntegration <https://github.com/ufal/clarin-dspace/actions> ;
+    codemeta:continuousIntegration <https://github.com/ufal/clarin-dspace/actions> ;
+    codemeta:issueTracker <https://github.com/ufal/clarin-dspace/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/c938bca00f0a6645> <https://www.ccpahc.ac.uk/resources/community-codes/stub/b4ede62306b8fc43> <https://www.ccpahc.ac.uk/resources/community-codes/stub/45aa9a07d8ae71e8> <https://www.ccpahc.ac.uk/resources/community-codes/stub/1f6d7e12b1e9c0a6> <https://www.ccpahc.ac.uk/resources/community-codes/stub/897f478e3e5f6cd3> <https://www.ccpahc.ac.uk/resources/community-codes/stub/ea2c752997a549d6> ) ;
+    sdo:codeRepository "https://gitlab.com/vgg/vise" ;
+    sdo:datePublished "2021-06-14" ;
+    sdo:description """See [doc/Compiling-VISE.md](doc/Compiling-VISE.md) for instructions on
+compiling the VISE source code in Windows, Linux and MacOS
+platforms. A [Docker
+image](doc/Compiling-VISE.md#building-vise-using-docker) of VISE can
+also be build using the provided [Dockerfile](Dockerfile). For testing
+VISE source code and assessing its image retrieval performance, see
+[doc/Testing-VISE.md](doc/Testing-VISE.md). The VISE HTTP server REST
+API specification are described in
+[doc/HTTP-REST-API.md](doc/HTTP-REST-API.md).
+ 
+""" ;
+    sdo:downloadUrl "https://gitlab.com/vgg/vise/-/branches" ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/85447322e5246a38> ;
+    sdo:funding "EP/T028572/1, EP/M013774/1" ;
+    sdo:identifier "dutta2021vise" ;
+    sdo:keywords "image search",
+        "visual search engine" ;
+    sdo:license <https://gitlab.com/vgg/vise/-/blob/master/LICENSE.txt> ;
+    sdo:name "VISE" ;
+    sdo:programmingLanguage "C++" ;
+    sdo:releaseNotes """## [2.0.1] - July 12, 2022
+  * fixed multiple bugs that were causing server crash
+    - handle requests for empty image asset names (e.g. GET image or GET image/)
+    - registration process of im1 and im2 transforms im2 to the im1 coordinate space, this transformation was wrongly using the size of im2 as target size when it should be using size of im1 as the target size, this crashed the server when crop bounding box fell beyond image size
+    - show error message when uploaded image exceeds size limit; removed debug messages
+    - show messages when external search returns no result
+    - thread queue now wais for all threads instead of waiting for only N-1 threads
+  * improved documentation
+    - doc/HTTP-REST-API.md :
+      - POST _search_using_features requires image features to be sent as request body
+      - added doc about performing external image search using HTTP REST API (thank you RKD team for the question)
+    - doc/Users-of-VISE.md : lists research projects and commercial products that use VISE
+    - doc/Visual-Vocabulary.md : added details about generic visual vocabulary that ships with VISE
+    - doc/FAQ.md :
+      - use hamm64 generic visual vocabulary as hamm32 slows search on large datasets; added link to generic visual vocabulary page
+      - added details about using VISE in Windows server.
+      - define the metadata fields that gets shown in the user interface
+    - doc/Testing-VISE.md : added doc for VISE tests
+    - doc/User-Guide.md : added User Guide
+  * improved build script
+    - install libjpeg and libpng libraries which are required by ImageMagick (thank you @mchesterkadwell)
+  * user uploaded images are resized before performing "upload and search"
+  * fixed "undefined" region for image search using full image
+  * rectified errors pointed by static analysis (cppcheck)
+    - close files before premature return
+    - typo in variable name
+  * removed leading space character in each line of conf.txt file entries in User-Guide (thank you leander-de-graaf)
+  * fixed Windows CI/CD build by adding double quotation to msbuild command parameter
+  * set visualization must show original image (not thumbnail) as region dimensions are only correct in original image space
+  * turn on HTTP request logging only in debug builds
+  * added visual grouping feature (available only through vise-cli command)
+  * fixed indexing time message to properly show hour field > 99
+  * fixed typo in project CSS display:flex (thank you @mchesterkadwell)
+  * improved some user interface elements based on feedback from users""" ;
+    sdo:url "https://www.robots.ox.ac.uk/~vgg/software/vise/" ;
+    sdo:version "vise-2.0.1" ;
+    codemeta:contIntegration <https://gitlab.com/vgg/vise/-/blob/master/.gitlab-ci.yml> ;
+    codemeta:continuousIntegration <https://gitlab.com/vgg/vise/-/blob/master/.gitlab-ci.yml> ;
+    codemeta:issueTracker <https://gitlab.com/vgg/vise//issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/fleuron/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/fleuron/> ;
+    sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/78bde2e5448e94d3> ) ;
+    sdo:codeRepository "https://github.com/dgorissen/fleuron" ;
+    sdo:copyrightHolder <https://www.ccpahc.ac.uk/resources/community-codes/stub/424e76d26f76bfa6> ;
+    sdo:dateCreated "2017-09-30" ;
+    sdo:description "Extracts printers' ornaments from directories of TIFF images of scanned books, using a morphological image-processing approach. Developed to build the Fleuron database of eighteenth-century printers' ornaments." ;
+    sdo:identifier "fleuron" ;
+    sdo:keywords "ECCO",
+        "book-history",
+        "computer-vision",
+        "eighteenth-century",
+        "image-processing",
+        "printers-ornaments" ;
+    sdo:license <http://spdx.org/licenses/BSD-3-Clause> ;
+    sdo:name "Fleuron" ;
+    sdo:programmingLanguage "Python" ;
+    sdo:relatedLink "https://fleuron.lib.cam.ac.uk/" ;
+    sdo:runtimePlatform "Python 2.7" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/ed7724eddbd1d595>,
+        "Pillow",
+        "dask",
+        "imutils",
+        "matplotlib",
+        "networkx",
+        "numpy",
+        "scikit-image",
+        "scipy" ;
+    sdo:version "0.9.0" ;
+    codemeta:issueTracker <https://github.com/dgorissen/fleuron/issues> ;
+    codemeta:readme <https://github.com/dgorissen/fleuron/blob/master/README.md> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/28ef0964d50cbaa8> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/framesense/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/framesense/> ;
+    sdo:applicationCategory "SoftwareSourceCode" ;
+    sdo:author ( <https://github.com/kingsdigitallab> ) ;
+    sdo:codeRepository "https://github.com/kingsdigitallab/framesense" ;
+    sdo:dateCreated "2025-06-17" ;
+    sdo:description "A modular command-line tool to process video collections." ;
+    sdo:identifier "framesense" ;
+    sdo:keywords "command-line-tool",
+        "reusable",
+        "video-processing" ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:name "framesense" ;
+    sdo:programmingLanguage "Python" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/0e6d562aa2025677>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ade777b1187f943d>,
+        "* python 3.10+ * Docker or Singularity" ;
+    codemeta:issueTracker <https://github.com/kingsdigitallab/framesense/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/> ;
+    sdo:applicationCategory "SoftwareSourceCode" ;
+    sdo:author ( <https://github.com/Shef-AIRE> ) ;
+    sdo:codeRepository "https://github.com/Shef-AIRE/llms_post-ocr_correction" ;
+    sdo:dateCreated "2024-06-20" ;
+    sdo:datePublished "2024-05-01" ;
+    sdo:description "Leveraging LLMs for Post-OCR Correction of Historical Newspapers" ;
+    sdo:identifier "llms_post-ocr_correction" ;
+    sdo:keywords "AI",
+        "LLM",
+        "OCR",
+        "history",
+        "large language model",
+        "newspapers" ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:name "Leveraging LLMs for Post-OCR Correction of Historical Newspapers" ;
+    sdo:programmingLanguage "Jupyter Notebook" ;
+    sdo:relatedLink "https://doi.org/10.15131/shef.data.25439023" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/4b7eb63ea570d789>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4c70dd9dac26efe4>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/5cad567211e1ed0a>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c60cc9cb4cb82e3e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d7d1ecec17ea67dd>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/f315fb907ed5dbaa>,
+        "levenshtein",
+        "pandas",
+        "pyyaml",
+        "scikit-learn",
+        "tqdm" ;
+    codemeta:issueTracker <https://github.com/Shef-AIRE/llms_post-ocr_correction/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/5df71650f7a6cde5> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/peripleo/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/peripleo/> ;
+    sdo:applicationCategory "SoftwareSourceCode" ;
+    sdo:author ( <https://github.com/britishlibrary> ) ;
+    sdo:codeRepository "https://github.com/britishlibrary/peripleo" ;
+    sdo:contributor ( <https://github.com/docuracy> <https://github.com/rsimon> <https://github.com/thegsi> ) ;
+    sdo:dateCreated "2022-04-23" ;
+    sdo:dateModified "2026-01-02" ;
+    sdo:description "Example configuration of Peripleo geodata mapping software, developed for the BL's \"Locating a National Collection\" project - fork this!" ;
+    sdo:downloadUrl "https://github.com/britishlibrary/peripleo/releases" ;
+    sdo:identifier "peripleo" ;
+    sdo:keywords "ahrc",
+        "british library",
+        "collection",
+        "mapping",
+        "visualisation" ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:name "Peripleo" ;
+    codemeta:issueTracker <https://github.com/britishlibrary/peripleo/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://github.com/alexandroskoliousis> <https://github.com/amil-m> <https://orcid.org/0000-0003-2478-6151> <https://github.com/Prudhvivuda> <https://github.com/sudopluto> <https://github.com/PujithaSaiTulasi> ) ;
+    sdo:codeRepository "https://github.com/alexandroskoliousis/polygraphs" ;
+    sdo:dateCreated "2021-04-16" ;
+    sdo:description "Philosophical simulations (epistemology)" ;
+    sdo:identifier "polygraphs" ;
+    sdo:keywords "epistemology",
+        "philosophy",
+        "simulation" ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:name "polygraphs" ;
+    sdo:programmingLanguage "Jupyter Notebook",
+        "Python" ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/029d33c78d79fa66>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/0e4d8c8655be700d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1a1ef9e52c78ae04>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/bce1806036f61c6d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d98c77e167820a2e>,
+        "ipywidgets",
+        "jupyterlab",
+        "networkx",
+        "notebook",
+        "numpy",
+        "pyyaml",
+        "seaborn",
+        "six",
+        "torch" ;
+    codemeta:contIntegration <https://raw.githubusercontent.com/alexandroskoliousis/polygraphs/main/.github/workflows/deploy.yml> ;
+    codemeta:continuousIntegration <https://raw.githubusercontent.com/alexandroskoliousis/polygraphs/main/.github/workflows/deploy.yml> ;
+    codemeta:issueTracker <https://github.com/alexandroskoliousis/polygraphs/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/d762d69830f3efbf> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/00bd3df97673351c> sdo:name "comm" ;
+    sdo:version "0.1.3=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/029d33c78d79fa66> sdo:name "tqdm" ;
+    sdo:version "4.64.1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/03554e70b119468d> a sdo:Person ;
+    sdo:familyName "Tan" ;
+    sdo:givenName "Xu" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/046d6a20a9c3d875> sdo:name "lucene-analyzers-icu" ;
+    sdo:version "${solr.client.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/05355a7e94d45fd4> sdo:name "pytorch::faiss-cpu" ;
+    sdo:version "1.7.4" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/067fc3a5454c5e4b> a sdo:Person ;
+    sdo:familyName "Du" ;
+    sdo:givenName "Xinrun" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/069daaf08959f729> sdo:name "pip" ;
+    sdo:version "24" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/08d4d228d2c07f8b> sdo:name "intel-openmp" ;
+    sdo:version "2023.0.0=h57928b3_25922" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/093d2872c6b0340a> a sdo:Organization ;
+    sdo:name "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/0949be0dbb8379cd> sdo:name "debugpy" ;
+    sdo:version "1.6.6=py311h12c1d0e_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/0992533282732c20> a sdo:Organization ;
+    sdo:name "Huawei" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/09d705d4c18f4048> sdo:name "torchaudio" ;
+    sdo:version ">=2.2.2,<2.9" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/0a428a8f0116d409> a sdo:Person ;
+    sdo:familyName "Shen" ;
+    sdo:givenName "Tianhao" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/0ade67ea03f224fd> sdo:name "dspace-sword" ;
+    sdo:version "7.6.5" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/0c82debfe7772640> sdo:name "rome" ;
+    sdo:version "${rome.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/0ce6493eaca6b6ac> sdo:name "jackson-core" ;
+    sdo:version "${jackson.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/0d46ff5756f34bce> a sdo:Person ;
+    sdo:familyName "Dannenberg" ;
+    sdo:givenName "Roger" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/0e3d5066a1d9c2be> sdo:name "dspace-rdf" ;
+    sdo:version "7.6.5" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/0e4d8c8655be700d> sdo:name "setuptools" ;
+    sdo:version ">=61.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/0e549889f12c0a60> sdo:name "wheel" ;
+    sdo:version "0.40.0=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/0e6d562aa2025677> sdo:name "spython" ;
+    sdo:version "==0.3.14" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1062684b731fa6e6> sdo:name "jetty-webapp" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/107e5509f6bfec9e> a sdo:Person ;
+    sdo:familyName "Benetos" ;
+    sdo:givenName "Emmanouil" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/10b446477185cffb> a sdo:Person ;
+    sdo:familyName "Yu" ;
+    sdo:givenName "Jianwei" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/10e74da3568d80c6> sdo:name "log4j-api" ;
+    sdo:version "${log4j.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/13acfea549bf65ba> a sdo:ScholarlyArticle ;
+    sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/62654834cb36dddb> <https://www.ccpahc.ac.uk/resources/community-codes/stub/52493ed71a3bb840> <https://www.ccpahc.ac.uk/resources/community-codes/stub/2cd164d5ef00acb6> <https://www.ccpahc.ac.uk/resources/community-codes/stub/1c8bcc7df6d0cc0c> <https://www.ccpahc.ac.uk/resources/community-codes/stub/41803b2d3babb30f> ) ;
+    sdo:datePublished "2026-02-13" ;
+    sdo:identifier "doi.org/10.48550/arXiv.2602.12819" ;
+    sdo:name "WISE: A Multimodal Search Engine for Visual Scenes, Audio, Objects, Faces, Speech, and Metadata" ;
+    sdo:url "https://arxiv.org/abs/2602.12819" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1461d5d38c4b1240> a sdo:Person ;
+    sdo:familyName "Pan" ;
+    sdo:givenName "Jiahao" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1501a04f84162377> sdo:name "jetty-alpn-java-server" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1515ebbffd480618> a sdo:Person ;
+    sdo:familyName "Liu" ;
+    sdo:givenName "Shansong" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/16cea719db6ef723> a sdo:Person ;
+    sdo:familyName "Lin" ;
+    sdo:givenName "Chenghua" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1920cdeec967ca72> sdo:name "hamcrest" ;
+    sdo:version "2.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1a1ef9e52c78ae04> sdo:name "pytorch" ;
+    sdo:version "2.2.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1a49772482d19a30> sdo:name "ant" ;
+    sdo:version "1.10.15" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1a8838b6a7e3771a> sdo:name "google-api-services-analytics" ;
+    sdo:version "v3-rev145-1.23.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1b892dd7c3d4b7e0> sdo:name "grpc-context" ;
+    sdo:version "1.73.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1c89f829d87cfea0> a sdo:Person ;
+    sdo:familyName "Wang" ;
+    sdo:givenName "Xiangzhou" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1f6d7e12b1e9c0a6> a sdo:Role ;
+    sdo:roleName "Conceptualization" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1f777876347f4429> sdo:name "pygments" ;
+    sdo:version "2.14.0=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1fe1120683a0750d> sdo:name "importlib-metadata" ;
+    sdo:version "6.1.0=pyha770c72_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/200ef2f4e90ced68> sdo:name "transformers[sentencepiece]" ;
+    sdo:version ">=4.44.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/227eb0fd64a6b090> sdo:name "http2-server" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/23b44dfc0d9f57be> sdo:name "icu4j" ;
+    sdo:version "62.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/28b0b6ccb8204a57> sdo:name "spring-orm" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/28d5ca4ad7ebcc54> sdo:name "vs2015_runtime" ;
+    sdo:version "14.34.31931=h4c5c07a_10" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/28dfc91fb3e54382> a sdo:Organization ;
+    sdo:name "UKRI" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/28ef0964d50cbaa8> a sdo:ScholarlyArticle ;
+    sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/4fbd0e69a6a68ac3> <https://www.ccpahc.ac.uk/resources/community-codes/stub/8165ac55072d2250> <https://www.ccpahc.ac.uk/resources/community-codes/stub/78bde2e5448e94d3> ) ;
+    sdo:datePublished "2021-05-21" ;
+    sdo:identifier "10.63744/g7ts7qb2ywy6" ;
+    sdo:name "Computer Vision and the Creation of a Database of Printers' Ornaments" ;
+    sdo:url "https://doi.org/10.63744/g7ts7qb2ywy6" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/28ffc3010d4c325c> sdo:name "xom" ;
+    sdo:version "1.3.9" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/29d542848d979efd> a sdo:Organization ;
+    sdo:name "Department of Digital Humanities, King’s College London, London, United Kingdom" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/2ac01584227ef597> sdo:name "asm" ;
+    sdo:version "8.0.1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/2b13123ea9c75363> a sdo:Organization ;
+    sdo:name "Carnegie Mellon University" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/2b9d000b5194c3fa> a sdo:Person ;
+    sdo:familyName "Li" ;
+    sdo:givenName "Peng" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/2e0c9ad3f99326af> a sdo:Person ;
+    sdo:familyName "Xue" ;
+    sdo:givenName "Wei" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/2e69370ab98da133> sdo:name "lucene-core" ;
+    sdo:version "${solr.client.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/2f67da0eb1729d65> sdo:name "six" ;
+    sdo:version "1.16.0=pyh6c4a22f_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/300b45aef927fa9e> a sdo:Person ;
+    sdo:familyName "Yu" ;
+    sdo:givenName "Lijun" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/30bc8069ec573838> sdo:name "spring-beans" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/32c530535999bcfa> sdo:name "libxml2" ;
+    sdo:version "2.10.3=hc3477c8_6" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3448a74ed0180d90> sdo:name "javax.servlet-api" ;
+    sdo:version "3.1.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/36b17cbdcdd4b777> sdo:name "networkx" ;
+    sdo:version ">=3.4 if python_version >= '3.10'; else >=2 if python_version < '3.10'" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/37986347237e0123> a sdo:Organization ;
+    sdo:name "University of Bristol" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/386cc04b6a2532ac> a sdo:Person ;
+    sdo:familyName "Xia" ;
+    sdo:givenName "Gus" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/38858b2c2495e799> sdo:name "torch" ;
+    sdo:version "1.13.1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/395a92ca9a2d72ac> sdo:name "libcblas" ;
+    sdo:version "3.9.0=16_win64_mkl" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3981c29b660fd4a2> sdo:name "json-smart" ;
+    sdo:version "2.5.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3a0ff54eeb20571d> sdo:name "jackson-annotations" ;
+    sdo:version "${jackson.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3a9a9eee32b0080f> a sdo:Person ;
+    sdo:familyName "Thomas" ;
+    sdo:givenName "Alan" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3aa240ee2074a67c> sdo:name "pdfbox" ;
+    sdo:version "${pdfbox-version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3b23b53281c91b17> sdo:name "executing" ;
+    sdo:version "1.2.0=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3d8c20be5fd012d9> sdo:name "slf4j-jdk14" ;
+    sdo:version "${slf4j.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3dcb5ec398333f32> a sdo:ScholarlyArticle ;
+    sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/f81e22c28d26a164> <https://www.ccpahc.ac.uk/resources/community-codes/stub/a0ec6a091ea38107> <https://www.ccpahc.ac.uk/resources/community-codes/stub/40d62887db14c42e> <https://www.ccpahc.ac.uk/resources/community-codes/stub/fc8f6c41eb9fa43e> ) ;
+    sdo:datePublished "2024-07-05" ;
+    sdo:identifier "10.48550/arXiv.2407.04822" ;
+    sdo:name "YourMT3+: Multi-instrument Music Transcription with Enhanced Transformer Architectures and Cross-dataset Stem Augmentation" ;
+    sdo:url "https://doi.org/10.48550/arXiv.2407.04822" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3e009a89149b866c> sdo:name "mets" ;
+    sdo:version "1.5.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3e65b66871002098> sdo:name "libexpat" ;
+    sdo:version "2.5.0=h63175ca_1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3ed094bd15492556> a sdo:Person ;
+    sdo:familyName "Ma" ;
+    sdo:givenName "Yinghao" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3edf6d3a3a0e9da4> sdo:name "msclap" ;
+    sdo:version ">=1.3.4  # 1.3.4 dropped incompatible req on torchvision see #133" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/406fa1b10f3c5b39> sdo:name "log4j-over-slf4j" ;
+    sdo:version "${slf4j.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/40d62887db14c42e> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/0992533282732c20> ;
+    sdo:familyName "Kirchhoff" ;
+    sdo:givenName "Holger" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/40e95b89d4affee1> sdo:name "jackcess" ;
+    sdo:version "4.0.8" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/418d3a5530b2a085> a sdo:Person ;
+    sdo:familyName "Qiu" ;
+    sdo:givenName "Xipeng" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4233f871a898f77c> sdo:name "handle" ;
+    sdo:version "9.3.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/424e76d26f76bfa6> a sdo:Organization ;
+    sdo:name "University of Cambridge" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/436b4c8a99c45bf2> a sdo:Person ;
+    sdo:familyName "Zheng" ;
+    sdo:givenName "Tianyu" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4441313c421bbc4e> sdo:name "libzlib" ;
+    sdo:version "1.2.13=hcfcfb64_4" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/448022e18eba3e38> sdo:name "tika-core" ;
+    sdo:version "${tika.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/44a3c5920ac906e3> a sdo:Organization ;
+    sdo:name "King's College London" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/459e5be4428a5c35> a sdo:Person ;
+    sdo:familyName "Zhang" ;
+    sdo:givenName "Zhaoxiang" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/45aa9a07d8ae71e8> a sdo:Role ;
+    sdo:roleName "Investigation" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/45d4bf2ab12aa393> sdo:name "python-tzdata" ;
+    sdo:version "2023.3=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/465037f7884eddb5> sdo:name "libhwloc" ;
+    sdo:version "2.9.0=h51c2c0f_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/471e1f70fdfca03a> a sdo:Person ;
+    sdo:familyName "Ma" ;
+    sdo:givenName "Wenye" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/47c08b18abfd43fc> sdo:name "pip" ;
+    sdo:version "23.0.1=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/486e5aed86bd9388> a sdo:Person ;
+    sdo:familyName "Li" ;
+    sdo:givenName "Yizhi" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4aabc40594289156> sdo:name "commons-io" ;
+    sdo:version "2.19.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4b7eb63ea570d789> sdo:name "peft" ;
+    sdo:version "==0.11.1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4c081234c52e14b1> sdo:name "spring-jdbc" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4c70dd9dac26efe4> sdo:name "bitsandbytes" ;
+    sdo:version "==0.43.1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4d5b2a7bf553cccd> sdo:name "numpy" ;
+    sdo:version ">=2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4d5c47be1e89c229> sdo:name "colorama" ;
+    sdo:version "0.4.6=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4dc061700631eb31> sdo:name "spring-context" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4dfd0508b8c03838> sdo:name "jupyter_client" ;
+    sdo:version "8.1.0=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4f4107915514e002> a sdo:Person ;
+    sdo:familyName "Ye" ;
+    sdo:givenName "Zhen" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/4fbd0e69a6a68ac3> a sdo:Person ;
+    sdo:familyName "Wilkinson" ;
+    sdo:givenName "Hazel" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/521f32d52e877980> sdo:name "jaxb-api" ;
+    sdo:version "${jaxb-api.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/53d1bae1a3d5973e> a sdo:Person ;
+    sdo:familyName "Lu" ;
+    sdo:givenName "Haiping" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5453c7f24e7fdf7f> sdo:name "pthreads-win32" ;
+    sdo:version "2.9.1=hfa6e2cd_3" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/549e307c298b604f> sdo:name "traitlets" ;
+    sdo:version "5.9.0=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/54a155c796279780> sdo:name "psutil" ;
+    sdo:version "5.9.4=py311ha68e1ae_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/54f14891f5c206dd> a sdo:Person ;
+    sdo:familyName "Zhang" ;
+    sdo:givenName "Ge" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/55b24f495f1872c0> sdo:name "xz" ;
+    sdo:version "5.2.6=h8d14728_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/571bac9ce9ecde54> sdo:name "javax.mail" ;
+    sdo:version "1.6.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/57ac6a73aa245f36> sdo:name "tornado" ;
+    sdo:version "6.2=py311ha68e1ae_1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/57cfa1097bb277a2> sdo:name "error_prone_core" ;
+    sdo:version "${errorprone.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/58f10d85b77b7e44> sdo:name "python" ;
+    sdo:version "3.11.2=h2628c8c_0_cpython" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5a3741d2368ae99e> sdo:name "dspace-api-lang" ;
+    sdo:version "[7.0.0,8.0.0)" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5afcabb874fce822> sdo:name "rome-utils" ;
+    sdo:version "${rome.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5cad567211e1ed0a> sdo:name "transformers" ;
+    sdo:version "==4.41.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5d14053f0b263862> sdo:name "xercesImpl" ;
+    sdo:version "2.12.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5df71650f7a6cde5> a sdo:ScholarlyArticle ;
+    sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/3a9a9eee32b0080f> <https://www.ccpahc.ac.uk/resources/community-codes/stub/e83060364246c63c> <https://www.ccpahc.ac.uk/resources/community-codes/stub/53d1bae1a3d5973e> ) ;
+    sdo:datePublished "May 2024" ;
+    sdo:name "Leveraging LLMs for Post-OCR Correction of Historical Newspapers" ;
+    sdo:url "https://aclanthology.org/2024.lt4hala-1.14/" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5e6409a3a92d4074> sdo:name "commons-pool2" ;
+    sdo:version "2.12.1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5ea48f6d691a0481> a sdo:Person ;
+    sdo:familyName "Yang" ;
+    sdo:givenName "Jian" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5ebc24d6b657114c> sdo:name "descript-audiotools" ;
+    sdo:version ">=0.7.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5f8f37dbc560f823> sdo:name "spring-expression" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5f9332f64d7c1c79> sdo:name "torchvision" ;
+    sdo:version ">=0.17.2,<0.24" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/60081af38d604557> a sdo:Person ;
+    sdo:familyName "Liu" ;
+    sdo:givenName "Haohe" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/626bcadbe3387935> sdo:name "sqlalchemy" ;
+    sdo:version ">=2.0.42  # values statement support" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/62935b9a4fc94136> sdo:name "junit" ;
+    sdo:version "4.13.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6378896c05e32a43> sdo:name "libblas" ;
+    sdo:version "3.9.0=16_win64_mkl" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6399b3f4d0c36ef5> a sdo:Person ;
+    sdo:familyName "Huang" ;
+    sdo:givenName "Wenhao" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6442f02d221ea196> sdo:name "hibernate-jpamodelgen" ;
+    sdo:version "${hibernate.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/646af164cd8fe27c> sdo:name "ipython" ;
+    sdo:version "8.12.0=pyh08f2357_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/653900719f0f00e5> sdo:name "libsodium" ;
+    sdo:version "1.0.18=h8d14728_1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/654817e91eb8b79e> a sdo:Person ;
+    sdo:familyName "Zang" ;
+    sdo:givenName "Yongyi" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/65e2cb1637f8e4e7> sdo:name "libffi" ;
+    sdo:version "3.4.2=h8ffe710_5" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6660191ff3e0f153> sdo:name "platformdirs" ;
+    sdo:version "3.2.0=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6764dbb6d842ce36> sdo:name "bcprov-jdk18on" ;
+    sdo:version "${bouncycastle.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/67e8abbdb436262f> sdo:name "jdom2" ;
+    sdo:version "2.0.6.1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/690015a351f05b62> sdo:name "jsr305" ;
+    sdo:version "3.0.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6982c15ac0993ba3> sdo:name "commons-lang3" ;
+    sdo:version "3.17.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6aa92e059704272f> sdo:name "open-clip-torch" ;
+    sdo:version ">=2.24.0  # 2.24.0 added the SigLIP models" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6b51f5a8b14038cd> sdo:name "google-oauth-client" ;
+    sdo:version "1.39.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6b572eef80a4cd5b> sdo:name "numpy" ;
+    sdo:version "1.24.2=py311h0b4df5a_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6b8566e4fb5d3ad1> sdo:name "ipykernel" ;
+    sdo:version "6.22.0=pyh025b116_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6b9ea90ba2666d5c> a sdo:Person ;
+    sdo:familyName "Chen" ;
+    sdo:givenName "Yong" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6cc0eace8b91a8d7> sdo:name "langdetect" ;
+    sdo:version "1.0.9" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6cc7234d96318f1c> a sdo:ScholarlyArticle ;
+    sdo:author ( <https://orcid.org/0009-0003-9880-5404> <https://orcid.org/0000-0001-6496-3197> <https://orcid.org/0000-0002-0914-2975> <https://orcid.org/0000-0001-6835-2529> ) ;
+    sdo:datePublished "2025-11-11" ;
+    sdo:identifier "10.1371/journal.pclm.0000767" ;
+    sdo:name "Sustainable Web Design: Policy Recommendations for Mitigating the Environmental Impact of United Nations' Websites" ;
+    sdo:url "https://doi.org/10.1371/journal.pclm.0000767" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6d635c4735e434cb> sdo:name "lucene-analyzers-stempel" ;
+    sdo:version "${solr.client.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6dd5bd7d1411498b> a sdo:Person ;
+    sdo:familyName "Li" ;
+    sdo:givenName "Xu" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6e2c94f0777b8c68> sdo:name "stack_data" ;
+    sdo:version "0.6.2=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6ea67910ecef5e2a> a sdo:Person ;
+    sdo:familyName "Zhan" ;
+    sdo:givenName "Jun" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6f8822cc9877bf1a> sdo:name "dspace-swordv2" ;
+    sdo:version "7.6.5" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/703662ac2297c101> sdo:name "parso" ;
+    sdo:version "0.8.3=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7037eeb96f6c903d> sdo:name "lxml" ;
+    sdo:version ">=6" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7148f93c9807c580> sdo:name "faiss-cpu" ;
+    sdo:version ">=1.7.4" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/719c33a34338c4dd> sdo:name "typing_extensions" ;
+    sdo:version "4.5.0=pyha770c72_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/71ac39c6c4b654dc> a sdo:WebSite ;
+    sdo:description "PolyChron Documentation" ;
+    sdo:url "https://bryonymoody.github.io/PolyChron/" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/71edf6ee2485960f> sdo:name "backcall" ;
+    sdo:version "0.2.0=pyh9f0ad1d_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/74e3dbe70b60b1d8> sdo:name "openssl" ;
+    sdo:version "3.1.0=hcfcfb64_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/75d127c5556513ae> sdo:name "spring-context-support" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/766ed0cd55be45bd> sdo:name "log4j-1.2-api" ;
+    sdo:version "${log4j.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7692df72854b7995> sdo:name "rome-modules" ;
+    sdo:version "${rome.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/769b3f377f7adda3> a sdo:Person ;
+    sdo:familyName "Wang" ;
+    sdo:givenName "Junjie" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/76db78e34170b3ea> sdo:name "hibernate-jcache" ;
+    sdo:version "${hibernate.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/773caa372330743d> sdo:name "spring-test" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7b493bdcc9cb2187> sdo:name "pandas" ;
+    sdo:version ">=2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7b82d619a94964ad> sdo:name "prompt_toolkit" ;
+    sdo:version "3.0.38=hd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7cdd5daef14e90ad> sdo:name "bcpkix-jdk18on" ;
+    sdo:version "${bouncycastle.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7dac0d854c2e3f94> sdo:name "commons-cli" ;
+    sdo:version "1.9.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7e6ff898e78df0e9> a sdo:ScholarlyArticle ;
+    sdo:author ( <https://orcid.org/0000-0002-8679-1602> <https://orcid.org/0000-0002-6716-4208> ) ;
+    sdo:datePublished "2026-01-22" ;
+    sdo:identifier "10.1145/3771993" ;
+    sdo:name "Expanding Perspectives to Improve Access to Visual Archives through Multimodal Image Enrichment" ;
+    sdo:url "https://dl.acm.org/doi/10.1145/3771993" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7ea2ae6f92be8db0> sdo:name "jetty-util" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7eee2f80d720aa95> sdo:name "httpclient" ;
+    sdo:version "4.5.14" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7efce20960df193d> sdo:name "commons-compress" ;
+    sdo:version "1.27.1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7f53f61a2fb0282a> sdo:name "cache-api" ;
+    sdo:version "${jcache-version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7f8e9d9d97b76bec> sdo:name "jetty-servlets" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7fcce64e67e669f8> sdo:name "mockito-inline" ;
+    sdo:version "3.12.4" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/806670bbbb203868> sdo:name "mockwebserver" ;
+    sdo:version "4.12.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/80725970c7f53feb> a sdo:Organization ;
+    sdo:name "Cambridge University" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8165ac55072d2250> a sdo:Person ;
+    sdo:familyName "Briggs" ;
+    sdo:givenName "James" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/820664d134e7c4c5> sdo:name "fontbox" ;
+    sdo:version "${pdfbox-version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/82cb4c0b832ba43b> a sdo:Person ;
+    sdo:familyName "Tian" ;
+    sdo:givenName "Zeyue" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/83bba150e5585655> sdo:name "jupyter_core" ;
+    sdo:version "5.3.0=py311h1ea47a8_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/84d37fc3ebf76914> sdo:name "libiconv" ;
+    sdo:version "1.17=h8ffe710_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/85447322e5246a38> a sdo:Organization ;
+    sdo:name "UKRI, EPSRC" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/85a89c934c9bd73f> sdo:name "pyzmq" ;
+    sdo:version "25.0.2=py311h7b3f143_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/860b485152b3e42f> a sdo:Person ;
+    sdo:familyName "Mei" ;
+    sdo:givenName "Lingrui" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/868ba390e17eba9d> a sdo:Person ;
+    sdo:familyName "Chen" ;
+    sdo:givenName "Xie" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/897f478e3e5f6cd3> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/84c1bb06e9027c8a> ;
+    sdo:familyName "Zisserman" ;
+    sdo:givenName "Andrew" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8a7cba4202941d70> sdo:name "hibernate-core" ;
+    sdo:version "${hibernate.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8ac3d7fabd48d641> a sdo:Organization ;
+    sdo:name "EADH" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8b10a0e9ca6ee4d0> sdo:name "accelerate" ;
+    sdo:version ">=0.26.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8bcfa696654654fc> sdo:name "lucene-analyzers-smartcn" ;
+    sdo:version "${solr.client.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8c064a344db56451> sdo:name "ucrt" ;
+    sdo:version "10.0.22621.0=h57928b3_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8c4dc1ce2d6af4d5> sdo:name "dspace-iiif" ;
+    sdo:version "7.6.5" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8dcfb2e9ecef719e> a sdo:Organization ;
+    sdo:name "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom " .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8e00979b0a701018> sdo:name "commons-validator" ;
+    sdo:version "1.9.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8f08ef107da3f468> sdo:name "setuptools" ;
+    sdo:version "67.6.1=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8ff14e4ae06975a7> a sdo:Organization ;
+    sdo:name "Oxford University" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/90bb1c9975e74ad0> sdo:name "setuptools" ;
+    sdo:version ">=45" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/919497127c990f28> a sdo:Person ;
+    sdo:familyName "Liu" ;
+    sdo:givenName "Jiaheng" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/92d09f88fa0a92cd> a sdo:Person ;
+    sdo:familyName "Zhou" ;
+    sdo:givenName "Xinyu" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/92eb2ff7eed69274> sdo:name "jetty-io" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/9426f1679ff197f1> sdo:name "xml-apis" ;
+    sdo:version "1.4.01" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/949ece789ebd40a2> sdo:name "dspace-server-webapp" ;
+    sdo:version "7.6.5" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/967d92110cb843e3> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/74d411690a0cdea4> ;
+    sdo:familyName "Koliousis" ;
+    sdo:givenName "Alexandros" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/9797ed80153d278e> sdo:name "torch" ;
+    sdo:version ">=2.2.2,<2.9" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/9b34d3a500380ffc> a sdo:ScholarlyArticle ;
+    sdo:author ( <https://orcid.org/0000-0003-0722-3074> ) ;
+    sdo:datePublished "2026-03-22" ;
+    sdo:identifier "10.5281/zenodo.19182349" ;
+    sdo:name "Keeping Score: Computational Methods for the Analysis of Encoded (\"Symbolic\") Musical Scores" ;
+    sdo:url "https://zenodo.org/doi/10.5281/zenodo.14938027" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/9ce89052c61b2922> sdo:name "javax.annotation-api" ;
+    sdo:version "${javax-annotation.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/9d3f7506d4c87586> sdo:name "pickleshare" ;
+    sdo:version "0.7.5=py_1003" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/9d9fd4a540e77020> a sdo:Person ;
+    sdo:familyName "Yuan" ;
+    sdo:givenName "Ruibin" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/9df32e16cee57bc3> sdo:name "pure_eval" ;
+    sdo:version "0.2.2=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a03a25142197ad59> a sdo:Person ;
+    sdo:familyName "Wu" ;
+    sdo:givenName "Shangda" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a0852edb8fb59d64> a sdo:Person ;
+    sdo:familyName "Yang" ;
+    sdo:givenName "Zhenzhu" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a0b93cbdaa5c8e06> a sdo:Person ;
+    sdo:familyName "Chen" ;
+    sdo:givenName "Wenhu" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a0de84fc27feddc8> sdo:name "jedi" ;
+    sdo:version "0.18.2=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a0ec6a091ea38107> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/9b04a6658c56715d> ;
+    sdo:familyName "Benetos" ;
+    sdo:givenName "Emmanouil" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a1b72292a17418fc> a sdo:Person ;
+    sdo:familyName "Pang" ;
+    sdo:givenName "Guojian" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a54ec9b5ed1245d1> sdo:name "pywin32" ;
+    sdo:version "304=py311h12c1d0e_2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a7894c60eabf31e9> a sdo:Person ;
+    sdo:familyName "Guo" ;
+    sdo:givenName "Shuyue" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a7972dc81e55e1b6> sdo:name "tika-parsers-standard-package" ;
+    sdo:version "${tika.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a7c4abf471bf8184> a sdo:Organization ;
+    sdo:name "Department of Computer Science, University of Sheffield" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/a8fbe8e72d150c71> sdo:name "jetty-xml" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/aa5f3e939b527881> sdo:name "annotations" ;
+    sdo:version "3.0.1u2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/aac085e43d38c415> sdo:name "jackson-databind" ;
+    sdo:version "${jackson-databind.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ab686dc42da65572> a sdo:ScholarlyArticle ;
+    sdo:author ( <https://orcid.org/0000-0002-5060-3307> <https://orcid.org/0000-0003-3426-8200> <https://orcid.org/0000-0002-1551-7438> ) ;
+    sdo:datePublished "2024-01-30" ;
+    sdo:identifier "10.5334/johd.179" ;
+    sdo:name "Multilingual Workflows for Semantic Change Research" ;
+    sdo:url "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.179" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ac32ebbc30f7df3e> sdo:name "pydot" ;
+    sdo:version "<4" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ad4ff416df65cc73> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/37986347237e0123> ;
+    sdo:familyName "Peacey" ;
+    sdo:givenName "Mike" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ada3607fe4d24595> a sdo:Person ;
+    sdo:familyName "Qu" ;
+    sdo:givenName "Xingwei" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ade777b1187f943d> sdo:name "python-dotenv" ;
+    sdo:version "==1.1.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/af3887ba9e135cc0> sdo:name "libsqlite" ;
+    sdo:version "3.40.0=hcfcfb64_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/af3e7abc6499fa4c> sdo:name "pydantic" ;
+    sdo:version ">2  # we only support 2+ syntax" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/afdcae775f8b8924> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/80725970c7f53feb> ;
+    sdo:familyName "Harrison" ;
+    sdo:givenName "Peter" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/b0a7fffa574c67f3> sdo:name "cnri-servlet-container" ;
+    sdo:version "3.1.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/b2e3bcf7929b6e57> sdo:name "hibernate-validator" ;
+    sdo:version "${hibernate-validator.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/b3d2fdd776f377d4> sdo:name "bzip2" ;
+    sdo:version "1.0.8=h8ffe710_4" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/b4bb72c332257217> sdo:name "spring-web" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/b4ede62306b8fc43> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/84c1bb06e9027c8a> ;
+    sdo:familyName "Arandjelović" ;
+    sdo:givenName "Relja" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/b5d65e92cf652b62> a sdo:Organization ;
+    sdo:name "Istituto di Linguistica Computazionale, Consiglio Nazionale delle Ricerche, Pisa, Italy" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/b6f5e81403663c58> sdo:name "commons-beanutils" ;
+    sdo:version "1.11.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/b85236e11b675f76> sdo:name "liblapack" ;
+    sdo:version "3.9.0=16_win64_mkl" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/b9b4fd23eb0639f6> sdo:name "google-api-client" ;
+    sdo:version "1.35.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ba606be4feb1f02c> sdo:name "importlib_metadata" ;
+    sdo:version "6.1.0=hd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/bc62a835fd542a14> sdo:name "jetty-deploy" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/bc65d0bf6cc884b4> a sdo:Person ;
+    sdo:familyName "Xue" ;
+    sdo:givenName "Liumeng" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/bce1806036f61c6d> sdo:name "dgl" ;
+    sdo:version "2.1.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/bd138f5e8fa83f05> sdo:name "jetty-server" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/bf84759f6f98185e> sdo:name "oclc-harvester2" ;
+    sdo:version "1.0.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c073064ec64fe12b> sdo:name "backports" ;
+    sdo:version "1.0=pyhd8ed1ab_3" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c1c0e3809af8487f> sdo:name "conda-forge::ffmpeg" ;
+    sdo:version "6,<7" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c2ab4baf68fb05fa> sdo:name "vc" ;
+    sdo:version "14.3=hb6edc58_10" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c49db4c43a69adf1> sdo:name "pytz" ;
+    sdo:version "2023.3=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c5ffcb91ad062e13> sdo:name "apache-mime4j-core" ;
+    sdo:version "0.8.12" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c60cc9cb4cb82e3e> sdo:name "datasets" ;
+    sdo:version "==2.20.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c652dcd894a467e6> sdo:name "postgresql" ;
+    sdo:version "${postgresql.driver.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c797b7bae4cd4787> sdo:name "spring-tx" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c8576e98c3a8192d> a sdo:Person ;
+    sdo:familyName "Du" ;
+    sdo:givenName "Xingjian" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c926d25ab01057e1> sdo:name "tqdm" ;
+    sdo:version "4.65.0=pyhd8ed1ab_1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c938bca00f0a6645> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/84c1bb06e9027c8a> ;
+    sdo:familyName "Dutta" ;
+    sdo:givenName "Abhishek" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c9636def3a2ddfb9> sdo:name "pandas" ;
+    sdo:version "2.0.0=py311hf63dbb6_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ca4a6eb8925f4fc3> sdo:name "json-path" ;
+    sdo:version "${json-path.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/cbbf2a922200e250> sdo:name "spring-boot-starter-test" ;
+    sdo:version "${spring-boot.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ce2ffbc619b80c25> sdo:name "solr-solrj" ;
+    sdo:version "${solr.client.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ce9157011b5a692d> sdo:name "bcutil-jdk18on" ;
+    sdo:version "${bouncycastle.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/cfcbdc62f0b056a3> a sdo:Person ;
+    sdo:familyName "Wang" ;
+    sdo:givenName "Zihao" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/cff735bf6c1f2156> sdo:name "commons-logging" ;
+    sdo:version "1.3.5" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d0cc99e1de5b950a> sdo:name "typing-extensions" ;
+    sdo:version "4.5.0=hd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d14cc445976d6ffe> sdo:name "jaxb-runtime" ;
+    sdo:version "${jaxb-runtime.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d15d05c23874d499> sdo:name "google-http-client-gson" ;
+    sdo:version "1.47.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d18b200362813bb5> sdo:name "matplotlib-inline" ;
+    sdo:version "0.1.6=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d18e81ea5bb27b42> sdo:name "commons-dbcp2" ;
+    sdo:version "2.13.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d22e471ab576b9a2> a sdo:Person ;
+    sdo:familyName "Chi" ;
+    sdo:givenName "Xiaowei" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d24d6b269fb6fc33> sdo:name "jetty-servlet" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d25e92785fe15472> sdo:name "google-http-client-jackson2" ;
+    sdo:version "1.47.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d2d91f47c1a0530b> sdo:name "tk" ;
+    sdo:version "8.6.12=h8ffe710_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d354b023b2af5ee0> sdo:name "log4j-core" ;
+    sdo:version "${log4j.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d3c5064a82e0d0d1> sdo:name "guava" ;
+    sdo:version "32.1.3-jre" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d53ae86fe5f9eb06> a sdo:Person ;
+    sdo:familyName "Liu" ;
+    sdo:givenName "Minghao" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d5459c285f761ff9> a sdo:Person ;
+    sdo:familyName "Jiang" ;
+    sdo:givenName "Zhengxuan" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d762d69830f3efbf> a sdo:ScholarlyArticle ;
+    sdo:author ( <https://orcid.org/0000-0003-2478-6151> <https://www.ccpahc.ac.uk/resources/community-codes/stub/967d92110cb843e3> <https://www.ccpahc.ac.uk/resources/community-codes/stub/ad4ff416df65cc73> ) ;
+    sdo:datePublished "2024-01-31" ;
+    sdo:identifier "https://doi.org/10.1057/s41599-024-02619-z" ;
+    sdo:name "Computational philosophy: reflections on the PolyGraphs project" ;
+    sdo:url "https://www.nature.com/articles/s41599-024-02619-z" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d782aa3a89b5e3fc> sdo:name "tzdata" ;
+    sdo:version "2023c=h71feb2d_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d7d1ecec17ea67dd> sdo:name "trl" ;
+    sdo:version "==0.9.4" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d8bc8e83735c1794> a sdo:Person ;
+    sdo:familyName "Guo" ;
+    sdo:givenName "Yike" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d91cda990c20a572> sdo:name "nest-asyncio" ;
+    sdo:version "1.5.6=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d944bb3eaafc7232> sdo:name "jboss-logging" ;
+    sdo:version "3.6.1.Final" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d98c77e167820a2e> sdo:name "python" ;
+    sdo:version "3.11" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/da902a9efc1b50f2> a sdo:Person ;
+    sdo:familyName "Zhang" ;
+    sdo:givenName "Chao" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/dad4b89d770e5a88> sdo:name "hamcrest-core" ;
+    sdo:version "2.2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/daf643542ec94181> sdo:name "scipy" ;
+    sdo:version ">=1.9" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/db0e0dc3736fc249> sdo:name "tbb" ;
+    sdo:version "2021.8.0=h91493d7_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/db29f16d99f00c29> a sdo:Person ;
+    sdo:familyName "Zhang" ;
+    sdo:givenName "Xinyue" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/dd2d29af332bb05a> a sdo:Person ;
+    sdo:familyName "Liang" ;
+    sdo:givenName "Yiming" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/dd8177e924f6a8b6> sdo:name "zeromq" ;
+    sdo:version "4.3.4=h0e60522_1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/dea20d3577088664> sdo:name "prompt-toolkit" ;
+    sdo:version "3.0.38=pyha770c72_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/deee2f97c5427b6d> sdo:name "commons-text" ;
+    sdo:version "1.13.1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/e1359c5d2098f326> sdo:name "mkl" ;
+    sdo:version "2022.1.0=h6a75c08_874" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/e1ed688d92edbb98> sdo:name "additions" ;
+    sdo:version "7.6.5" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/e25a28e0c71cb748> sdo:name "python-dateutil" ;
+    sdo:version "2.8.2=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/e263f2fc1ef663c1> sdo:name "httpcore" ;
+    sdo:version "4.4.16" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/e602f0654846ed4f> sdo:name "google-http-client" ;
+    sdo:version "1.47.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/e6b584fe79cd4aaa> a sdo:Person ;
+    sdo:familyName "Ma" ;
+    sdo:givenName "Ziyang" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/e6fd87a37d2c6347> sdo:name "apache-jena-libs" ;
+    sdo:version "${jena.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/e7e11559eecb5ff1> a sdo:Organization ;
+    sdo:name "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/e83060364246c63c> a sdo:Person ;
+    sdo:familyName "Gaizauskas" ;
+    sdo:givenName "Robert" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/e936dbf731a80c7e> sdo:name "jaxen" ;
+    sdo:version "2.0.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ea2c752997a549d6> a sdo:Role ;
+    sdo:roleName "Supervision" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/eafc7386dc5e9f41> sdo:name "httpmime" ;
+    sdo:version "4.5.14" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/eb80b100f0ced688> sdo:name "backports.functools_lru_cache" ;
+    sdo:version "1.6.4=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/eb97ccec40822849> sdo:name "python_abi" ;
+    sdo:version "3.11=3_cp311" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ebed213b11fddf4b> sdo:name "commons-collections4" ;
+    sdo:version "4.5.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ec74df28202830d5> a sdo:Person ;
+    sdo:familyName "Wang" ;
+    sdo:givenName "Yatian" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ecced4b9e0235e63> a sdo:Person ;
+    sdo:familyName "Wang" ;
+    sdo:givenName "Chunhui" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ed7724eddbd1d595> sdo:name "opencv" ;
+    sdo:version "2.4.x" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ed8bb0c09f9c074d> a sdo:Person ;
+    sdo:familyName "Lin" ;
+    sdo:givenName "Hanfeng" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ed989e416d769012> sdo:name "joda-time" ;
+    sdo:version "2.14.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/edbc8c93566604c6> a sdo:Person ;
+    sdo:familyName "Zhou" ;
+    sdo:givenName "Ziya" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ee45c3b6de337a6e> sdo:name "dspace-services" ;
+    sdo:version "7.6.5" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ef34be60595f6206> sdo:name "slf4j-api" ;
+    sdo:version "${slf4j.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f0ccd93f512fded3> a sdo:Person ;
+    sdo:familyName "Zhou" ;
+    sdo:givenName "Xiaohuan" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f1563908778b4486> sdo:name "zipp" ;
+    sdo:version "3.15.0=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f1b882ac2c5714b4> sdo:name "commons-codec" ;
+    sdo:version "1.18.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f29247370cabe612> a sdo:Person ;
+    sdo:familyName "Dunford" ;
+    sdo:givenName "Isaac" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f315fb907ed5dbaa> sdo:name "torch" ;
+    sdo:version "==2.3.1" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f36df6926f3e1cf8> a sdo:ScholarlyArticle ;
+    sdo:author ( <https://orcid.org/0009-0005-8601-3164> <https://orcid.org/0000-0001-9277-8394> <https://www.ccpahc.ac.uk/resources/community-codes/stub/bdc4bf2135225cb2> ) ;
+    sdo:datePublished "2023" ;
+    sdo:identifier "10.5281/zenodo.17092267" ;
+    sdo:name "PolyChron" ;
+    sdo:url "https://doi.org/10.5281/zenodo.17092267" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f502ae0394e4821d> sdo:name "h2" ;
+    sdo:version "2.3.232" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f53cc21fccb761ad> a sdo:ScholarlyArticle ;
+    sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/9d9fd4a540e77020> <https://www.ccpahc.ac.uk/resources/community-codes/stub/ed8bb0c09f9c074d> <https://www.ccpahc.ac.uk/resources/community-codes/stub/a7894c60eabf31e9> <https://www.ccpahc.ac.uk/resources/community-codes/stub/54f14891f5c206dd> <https://www.ccpahc.ac.uk/resources/community-codes/stub/1461d5d38c4b1240> <https://www.ccpahc.ac.uk/resources/community-codes/stub/654817e91eb8b79e> <https://www.ccpahc.ac.uk/resources/community-codes/stub/60081af38d604557> <https://www.ccpahc.ac.uk/resources/community-codes/stub/dd2d29af332bb05a> <https://www.ccpahc.ac.uk/resources/community-codes/stub/471e1f70fdfca03a> <https://www.ccpahc.ac.uk/resources/community-codes/stub/c8576e98c3a8192d> <https://www.ccpahc.ac.uk/resources/community-codes/stub/067fc3a5454c5e4b> <https://www.ccpahc.ac.uk/resources/community-codes/stub/4f4107915514e002> <https://www.ccpahc.ac.uk/resources/community-codes/stub/436b4c8a99c45bf2> <https://www.ccpahc.ac.uk/resources/community-codes/stub/d5459c285f761ff9> <https://www.ccpahc.ac.uk/resources/community-codes/stub/3ed094bd15492556> <https://www.ccpahc.ac.uk/resources/community-codes/stub/d53ae86fe5f9eb06> <https://www.ccpahc.ac.uk/resources/community-codes/stub/82cb4c0b832ba43b> <https://www.ccpahc.ac.uk/resources/community-codes/stub/edbc8c93566604c6> <https://www.ccpahc.ac.uk/resources/community-codes/stub/bc65d0bf6cc884b4> <https://www.ccpahc.ac.uk/resources/community-codes/stub/ada3607fe4d24595> <https://www.ccpahc.ac.uk/resources/community-codes/stub/486e5aed86bd9388> <https://www.ccpahc.ac.uk/resources/community-codes/stub/a03a25142197ad59> <https://www.ccpahc.ac.uk/resources/community-codes/stub/0a428a8f0116d409> <https://www.ccpahc.ac.uk/resources/community-codes/stub/e6b584fe79cd4aaa> <https://www.ccpahc.ac.uk/resources/community-codes/stub/6ea67910ecef5e2a> <https://www.ccpahc.ac.uk/resources/community-codes/stub/ecced4b9e0235e63> <https://www.ccpahc.ac.uk/resources/community-codes/stub/ec74df28202830d5> <https://www.ccpahc.ac.uk/resources/community-codes/stub/d22e471ab576b9a2> <https://www.ccpahc.ac.uk/resources/community-codes/stub/db29f16d99f00c29> <https://www.ccpahc.ac.uk/resources/community-codes/stub/a0852edb8fb59d64> <https://www.ccpahc.ac.uk/resources/community-codes/stub/1c89f829d87cfea0> <https://www.ccpahc.ac.uk/resources/community-codes/stub/1515ebbffd480618> <https://www.ccpahc.ac.uk/resources/community-codes/stub/860b485152b3e42f> <https://www.ccpahc.ac.uk/resources/community-codes/stub/2b9d000b5194c3fa> <https://www.ccpahc.ac.uk/resources/community-codes/stub/769b3f377f7adda3> <https://www.ccpahc.ac.uk/resources/community-codes/stub/10b446477185cffb> <https://www.ccpahc.ac.uk/resources/community-codes/stub/a1b72292a17418fc> <https://www.ccpahc.ac.uk/resources/community-codes/stub/6dd5bd7d1411498b> <https://www.ccpahc.ac.uk/resources/community-codes/stub/cfcbdc62f0b056a3> <https://www.ccpahc.ac.uk/resources/community-codes/stub/f0ccd93f512fded3> <https://www.ccpahc.ac.uk/resources/community-codes/stub/300b45aef927fa9e> <https://www.ccpahc.ac.uk/resources/community-codes/stub/107e5509f6bfec9e> <https://www.ccpahc.ac.uk/resources/community-codes/stub/6b9ea90ba2666d5c> <https://www.ccpahc.ac.uk/resources/community-codes/stub/16cea719db6ef723> <https://www.ccpahc.ac.uk/resources/community-codes/stub/868ba390e17eba9d> <https://www.ccpahc.ac.uk/resources/community-codes/stub/386cc04b6a2532ac> <https://www.ccpahc.ac.uk/resources/community-codes/stub/459e5be4428a5c35> <https://www.ccpahc.ac.uk/resources/community-codes/stub/da902a9efc1b50f2> <https://www.ccpahc.ac.uk/resources/community-codes/stub/a0b93cbdaa5c8e06> <https://www.ccpahc.ac.uk/resources/community-codes/stub/92d09f88fa0a92cd> <https://www.ccpahc.ac.uk/resources/community-codes/stub/418d3a5530b2a085> <https://www.ccpahc.ac.uk/resources/community-codes/stub/0d46ff5756f34bce> <https://www.ccpahc.ac.uk/resources/community-codes/stub/919497127c990f28> <https://www.ccpahc.ac.uk/resources/community-codes/stub/5ea48f6d691a0481> <https://www.ccpahc.ac.uk/resources/community-codes/stub/6399b3f4d0c36ef5> <https://www.ccpahc.ac.uk/resources/community-codes/stub/2e0c9ad3f99326af> <https://www.ccpahc.ac.uk/resources/community-codes/stub/03554e70b119468d> <https://www.ccpahc.ac.uk/resources/community-codes/stub/d8bc8e83735c1794> ) ;
+    sdo:datePublished "2025-09-15" ;
+    sdo:identifier "10.48550/arXiv.2503.08638" ;
+    sdo:name "YuE: Scaling Open Foundation Models for Long-Form Music Generation" ;
+    sdo:url "https://arxiv.org/abs/2503.08638" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f7683255c3270628> sdo:name "packaging" ;
+    sdo:version "23.0=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f7768de311ddf6e8> sdo:name "spring-webmvc" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f7b500615bedff07> sdo:name "dspace-oai" ;
+    sdo:version "7.6.5" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f81e22c28d26a164> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/9b04a6658c56715d> ;
+    sdo:familyName "Chang" ;
+    sdo:givenName "Sungkyun" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/faf374fa34e24826> sdo:name "http2-common" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/fb336984b9b938b2> sdo:name "spring-core" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/fbb20bbc749a5440> sdo:name "json-path-assert" ;
+    sdo:version "${json-path.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/fc8f6c41eb9fa43e> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/9b04a6658c56715d> ;
+    sdo:familyName "Dixon" ;
+    sdo:givenName "Simon" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/fca32a31c6219e4e> sdo:name "ca-certificates" ;
+    sdo:version "2022.12.7=h5b45459_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/fd4549ffc75688e7> sdo:name "jcl-over-slf4j" ;
+    sdo:version "${slf4j.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/fd7d15aa58b17e49> sdo:name "classmate" ;
+    sdo:version "1.7.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/fde52d0b2c50f159> sdo:name "commons-configuration2" ;
+    sdo:version "2.12.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/fdefc70d2e0bb4b2> sdo:name "wcwidth" ;
+    sdo:version "0.2.6=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/feabdcb347357937> sdo:name "decorator" ;
+    sdo:version "5.1.1=pyhd8ed1ab_0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/fef9743cc81f0819> sdo:name "spring-aop" ;
+    sdo:version "${spring.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ff322795822d8aec> sdo:name "jetty-http" ;
+    sdo:version "${jetty.version}" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://orcid.org/0009-0003-9880-5404> ) ;
+    sdo:codeRepository "https://github.com/overbrowsing/wasteback-machine" ;
+    sdo:dateCreated "2025-09-02" ;
+    sdo:description "JavaScript library for measuring archived web pages." ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/8ac3d7fabd48d641> ;
+    sdo:identifier "wasteback-machine" ;
+    sdo:keywords "internet-archive",
+        "memento",
+        "wayback-machine",
+        "web-archives",
+        "webpage-metrics",
+        "website-analysis" ;
+    sdo:license <http://spdx.org/licenses/Apache-2.0> ;
+    sdo:name "wasteback-machine" ;
+    sdo:programmingLanguage "JavaScript" ;
+    sdo:softwareRequirements "@tgwf/co2@^0.16.9",
+        "jsdom@^26.1.0" ;
+    codemeta:issueTracker <https://github.com/overbrowsing/wasteback-machine/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/6cc7234d96318f1c> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/> ;
+    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:author ( <https://orcid.org/0000-0002-5060-3307> <https://orcid.org/0000-0002-1551-7438> <https://orcid.org/0000-0003-3426-8200> ) ;
+    sdo:codeRepository "https://marketplace.sshopencloud.eu/workflow/yStoh2" ;
+    sdo:dateCreated "2023-10-27" ;
+    sdo:description """This workflow describes the stages of a research process on lexical semantic change, specifically in the field of lexicology. The type of researcher to whom this workflow is addressed is a lexicologist interested in the study of a specific semantic or lexical field. For instance, a lexicologist studying Latin might be interested in semantic lexical changes related to large-scale social and historical events, such as the advent of Christianity. Technical languages (e.g. medical, legal, mathematical lexicon) also offer various examples of lexical semantic change: a lexicologist might study how words in Latin and/or Ancient Greek medical lexicon have changed their meaning from a more general to a more specialised one. Each step of this workflow provides examples of resources for lexical semantic change research in Latin and Ancient Greek, but it can be applied to any language that has similar resources.
+
+Background. Starting with a specific semantic field and a list of words associated with it, the lexicologist needs to determine which words have changed their meaning and which new senses they have acquired or lost, or which of their meanings have undergone some type of semantic change. This type of study can be carried out by using various resources, including those already available in the Social Sciences and Humanities (SSH) Open Marketplace as well as in CLARIN-ERIC. However, these resources are currently scattered across different CLARIN Resource Families, and do not have enough visibility for people who work on lexical semantic change in different fields. This workflow aims at bringing together such resources in a coherent research process, by taking the work of a lexicologist as a use-case.""" ;
+    sdo:identifier "yStoh2" ;
+    sdo:keywords "Discovering",
+        "Extracting",
+        "Historical Linguistics",
+        "ancient greek",
+        "latin",
+        "semantic",
+        "semantic-change" ;
+    sdo:license <http://spdx.org/licenses/CC-BY-4.0> ;
+    sdo:name "Semantic change analysis for lexicological studies" ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/ab686dc42da65572> .
+
+<http://spdx.org/licenses/BSD-3-Clause> sdo:name "BSD-3-Clause" .
+
+<https://github.com/britishlibrary> a sdo:Organization ;
+    sdo:name "British Library" .
+
+<https://orcid.org/0000-0001-9277-8394> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/a7c4abf471bf8184> ;
+    sdo:familyName "Heywood" ;
+    sdo:givenName "Peter" .
+
+<https://orcid.org/0000-0002-1551-7438> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/b5d65e92cf652b62> ;
+    sdo:familyName "Khan" ;
+    sdo:givenName "Anas Fahad" .
+
+<https://orcid.org/0000-0002-5060-3307> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/e7e11559eecb5ff1> ;
+    sdo:familyName "Marongiu" ;
+    sdo:givenName "Paola" .
+
+<https://orcid.org/0000-0003-2478-6151> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/74d411690a0cdea4> ;
+    sdo:familyName "Ball" ;
+    sdo:givenName "Brian" .
+
+<https://orcid.org/0000-0003-3426-8200> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/29d542848d979efd> ;
+    sdo:familyName "McGillivray" ;
+    sdo:givenName "Barbara" .
+
+<https://orcid.org/0009-0003-9880-5404> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/093d2872c6b0340a>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/8dcfb2e9ecef719e> ;
+    sdo:familyName "Mahoney" ;
+    sdo:givenName "David" .
+
+<https://orcid.org/0009-0005-8601-3164> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/ced70a423b169d7f> ;
+    sdo:familyName "Moody" ;
+    sdo:givenName "Bryony" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1c8bcc7df6d0cc0c> a sdo:Person ;
+    sdo:familyName "Zisserman" ;
+    sdo:givenName "Andrew" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/2cd164d5ef00acb6> a sdo:Person ;
+    sdo:familyName "Pinto" ;
+    sdo:givenName "David M. S." .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/41803b2d3babb30f> a sdo:Person ;
+    sdo:familyName "Dutta" ;
+    sdo:givenName "Abhishek" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/52493ed71a3bb840> a sdo:Person ;
+    sdo:familyName "Lee" ;
+    sdo:givenName "Horace" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/56eacdcd77e10075> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/2b13123ea9c75363> ;
+    sdo:familyName "Dannenberg" ;
+    sdo:givenName "Roger" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/62654834cb36dddb> a sdo:Person ;
+    sdo:familyName "Sridhar" ;
+    sdo:givenName "Prasanna" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/74d411690a0cdea4> a sdo:Organization ;
+    sdo:name "Northeastern University, London" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/78bde2e5448e94d3> a sdo:Person ;
+    sdo:familyName "Gorissen" ;
+    sdo:givenName "Dirk" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/bdc4bf2135225cb2> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/ced70a423b169d7f> ;
+    sdo:familyName "Ghosh" ;
+    sdo:givenName "Shreyan" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ced70a423b169d7f> a sdo:Organization ;
+    sdo:name "University of Sheffield" .
+
+<https://orcid.org/0000-0003-0722-3074> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/44a3c5920ac906e3> ;
+    sdo:familyName "Gotham" ;
+    sdo:givenName "Mark" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/251863feb2f7384b> a sdo:Organization ;
+    sdo:name "University of Brighton" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5280166ffbd3aa84> a sdo:Organization ;
+    sdo:name " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom " .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/84c1bb06e9027c8a> a sdo:Organization ;
+    sdo:name "Visual Geometry Group, University of Oxford" .
+
+<http://spdx.org/licenses/Apache-2.0> sdo:name "Apache License 2" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/9b04a6658c56715d> a sdo:Organization ;
+    sdo:name "Centre for Digital Music, Queen Mary University of London" .
+
+<http://spdx.org/licenses/MIT> sdo:name "MIT" .
+

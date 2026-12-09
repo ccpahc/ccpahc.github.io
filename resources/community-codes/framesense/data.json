@@ -1,0 +1,49 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/framesense/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode",
+    "author": [
+        {
+            "@id": "https://github.com/kingsdigitallab",
+            "@type": "Organization",
+            "name": "King's Digital Lab"
+        }
+    ],
+    "codeRepository": "https://github.com/kingsdigitallab/framesense",
+    "dateCreated": "2025-06-17",
+    "description": "A modular command-line tool to process video collections.",
+    "identifier": "framesense",
+    "issueTracker": "https://github.com/kingsdigitallab/framesense/issues",
+    "keywords": [
+        "command-line-tool",
+        "reusable",
+        "video-processing"
+    ],
+    "license": {
+        "@id": "http://spdx.org/licenses/MIT",
+        "name": "MIT"
+    },
+    "name": "framesense",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/framesense/"
+    },
+    "programmingLanguage": "Python",
+    "softwareRequirements": [
+        "* python 3.10+ * Docker or Singularity",
+        {
+            "name": "python-dotenv",
+            "version": "==1.1.0"
+        },
+        {
+            "name": "spython",
+            "version": "==0.3.14"
+        }
+    ]
+}

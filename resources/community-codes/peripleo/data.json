@@ -1,0 +1,61 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/peripleo/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode",
+    "author": [
+        {
+            "@id": "https://github.com/britishlibrary",
+            "@type": "Organization",
+            "name": "British Library"
+        }
+    ],
+    "codeRepository": "https://github.com/britishlibrary/peripleo",
+    "contributor": [
+        {
+            "@id": "https://github.com/docuracy",
+            "@type": "Person",
+            "familyName": "Gadd",
+            "givenName": "Stephen"
+        },
+        {
+            "@id": "https://github.com/thegsi",
+            "@type": "Person",
+            "familyName": "Rees",
+            "givenName": "Gethin"
+        },
+        {
+            "@id": "https://github.com/rsimon",
+            "@type": "Person",
+            "familyName": "Simon",
+            "givenName": "Rainer"
+        }
+    ],
+    "dateCreated": "2022-04-23",
+    "dateModified": "2026-01-02",
+    "description": "Example configuration of Peripleo geodata mapping software, developed for the BL's \"Locating a National Collection\" project - fork this!",
+    "downloadUrl": "https://github.com/britishlibrary/peripleo/releases",
+    "identifier": "peripleo",
+    "issueTracker": "https://github.com/britishlibrary/peripleo/issues",
+    "keywords": [
+        "ahrc",
+        "british library",
+        "collection",
+        "mapping",
+        "visualisation"
+    ],
+    "license": {
+        "@id": "http://spdx.org/licenses/MIT",
+        "name": "MIT"
+    },
+    "name": "Peripleo",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/peripleo/"
+    }
+}

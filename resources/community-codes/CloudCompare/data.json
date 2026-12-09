@@ -1,0 +1,47 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@id": "https://github.com/CloudCompare",
+            "@type": "Organization",
+            "name": "Cloud Compare"
+        }
+    ],
+    "codeRepository": "https://github.com/CloudCompare/CloudCompare",
+    "contIntegration": {
+        "@id": "https://raw.githubusercontent.com/CloudCompare/CloudCompare/master/.github/workflows/source-release.yml"
+    },
+    "continuousIntegration": {
+        "@id": "https://raw.githubusercontent.com/CloudCompare/CloudCompare/master/.github/workflows/source-release.yml"
+    },
+    "dateCreated": "2012-11-06",
+    "dateModified": "2026-03-27",
+    "datePublished": "2013-10-18",
+    "description": "CloudCompare main repository",
+    "downloadUrl": "https://github.com/CloudCompare/CloudCompare/releases",
+    "identifier": "CloudCompare",
+    "issueTracker": "https://github.com/CloudCompare/CloudCompare/issues",
+    "keywords": [
+        "3d-point-clouds",
+        "point-cloud"
+    ],
+    "license": {
+        "@id": "http://spdx.org/licenses/GPL-3.0"
+    },
+    "name": "CloudCompare",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/"
+    },
+    "programmingLanguage": "C++",
+    "releaseNotes": "Improvements:\n\n- substantial improvement of the cloud merge operation (thanks to Thomas Watson)\n\n- symbolic link files (or shortcut or alias) should now be properly handled\n\n- command line:\n  - increase the timestamp resolution of the registration matrix filename and best fit plane information filename so as to avoid overwriting them if generated too quickly\n  - new sub-option -NO_LABEL after -O\n    - prevents any label from being loaded/created automatically (in case text columns are present in the input file)\n    - for ASCCI files only\n\n- Korean translation updated (thanks to Yun-Ho Chung)\n\n- The Animation plugin now uses ffmpeg 6.1\n\n- The 'Normals computation' dialog should remember whether normals 'orientation' should be resolved or not\n\n- PCD files can now be loaded or saved with local characters. PCD files will also be saved as compressed files by default.\n\nBug fixes:\n- The LAS dialog could be be wrongly initialized with a point format of 0 in some cases (with FWF data).\n  - In command line this could result in missing waveforms when saving. Thanks to Paul Leroy for the fix ;)\n- The Rasterize tool was not letting the user use '0' as the max edge length parameter for the Delaunay-based raster interpolation mode (forcing the user to set a high value to keep all triangles)\n- The scale value in the bottom right corner of the 3D view (orthographic mode) was wrong if the screen height was larger than the width\n- After the -FEATURE command line command was run, the automatically exported filename of clouds was containing some duplicated contents\n- The Poisson Reconstruction progress dialog 'cancel' button was ineffective (the process cannot be canceled). It is now hidden.\n- Per-vertex colors were never saved in a Maya (MA) file\n- Loading a corrupted STL filter could result in a corrupted mesh or a crash\n- The Compass plugin had some minor but numerous memory leaks\n- The torus primitive mesh topology was broken\n- LAS files: the synthetic flag could be mistakenly set at save time if some non-zero classification values were present\n- The envelope/contour extraction routine of the Cross Section tool could fail or crash in some cases\n- Canupo: some scalar fields were not properly removed/cleaned in some cases",
+    "version": "v2.13.2"
+}

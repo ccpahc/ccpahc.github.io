@@ -1,0 +1,98 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode",
+    "author": [
+        {
+            "@id": "https://github.com/Shef-AIRE",
+            "@type": "Organization",
+            "name": "Sheffield AI Research Engineering",
+            "url": "https://shef-aire.github.io/"
+        }
+    ],
+    "codeRepository": "https://github.com/Shef-AIRE/llms_post-ocr_correction",
+    "dateCreated": "2024-06-20",
+    "datePublished": "2024-05-01",
+    "description": "Leveraging LLMs for Post-OCR Correction of Historical Newspapers",
+    "identifier": "llms_post-ocr_correction",
+    "issueTracker": "https://github.com/Shef-AIRE/llms_post-ocr_correction/issues",
+    "keywords": [
+        "AI",
+        "LLM",
+        "OCR",
+        "history",
+        "large language model",
+        "newspapers"
+    ],
+    "license": {
+        "@id": "http://spdx.org/licenses/MIT",
+        "name": "MIT"
+    },
+    "name": "Leveraging LLMs for Post-OCR Correction of Historical Newspapers",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/"
+    },
+    "programmingLanguage": "Jupyter Notebook",
+    "referencePublication": {
+        "@type": "ScholarlyArticle",
+        "author": [
+            {
+                "@type": "Person",
+                "familyName": "Gaizauskas",
+                "givenName": "Robert"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Lu",
+                "givenName": "Haiping"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Thomas",
+                "givenName": "Alan"
+            }
+        ],
+        "datePublished": "May 2024",
+        "name": "Leveraging LLMs for Post-OCR Correction of Historical Newspapers",
+        "url": "https://aclanthology.org/2024.lt4hala-1.14/"
+    },
+    "relatedLink": "https://doi.org/10.15131/shef.data.25439023",
+    "softwareRequirements": [
+        {
+            "name": "bitsandbytes",
+            "version": "==0.43.1"
+        },
+        {
+            "name": "datasets",
+            "version": "==2.20.0"
+        },
+        "levenshtein",
+        "pandas",
+        {
+            "name": "peft",
+            "version": "==0.11.1"
+        },
+        "pyyaml",
+        "scikit-learn",
+        {
+            "name": "torch",
+            "version": "==2.3.1"
+        },
+        "tqdm",
+        {
+            "name": "transformers",
+            "version": "==4.41.2"
+        },
+        {
+            "name": "trl",
+            "version": "==0.9.4"
+        }
+    ]
+}

@@ -1,0 +1,129 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/amads/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Carnegie Mellon University"
+            },
+            "familyName": "Dannenberg",
+            "givenName": "Roger"
+        },
+        {
+            "@id": "https://orcid.org/0000-0003-0722-3074",
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "King's College London"
+            },
+            "familyName": "Gotham",
+            "givenName": "Mark"
+        },
+        {
+            "@id": "https://github.com/music-computing",
+            "@type": "Organization"
+        }
+    ],
+    "codeRepository": "https://github.com/music-computing/amads",
+    "contIntegration": {
+        "@id": "https://raw.githubusercontent.com/music-computing/amads/main/.github/workflows/documentation.yml"
+    },
+    "continuousIntegration": {
+        "@id": "https://raw.githubusercontent.com/music-computing/amads/main/.github/workflows/documentation.yml"
+    },
+    "contributor": [
+        {
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Cambridge University"
+            },
+            "familyName": "Harrison",
+            "givenName": "Peter"
+        }
+    ],
+    "dateCreated": "2024-02-03",
+    "dateModified": "2026-05-04",
+    "datePublished": "2025-03-30",
+    "description": "A toolkit of algorithms and resources from published literature for symbolic music analysis.",
+    "downloadUrl": "https://github.com/music-computing/amads/releases",
+    "identifier": "amads",
+    "issueTracker": "https://github.com/music-computing/amads/issues",
+    "license": {
+        "@id": "http://spdx.org/licenses/MIT",
+        "name": "MIT"
+    },
+    "maintainer": [
+        {
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Carnegie Mellon University"
+            },
+            "familyName": "Dannenberg",
+            "givenName": "Roger"
+        },
+        {
+            "@id": "https://orcid.org/0000-0003-0722-3074",
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "King's College London"
+            },
+            "familyName": "Gotham",
+            "givenName": "Mark"
+        }
+    ],
+    "name": "amads",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/amads/"
+    },
+    "programmingLanguage": "Python",
+    "referencePublication": {
+        "@type": "ScholarlyArticle",
+        "author": [
+            {
+                "@id": "https://orcid.org/0000-0003-0722-3074",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "King's College London"
+                },
+                "familyName": "Gotham",
+                "givenName": "Mark"
+            }
+        ],
+        "datePublished": "2026-03-22",
+        "identifier": "10.5281/zenodo.19182349",
+        "name": "Keeping Score: Computational Methods for the Analysis of Encoded (\"Symbolic\") Musical Scores",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.14938027"
+    },
+    "softwareRequirements": [
+        "matplotlib",
+        "music21",
+        "numpy",
+        "pandas",
+        "partitura",
+        "pretty_midi",
+        {
+            "name": "scipy",
+            "version": ">=1.9"
+        },
+        "setuptools",
+        "tenacity",
+        "tqdm",
+        "typing_extensions",
+        "wheel"
+    ],
+    "version": "v1.0.3"
+}

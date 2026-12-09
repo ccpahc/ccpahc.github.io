@@ -1,0 +1,31 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://orcid.org/0000-0001-9277-8394> sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/a7c4abf471bf8184> .
+
+<https://orcid.org/0009-0005-8601-3164> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/ced70a423b169d7f> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/PolyChron/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/PolyChron/> ;
+    sdo:author ( <https://orcid.org/0009-0005-8601-3164> <https://orcid.org/0000-0001-9277-8394> <https://www.ccpahc.ac.uk/resources/community-codes/stub/bdc4bf2135225cb2> ) ;
+    sdo:license <http://spdx.org/licenses/GPL-3.0> ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/36b17cbdcdd4b777>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4d5b2a7bf553cccd>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7037eeb96f6c903d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7b493bdcc9cb2187>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ac32ebbc30f7df3e> ;
+    codemeta:documentation <https://www.ccpahc.ac.uk/resources/community-codes/stub/71ac39c6c4b654dc> ;
+    codemeta:issueTracker <https://github.com/bryonymoody/PolyChron/issues> ;
+    codemeta:readme <https://github.com/bryonymoody/PolyChron/blob/main/README.md> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/f36df6926f3e1cf8> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/71ac39c6c4b654dc> a sdo:WebSite .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ced70a423b169d7f> a sdo:Organization .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f36df6926f3e1cf8> a sdo:ScholarlyArticle ;
+    sdo:author [ rdf:rest [ rdf:rest [ ] ] ] .
+

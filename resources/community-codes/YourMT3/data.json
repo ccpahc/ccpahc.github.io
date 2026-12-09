@@ -1,0 +1,83 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@id": "https://github.com/mimbres",
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Centre for Digital Music, Queen Mary University of London"
+            },
+            "familyName": "Chang",
+            "givenName": "Sungkyun"
+        }
+    ],
+    "codeRepository": "https://huggingface.co/spaces/mimbres/YourMT3/tree/main",
+    "dateCreated": "2022-11-28",
+    "dateModified": "2026-03-25",
+    "description": "multi-task and multi-track music transcription for everyone",
+    "downloadUrl": "https://github.com/mimbres/YourMT3/releases",
+    "identifier": "YourMT3",
+    "issueTracker": "https://github.com/mimbres/YourMT3/issues",
+    "license": {
+        "@id": "http://spdx.org/licenses/GPL-3.0"
+    },
+    "name": "YourMT3",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/"
+    },
+    "referencePublication": {
+        "@type": "ScholarlyArticle",
+        "author": [
+            {
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "Huawei"
+                },
+                "familyName": "Kirchhoff",
+                "givenName": "Holger"
+            },
+            {
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "Centre for Digital Music, Queen Mary University of London"
+                },
+                "familyName": "Benetos",
+                "givenName": "Emmanouil"
+            },
+            {
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "Centre for Digital Music, Queen Mary University of London"
+                },
+                "familyName": "Chang",
+                "givenName": "Sungkyun"
+            },
+            {
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "Centre for Digital Music, Queen Mary University of London"
+                },
+                "familyName": "Dixon",
+                "givenName": "Simon"
+            }
+        ],
+        "datePublished": "2024-07-05",
+        "identifier": "10.48550/arXiv.2407.04822",
+        "name": "YourMT3+: Multi-instrument Music Transcription with Enhanced Transformer Architectures and Cross-dataset Stem Augmentation",
+        "url": "https://doi.org/10.48550/arXiv.2407.04822"
+    }
+}

@@ -1,0 +1,88 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://github.com/britishlibrary> a sdo:Organization .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/> ;
+    sdo:author ( <https://github.com/britishlibrary> <https://www.ccpahc.ac.uk/resources/community-codes/stub/f29247370cabe612> ) ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/00bd3df97673351c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/08d4d228d2c07f8b>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/0949be0dbb8379cd>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/0e549889f12c0a60>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1f777876347f4429>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1fe1120683a0750d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/28d5ca4ad7ebcc54>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/2f67da0eb1729d65>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/32c530535999bcfa>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/395a92ca9a2d72ac>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3b23b53281c91b17>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3e65b66871002098>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4441313c421bbc4e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/45d4bf2ab12aa393>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/465037f7884eddb5>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/47c08b18abfd43fc>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4d5c47be1e89c229>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4dfd0508b8c03838>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/5453c7f24e7fdf7f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/549e307c298b604f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/54a155c796279780>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/55b24f495f1872c0>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/57ac6a73aa245f36>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/58f10d85b77b7e44>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6378896c05e32a43>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/646af164cd8fe27c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/653900719f0f00e5>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/65e2cb1637f8e4e7>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6660191ff3e0f153>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6b572eef80a4cd5b>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6b8566e4fb5d3ad1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6cc0eace8b91a8d7>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6e2c94f0777b8c68>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/703662ac2297c101>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/719c33a34338c4dd>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/71edf6ee2485960f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/74e3dbe70b60b1d8>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7b82d619a94964ad>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/83bba150e5585655>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/84d37fc3ebf76914>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/85a89c934c9bd73f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/8c064a344db56451>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/8f08ef107da3f468>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/9d3f7506d4c87586>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/9df32e16cee57bc3>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/a0de84fc27feddc8>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/a54ec9b5ed1245d1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/af3887ba9e135cc0>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/b3d2fdd776f377d4>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/b85236e11b675f76>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ba606be4feb1f02c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c073064ec64fe12b>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c2ab4baf68fb05fa>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c49db4c43a69adf1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c926d25ab01057e1>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c9636def3a2ddfb9>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d0cc99e1de5b950a>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d18b200362813bb5>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d2d91f47c1a0530b>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d782aa3a89b5e3fc>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d91cda990c20a572>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/db0e0dc3736fc249>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/dd8177e924f6a8b6>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/dea20d3577088664>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/e1359c5d2098f326>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/e25a28e0c71cb748>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/eb80b100f0ced688>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/eb97ccec40822849>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/f1563908778b4486>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/f7683255c3270628>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/fca32a31c6219e4e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/fdefc70d2e0bb4b2>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/feabdcb347357937> ;
+    codemeta:issueTracker <https://github.com/britishlibrary/Incunabula-Catalogue-Entry-Detection/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/f29247370cabe612> a sdo:Person .
+

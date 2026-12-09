@@ -1,0 +1,115 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@id": "https://orcid.org/0009-0003-9880-5404",
+            "@type": "Person",
+            "affiliation": [
+                {
+                    "@type": "Organization",
+                    "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
+                },
+                {
+                    "@type": "Organization",
+                    "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                }
+            ],
+            "familyName": "Mahoney",
+            "givenName": "David"
+        }
+    ],
+    "codeRepository": "https://github.com/overbrowsing/wasteback-machine",
+    "dateCreated": "2025-09-02",
+    "description": "JavaScript library for measuring archived web pages.",
+    "funder": {
+        "@type": "Organization",
+        "name": "EADH"
+    },
+    "identifier": "wasteback-machine",
+    "issueTracker": "https://github.com/overbrowsing/wasteback-machine/issues",
+    "keywords": [
+        "internet-archive",
+        "memento",
+        "wayback-machine",
+        "web-archives",
+        "webpage-metrics",
+        "website-analysis"
+    ],
+    "license": {
+        "@id": "http://spdx.org/licenses/Apache-2.0",
+        "name": "Apache License 2"
+    },
+    "name": "wasteback-machine",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/"
+    },
+    "programmingLanguage": "JavaScript",
+    "referencePublication": {
+        "@type": "ScholarlyArticle",
+        "author": [
+            {
+                "@id": "https://orcid.org/0009-0003-9880-5404",
+                "@type": "Person",
+                "affiliation": [
+                    {
+                        "@type": "Organization",
+                        "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
+                    },
+                    {
+                        "@type": "Organization",
+                        "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                    }
+                ],
+                "familyName": "Mahoney",
+                "givenName": "David"
+            },
+            {
+                "@id": "https://orcid.org/0000-0002-0914-2975",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                },
+                "familyName": "Lee",
+                "givenName": "John"
+            },
+            {
+                "@id": "https://orcid.org/0000-0001-6496-3197",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                },
+                "familyName": "Terras",
+                "givenName": "Melissa"
+            },
+            {
+                "@id": "https://orcid.org/0000-0001-6835-2529",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                },
+                "familyName": "Zeller",
+                "givenName": "Frauke"
+            }
+        ],
+        "datePublished": "2025-11-11",
+        "identifier": "10.1371/journal.pclm.0000767",
+        "name": "Sustainable Web Design: Policy Recommendations for Mitigating the Environmental Impact of United Nations' Websites",
+        "url": "https://doi.org/10.1371/journal.pclm.0000767"
+    },
+    "softwareRequirements": [
+        "@tgwf/co2@^0.16.9",
+        "jsdom@^26.1.0"
+    ]
+}

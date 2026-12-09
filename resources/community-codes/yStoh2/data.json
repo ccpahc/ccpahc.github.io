@@ -1,0 +1,103 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@id": "https://orcid.org/0000-0003-3426-8200",
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Digital Humanities, King’s College London, London, United Kingdom"
+            },
+            "familyName": "McGillivray",
+            "givenName": "Barbara"
+        },
+        {
+            "@id": "https://orcid.org/0000-0002-1551-7438",
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Istituto di Linguistica Computazionale, Consiglio Nazionale delle Ricerche, Pisa, Italy"
+            },
+            "familyName": "Khan",
+            "givenName": "Anas Fahad"
+        },
+        {
+            "@id": "https://orcid.org/0000-0002-5060-3307",
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
+            },
+            "familyName": "Marongiu",
+            "givenName": "Paola"
+        }
+    ],
+    "codeRepository": "https://marketplace.sshopencloud.eu/workflow/yStoh2",
+    "dateCreated": "2023-10-27",
+    "description": "This workflow describes the stages of a research process on lexical semantic change, specifically in the field of lexicology. The type of researcher to whom this workflow is addressed is a lexicologist interested in the study of a specific semantic or lexical field. For instance, a lexicologist studying Latin might be interested in semantic lexical changes related to large-scale social and historical events, such as the advent of Christianity. Technical languages (e.g. medical, legal, mathematical lexicon) also offer various examples of lexical semantic change: a lexicologist might study how words in Latin and/or Ancient Greek medical lexicon have changed their meaning from a more general to a more specialised one. Each step of this workflow provides examples of resources for lexical semantic change research in Latin and Ancient Greek, but it can be applied to any language that has similar resources.\n\nBackground. Starting with a specific semantic field and a list of words associated with it, the lexicologist needs to determine which words have changed their meaning and which new senses they have acquired or lost, or which of their meanings have undergone some type of semantic change. This type of study can be carried out by using various resources, including those already available in the Social Sciences and Humanities (SSH) Open Marketplace as well as in CLARIN-ERIC. However, these resources are currently scattered across different CLARIN Resource Families, and do not have enough visibility for people who work on lexical semantic change in different fields. This workflow aims at bringing together such resources in a coherent research process, by taking the work of a lexicologist as a use-case.",
+    "identifier": "yStoh2",
+    "keywords": [
+        "Discovering",
+        "Extracting",
+        "Historical Linguistics",
+        "ancient greek",
+        "latin",
+        "semantic",
+        "semantic-change"
+    ],
+    "license": {
+        "@id": "http://spdx.org/licenses/CC-BY-4.0"
+    },
+    "name": "Semantic change analysis for lexicological studies",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/"
+    },
+    "referencePublication": {
+        "@type": "ScholarlyArticle",
+        "author": [
+            {
+                "@id": "https://orcid.org/0000-0003-3426-8200",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "Department of Digital Humanities, King’s College London, London, United Kingdom"
+                },
+                "familyName": "McGillivray",
+                "givenName": "Barbara"
+            },
+            {
+                "@id": "https://orcid.org/0000-0002-1551-7438",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "Istituto di Linguistica Computazionale, Consiglio Nazionale delle Ricerche, Pisa, Italy"
+                },
+                "familyName": "Khan",
+                "givenName": "Anas Fahad"
+            },
+            {
+                "@id": "https://orcid.org/0000-0002-5060-3307",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
+                },
+                "familyName": "Marongiu",
+                "givenName": "Paola"
+            }
+        ],
+        "datePublished": "2024-01-30",
+        "identifier": "10.5334/johd.179",
+        "name": "Multilingual Workflows for Semantic Change Research",
+        "url": "https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.179"
+    }
+}

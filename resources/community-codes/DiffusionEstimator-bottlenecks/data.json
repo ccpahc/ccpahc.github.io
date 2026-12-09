@@ -1,0 +1,38 @@
+{
+    "@context": [
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
+        "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
+        "https://schema.org",
+        "https://w3id.org/software-types/2.0.0"
+    ],
+    "@id": "https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/",
+    "@type": "SoftwareSourceCode",
+    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "author": [
+        {
+            "@id": "https://github.com/matildaperuzzo",
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Oxford University"
+            },
+            "familyName": "Peruzzo",
+            "givenName": "Matilda"
+        }
+    ],
+    "codeRepository": "https://github.com/matildaperuzzo/DiffusionEstimator",
+    "dateCreated": "2024-08-09",
+    "description": "A diffusion process implemented in src/run_model. It consists of a Monte Carlo simulation of a diffusive process where the speed of diffusion is spatially dependent. The process is then averaged over many runs.\nThe result of the diffusive process is the matrix A of dimensions size_x X size_y X n. time steps. Each entry gives the probability of the diffusion having reached point x,y at time t.\nFor each individual run an error is obtained by calculating MSE with respect to the original dataset.\nrun_model.m returns a result object which contains errors and the matrix A for the run.\n \n",
+    "identifier": "DiffusionEstimator-bottlenecks",
+    "issueTracker": "https://github.com/matildaperuzzo/DiffusionEstimator/issues",
+    "license": {
+        "@id": "http://spdx.org/licenses/MIT",
+        "name": "MIT"
+    },
+    "name": "DiffusionEstimator",
+    "owl:sameAs": {
+        "@id": "https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/"
+    },
+    "programmingLanguage": "MATLAB"
+}
