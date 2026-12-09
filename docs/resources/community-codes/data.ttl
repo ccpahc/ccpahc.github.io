@@ -262,15 +262,20 @@ stype:executableName a rdf:Property ;
     sdo:familyName "Samaroudi" ;
     sdo:givenName "Myrsini" .
 
+<https://orcid.org/0000-0002-8255-9937> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/2db810ce91ec6a11> ;
+    sdo:familyName "Chester-Kadwell" ;
+    sdo:givenName "Mary" .
+
 <https://orcid.org/0000-0002-8679-1602> a sdo:Person ;
     sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/251863feb2f7384b> ;
     sdo:familyName "Rodriguez Echavarria" ;
     sdo:givenName "Karina" .
 
-<https://orcid.org/0000-0002-9877-7496> a sdo:Person ;
-    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/a6c23eb6117cc9c6> ;
-    sdo:familyName "Chavez" ;
-    sdo:givenName "Daniel" .
+<https://orcid.org/0000-0003-4284-8432> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/2db810ce91ec6a11> ;
+    sdo:familyName "Noël" ;
+    sdo:givenName "Geoffroy" .
 
 sdo:WebSite rdfs:label "Website" ;
     rdfs:comment "A set of related web pages" .
@@ -1177,6 +1182,32 @@ API specification are described in
     codemeta:developmentStatus <https://www.repostatus.org/#active> ;
     codemeta:issueTracker <https://github.com/kingsdigitallab/framesense/issues> .
 
+<https://www.ccpahc.ac.uk/resources/community-codes/kdl-vqa/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/kdl-vqa/> ;
+    sdo:applicationCategory "Computer Vision" ;
+    sdo:author ( <https://orcid.org/0000-0003-4284-8432> ) ;
+    sdo:codeRepository "https://github.com/kingsdigitallab/kdl-vqa.git" ;
+    sdo:contributor ( <https://orcid.org/0000-0002-9877-7496> <https://orcid.org/0000-0002-8255-9937> ) ;
+    sdo:dateCreated "2024-10-01" ;
+    sdo:dateModified "2025-06-18" ;
+    sdo:datePublished "2024-10-01" ;
+    sdo:description "BVQA is a python command line tool that lets you ask a series of predefined questions to a vision language model (VLM) about a collection of images. It saves the answers in json files (one file per image)." ;
+    sdo:downloadUrl "https://github.com/kingsdigitallab/kdl-vqa/archive/refs/tags/v1.1.0.tar.gz" ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/cee419af02a0e2f9> ;
+    sdo:identifier "kdl-vqa" ;
+    sdo:keywords "vision-language-model",
+        "visual-question-answering" ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:name "BVQA" ;
+    sdo:operatingSystem "Linux" ;
+    sdo:programmingLanguage "HTML",
+        "Python 3",
+        "bash" ;
+    sdo:softwareRequirements "https://github.com/kingsdigitallab/kdl-vqa/tree/main/requirements" ;
+    sdo:version "1.1.0" ;
+    codemeta:developmentStatus <https://www.repostatus.org/#active> ;
+    codemeta:issueTracker <https://github.com/kingsdigitallab/kdl-vqa/issues> .
+
 <https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/> ;
     sdo:applicationCategory "SoftwareSourceCode" ;
@@ -1378,6 +1409,9 @@ API specification are described in
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/1a8838b6a7e3771a> sdo:name "google-api-services-analytics" ;
     sdo:version "v3-rev145-1.23.0" .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/1b84dc61939207d9> a sdo:Organization ;
+    sdo:name "Department of Digital Humanities, King's College London" .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/1b892dd7c3d4b7e0> sdo:name "grpc-context" ;
     sdo:version "1.73.0" .
@@ -2143,6 +2177,9 @@ API specification are described in
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/ce9157011b5a692d> sdo:name "bcutil-jdk18on" ;
     sdo:version "${bouncycastle.version}" .
 
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/cee419af02a0e2f9> a sdo:Organization ;
+    sdo:name "King's College London" .
+
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/cfcbdc62f0b056a3> a sdo:Person ;
     sdo:familyName "Wang" ;
     sdo:givenName "Zihao" .
@@ -2453,12 +2490,6 @@ Background. Starting with a specific semantic field and a list of words associat
     sdo:name "Semantic change analysis for lexicological studies" ;
     codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/ab686dc42da65572> .
 
-<https://www.repostatus.org/#active> a skos:Concept ;
-    og:image "https://www.repostatus.org/badges/latest/active.svg" ;
-    skos:definition "The project has reached a stable, usable state and is being actively developed." ;
-    skos:inScheme "https://www.repostatus.org" ;
-    skos:prefLabel "Active" .
-
 <http://spdx.org/licenses/BSD-3-Clause> sdo:name "BSD-3-Clause" .
 
 <https://github.com/britishlibrary> a sdo:Organization ;
@@ -2478,6 +2509,13 @@ Background. Starting with a specific semantic field and a list of words associat
     sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/e7e11559eecb5ff1> ;
     sdo:familyName "Marongiu" ;
     sdo:givenName "Paola" .
+
+<https://orcid.org/0000-0002-9877-7496> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/1b84dc61939207d9>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/a6c23eb6117cc9c6> ;
+    sdo:familyName "Chavez",
+        "Chávez Heras" ;
+    sdo:givenName "Daniel" .
 
 <https://orcid.org/0000-0003-2478-6151> a sdo:Person ;
     sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/74d411690a0cdea4> ;
@@ -2507,6 +2545,9 @@ Background. Starting with a specific semantic field and a list of words associat
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/2cd164d5ef00acb6> a sdo:Person ;
     sdo:familyName "Pinto" ;
     sdo:givenName "David M. S." .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/2db810ce91ec6a11> a sdo:Organization ;
+    sdo:name "King's Digital Lab, King's College London" .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/41803b2d3babb30f> a sdo:Person ;
     sdo:familyName "Dutta" ;
@@ -2542,6 +2583,12 @@ Background. Starting with a specific semantic field and a list of words associat
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/ced70a423b169d7f> a sdo:Organization ;
     sdo:name "University of Sheffield" .
+
+<https://www.repostatus.org/#active> a skos:Concept ;
+    og:image "https://www.repostatus.org/badges/latest/active.svg" ;
+    skos:definition "The project has reached a stable, usable state and is being actively developed." ;
+    skos:inScheme "https://www.repostatus.org" ;
+    skos:prefLabel "Active" .
 
 <https://orcid.org/0000-0003-0722-3074> a sdo:Person ;
     sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/44a3c5920ac906e3> ;
