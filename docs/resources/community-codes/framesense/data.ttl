@@ -2,14 +2,28 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix sdo: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
-<https://github.com/kingsdigitallab> a sdo:Organization .
+<https://github.com/geoffroy-noel-ddh> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/55b49cea3a0924bd> .
+
+<https://orcid.org/0000-0002-9877-7496> sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/a6c23eb6117cc9c6> .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/framesense/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/framesense/> ;
-    sdo:author ( <https://github.com/kingsdigitallab> ) ;
+    sdo:author ( <https://github.com/geoffroy-noel-ddh> <https://kdl.kcl.ac.uk/> ) ;
+    sdo:contributor [ rdf:first <https://orcid.org/0000-0002-9877-7496> ] ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/44a3c5920ac906e3> ;
     sdo:license <http://spdx.org/licenses/MIT> ;
     sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/0e6d562aa2025677>,
         <https://www.ccpahc.ac.uk/resources/community-codes/stub/ade777b1187f943d> ;
+    codemeta:developmentStatus <https://www.repostatus.org/#active> ;
     codemeta:issueTracker <https://github.com/kingsdigitallab/framesense/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/55b49cea3a0924bd> a sdo:Organization .
+
+<https://www.repostatus.org> a skos:ConceptScheme .
+
+<https://www.repostatus.org/#active> a skos:Concept ;
+    skos:inScheme <https://www.repostatus.org> .
 

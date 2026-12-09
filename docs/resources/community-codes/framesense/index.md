@@ -1,5 +1,5 @@
 ---
-title: "framesense"
+title: "FrameSense"
 description: "A modular command-line tool to process video collections."
 render_macros: false
 codemeta_fragment: "framesense.html"

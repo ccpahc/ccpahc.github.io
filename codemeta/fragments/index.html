@@ -48,6 +48,9 @@
 <div class="tab-panel" id="filters"><p class="cm2h-filters-title">Filters</p>
 <button x-on:click="clear_filters()">Clear all filters ▼</button>
 
+<ul><li><label>Development status</label><ul>
+<li title="The project has reached a stable, usable state and is being actively developed."><input id="developmentstatus_ef331e50d38b6a8f94d97110e57c9a8d" type="checkbox" x-data="{ slug: 'developmentstatus_ef331e50d38b6a8f94d97110e57c9a8d' }" x-on:click="toggle_filter(slug)"/> <label for="developmentstatus_ef331e50d38b6a8f94d97110e57c9a8d">Active</label></li>
+</ul></li></ul>
 
 <ul><li><label>Category (unassorted schemes)</label><ul>
 <li title="no further description available"><input id="category_archaeology" type="checkbox" x-data="{ slug: 'category_archaeology' }" x-on:click="toggle_filter(slug)"/> <label for="category_archaeology">Archaeology</label></li>
@@ -106,7 +109,6 @@
 <li title="no further description available"><input id="keywords_philosophy" type="checkbox" x-data="{ slug: 'keywords_philosophy' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_philosophy">philosophy</label></li>
 <li title="no further description available"><input id="keywords_point_cloud" type="checkbox" x-data="{ slug: 'keywords_point_cloud' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_point_cloud">point-cloud</label></li>
 <li title="no further description available"><input id="keywords_printers_ornaments" type="checkbox" x-data="{ slug: 'keywords_printers_ornaments' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_printers_ornaments">printers-ornaments</label></li>
-<li title="no further description available"><input id="keywords_reusable" type="checkbox" x-data="{ slug: 'keywords_reusable' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_reusable">reusable</label></li>
 <li title="no further description available"><input id="keywords_semantic" type="checkbox" x-data="{ slug: 'keywords_semantic' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_semantic">semantic</label></li>
 <li title="no further description available"><input id="keywords_semantic_change" type="checkbox" x-data="{ slug: 'keywords_semantic_change' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_semantic_change">semantic-change</label></li>
 <li title="no further description available"><input id="keywords_simulation" type="checkbox" x-data="{ slug: 'keywords_simulation' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_simulation">simulation</label></li>
@@ -629,7 +631,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/framesense/" class="card softwaresourcecode" id="framesense" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_reusable', 'keywords_video_processing', 'keywords_command_line_tool']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'developmentstatus': ['developmentstatus_ef331e50d38b6a8f94d97110e57c9a8d'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_video_processing', 'keywords_command_line_tool']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -638,6 +640,9 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 <div class="developmentStatus">
 <ul>
+<li>
+<a href="https://www.repostatus.org/#active" rel="codemeta:developmentStatus"><img alt="Active: The project has reached a stable, usable state and is being actively developed." src="https://www.repostatus.org/badges/latest/active.svg" title="Active: The project has reached a stable, usable state and is being actively developed."/></a>
+</li>
 </ul>
 </div>
 </div>
@@ -647,16 +652,23 @@ run_model.m returns a result object which contains errors and the matrix A for t
 <span class="name" property="schema:name">
 <a href="framesense/" title="Go to the overview page for this tool">
 
-            framesense
+            FrameSense
 
             </a>
 </span>
 <span class="version">
+<span property="schema:version">1.0.0
 </span>
-</h2>
+</span></h2>
 <div class="author">
 <ul>
-<li> <span about="https://github.com/kingsdigitallab" typeof="https://schema.org/Organization">
+<li> <span about="https://github.com/geoffroy-noel-ddh" typeof="https://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Geoffroy</span>
+<span property="schema:familyName">Noël</span>
+</span>
+</li>
+<li> <span about="https://kdl.kcl.ac.uk/" typeof="https://schema.org/Organization">
 <i class="fa fa-users"></i> 
                                  <span property="schema:name">King's Digital Lab</span>
 </span>
@@ -674,12 +686,12 @@ run_model.m returns a result object which contains errors and the matrix A for t
 <div class="keywords">
 <i class="fa fa-tags" title="Keywords"></i> <ul>
 <li property="schema:keywords">command-line-tool</li>
-<li property="schema:keywords">reusable</li>
 <li property="schema:keywords">video-processing</li>
 </ul>
 </div>
 <div class="minilinks">
 <a href="http://spdx.org/licenses/MIT"><i class="fa fa-copyright" title="License: MIT"></i></a>
+<i class="fa fa-dollar-sign" title="Funding: King's College London"></i>
 </div>
 </div>
 <div class="links">
@@ -690,6 +702,9 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 <div class="dateCreated">
         Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2025-06-17</span>
+</div>
+<div class="dateModified">
+        Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2026-05-04</span>
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/" class="card softwaresourcecode" id="British-Library-Catalogue-Entry-Detection" typeof="schema:SoftwareSourceCode" x-data="{
