@@ -630,6 +630,8 @@ Notably, `uv` managed installations of python are not currently usable with `pol
         "pyyaml",
         "ttkthemes" ;
     sdo:version "v0.2.1" ;
+    codemeta:contIntegration <https://raw.githubusercontent.com/bryonymoody/PolyChron/main/.github/workflows/format.yml> ;
+    codemeta:continuousIntegration <https://raw.githubusercontent.com/bryonymoody/PolyChron/main/.github/workflows/format.yml> ;
     codemeta:documentation <https://www.ccpahc.ac.uk/resources/community-codes/stub/71ac39c6c4b654dc> ;
     codemeta:issueTracker <https://github.com/bryonymoody/PolyChron/issues> ;
     codemeta:readme <https://github.com/bryonymoody/PolyChron/blob/main/README.md> ;
