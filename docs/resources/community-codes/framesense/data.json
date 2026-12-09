@@ -8,7 +8,7 @@
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/framesense/",
     "@type": "SoftwareSourceCode",
-    "applicationCategory": "SoftwareSourceCode",
+    "applicationCategory": "Video Analysis",
     "author": [
         {
             "@id": "https://kdl.kcl.ac.uk/",
@@ -31,16 +31,10 @@
         {
             "@id": "https://orcid.org/0000-0002-9877-7496",
             "@type": "Person",
-            "affiliation": [
-                {
-                    "@type": "Organization",
-                    "name": "Department of Digital Humanities, King's College London"
-                },
-                {
-                    "@type": "Organization",
-                    "name": "Department of Digital Humanities, King's College London"
-                }
-            ],
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Department of Digital Humanities, King's College London"
+            },
             "familyName": [
                 "Chavez",
                 "Chávez Heras"

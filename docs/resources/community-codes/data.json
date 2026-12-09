@@ -26,25 +26,6 @@
             "codeRepository": "https://github.com/kingsdigitallab/kdl-vqa.git",
             "contributor": [
                 {
-                    "@id": "https://orcid.org/0000-0002-9877-7496",
-                    "@type": "Person",
-                    "affiliation": [
-                        {
-                            "@type": "Organization",
-                            "name": "Department of Digital Humanities, King's College London"
-                        },
-                        {
-                            "@type": "Organization",
-                            "name": "Department of Digital Humanities, King's College London"
-                        }
-                    ],
-                    "familyName": [
-                        "Chavez",
-                        "Chávez Heras"
-                    ],
-                    "givenName": "Daniel"
-                },
-                {
                     "@id": "https://orcid.org/0000-0002-8255-9937",
                     "@type": "Person",
                     "affiliation": {
@@ -53,6 +34,19 @@
                     },
                     "familyName": "Chester-Kadwell",
                     "givenName": "Mary"
+                },
+                {
+                    "@id": "https://orcid.org/0000-0002-9877-7496",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Department of Digital Humanities, King's College London"
+                    },
+                    "familyName": [
+                        "Chavez",
+                        "Chávez Heras"
+                    ],
+                    "givenName": "Daniel"
                 }
             ],
             "dateCreated": "2024-10-01",
@@ -98,7 +92,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "3D Point Cloud Processing",
             "author": [
                 {
                     "@id": "https://github.com/CloudCompare",
@@ -138,7 +132,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Spatial Diffusion Modelling",
             "author": [
                 {
                     "@id": "https://github.com/matildaperuzzo",
@@ -169,7 +163,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Digital Scholarly Editing",
             "author": [
                 {
                     "@id": "https://github.com/DelphDem",
@@ -282,7 +276,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/framesense/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode",
+            "applicationCategory": "Video Analysis",
             "author": [
                 {
                     "@id": "https://kdl.kcl.ac.uk/",
@@ -305,16 +299,10 @@
                 {
                     "@id": "https://orcid.org/0000-0002-9877-7496",
                     "@type": "Person",
-                    "affiliation": [
-                        {
-                            "@type": "Organization",
-                            "name": "Department of Digital Humanities, King's College London"
-                        },
-                        {
-                            "@type": "Organization",
-                            "name": "Department of Digital Humanities, King's College London"
-                        }
-                    ],
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Department of Digital Humanities, King's College London"
+                    },
                     "familyName": [
                         "Chavez",
                         "Chávez Heras"
@@ -370,7 +358,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Library Catalogue Digitisation",
             "author": [
                 {
                     "@id": "https://github.com/britishlibrary",
@@ -701,7 +689,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode",
+            "applicationCategory": "OCR Correction",
             "author": [
                 {
                     "@id": "https://github.com/Shef-AIRE",
@@ -792,7 +780,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Image Classification",
             "author": [
                 {
                     "@id": "https://github.com/karina-rodriguez",
@@ -878,7 +866,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/peripleo/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode",
+            "applicationCategory": "Geospatial Visualisation",
             "author": [
                 {
                     "@id": "https://github.com/britishlibrary",
@@ -1072,7 +1060,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Historical Linguistics",
             "author": [
                 {
                     "@id": "https://orcid.org/0000-0003-3426-8200",
@@ -1168,7 +1156,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Visual Search",
             "author": [
                 {
                     "@type": "Person",
@@ -1246,7 +1234,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/WISE/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Audiovisual Search",
             "author": [
                 {
                     "@type": "Person",
@@ -1407,7 +1395,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Music Transcription",
             "author": [
                 {
                     "@id": "https://github.com/mimbres",
@@ -1483,7 +1471,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YuE/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Music Generation",
             "author": [
                 {
                     "@id": "https://m-a-p.ai/",
@@ -1842,7 +1830,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/amads/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Music Analysis",
             "author": [
                 {
                     "@type": "Person",
@@ -1964,7 +1952,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode",
+            "applicationCategory": "Research Data Repository",
             "author": [
                 {
                     "@id": "https://github.com/ufal",
@@ -2506,7 +2494,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Epistemology",
             "author": [
                 {
                     "@id": "https://orcid.org/0000-0003-2478-6151",
@@ -2649,7 +2637,7 @@
         {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/",
             "@type": "SoftwareSourceCode",
-            "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+            "applicationCategory": "Web Archive Analysis",
             "author": [
                 {
                     "@id": "https://orcid.org/0009-0003-9880-5404",

@@ -8,7 +8,7 @@
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YuE/",
     "@type": "SoftwareSourceCode",
-    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "applicationCategory": "Music Generation",
     "author": [
         {
             "@id": "https://m-a-p.ai/",

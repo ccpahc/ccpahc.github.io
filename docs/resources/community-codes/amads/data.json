@@ -8,7 +8,7 @@
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/amads/",
     "@type": "SoftwareSourceCode",
-    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "applicationCategory": "Music Analysis",
     "author": [
         {
             "@type": "Person",

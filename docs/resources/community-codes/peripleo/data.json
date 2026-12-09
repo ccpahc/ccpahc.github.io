@@ -8,7 +8,7 @@
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/peripleo/",
     "@type": "SoftwareSourceCode",
-    "applicationCategory": "SoftwareSourceCode",
+    "applicationCategory": "Geospatial Visualisation",
     "author": [
         {
             "@id": "https://github.com/britishlibrary",

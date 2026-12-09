@@ -8,7 +8,7 @@
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/",
     "@type": "SoftwareSourceCode",
-    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "applicationCategory": "Music Transcription",
     "author": [
         {
             "@id": "https://github.com/mimbres",

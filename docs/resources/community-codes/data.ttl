@@ -263,7 +263,7 @@ stype:executableName a rdf:Property ;
     sdo:givenName "Myrsini" .
 
 <https://orcid.org/0000-0002-8255-9937> a sdo:Person ;
-    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/2db810ce91ec6a11> ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/55b49cea3a0924bd> ;
     sdo:familyName "Chester-Kadwell" ;
     sdo:givenName "Mary" .
 
@@ -273,7 +273,7 @@ stype:executableName a rdf:Property ;
     sdo:givenName "Karina" .
 
 <https://orcid.org/0000-0003-4284-8432> a sdo:Person ;
-    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/2db810ce91ec6a11> ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/55b49cea3a0924bd> ;
     sdo:familyName "Noël" ;
     sdo:givenName "Geoffroy" .
 
@@ -295,7 +295,7 @@ codemeta: a <https://www.ccpahc.ac.uk/resources/community-codes/@id>,
 
 <https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Image Classification" ;
     sdo:author ( <https://github.com/karina-rodriguez> ) ;
     sdo:codeRepository "https://github.com/karina-rodriguez/MLclassification-archives" ;
     sdo:dateCreated "2025-12-16" ;
@@ -328,7 +328,7 @@ codemeta: a <https://www.ccpahc.ac.uk/resources/community-codes/@id>,
 
 <https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Library Catalogue Digitisation" ;
     sdo:author ( <https://github.com/britishlibrary> <https://www.ccpahc.ac.uk/resources/community-codes/stub/f29247370cabe612> ) ;
     sdo:codeRepository "https://github.com/britishlibrary/Incunabula-Catalogue-Entry-Detection" ;
     sdo:dateCreated "2023-04-24" ;
@@ -424,7 +424,7 @@ The content repo for the binder notebook is https://github.com/harrylloyd-bl/dhn
 
 <https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "3D Point Cloud Processing" ;
     sdo:author ( <https://github.com/CloudCompare> ) ;
     sdo:codeRepository "https://github.com/CloudCompare/CloudCompare" ;
     sdo:dateCreated "2012-11-06" ;
@@ -479,7 +479,7 @@ Bug fixes:
 
 <https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Spatial Diffusion Modelling" ;
     sdo:author ( <https://github.com/matildaperuzzo> ) ;
     sdo:codeRepository "https://github.com/matildaperuzzo/DiffusionEstimator" ;
     sdo:dateCreated "2024-08-09" ;
@@ -497,7 +497,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
 
 <https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Digital Scholarly Editing" ;
     sdo:author ( <https://github.com/DelphDem> ) ;
     sdo:codeRepository "https://github.com/DelphDem/Ed2TEI" ;
     sdo:dateCreated "2024-10-01" ;
@@ -644,7 +644,7 @@ Notably, `uv` managed installations of python are not currently usable with `pol
 
 <https://www.ccpahc.ac.uk/resources/community-codes/WISE/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/WISE/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Audiovisual Search" ;
     sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/62654834cb36dddb> <https://www.ccpahc.ac.uk/resources/community-codes/stub/52493ed71a3bb840> <https://www.ccpahc.ac.uk/resources/community-codes/stub/2cd164d5ef00acb6> <https://www.ccpahc.ac.uk/resources/community-codes/stub/1c8bcc7df6d0cc0c> <https://www.ccpahc.ac.uk/resources/community-codes/stub/41803b2d3babb30f> ) ;
     sdo:codeRepository "https://gitlab.com/vgg/wise/wise" ;
     sdo:dateModified "2025-02-04" ;
@@ -724,7 +724,7 @@ Miscellaneous:
 
 <https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Music Transcription" ;
     sdo:author ( <https://github.com/mimbres> ) ;
     sdo:codeRepository "https://huggingface.co/spaces/mimbres/YourMT3/tree/main" ;
     sdo:dateCreated "2022-11-28" ;
@@ -739,7 +739,7 @@ Miscellaneous:
 
 <https://www.ccpahc.ac.uk/resources/community-codes/YuE/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/YuE/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Music Generation" ;
     sdo:author ( <https://m-a-p.ai/> ) ;
     sdo:codeRepository "https://github.com/multimodal-art-projection/YuE" ;
     sdo:dateCreated "2025-01-23" ;
@@ -777,7 +777,7 @@ Miscellaneous:
 
 <https://www.ccpahc.ac.uk/resources/community-codes/amads/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/amads/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Music Analysis" ;
     sdo:author ( <https://github.com/music-computing> <https://orcid.org/0000-0003-0722-3074> <https://www.ccpahc.ac.uk/resources/community-codes/stub/56eacdcd77e10075> ) ;
     sdo:codeRepository "https://github.com/music-computing/amads" ;
     sdo:contributor ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/afdcae775f8b8924> ) ;
@@ -812,7 +812,7 @@ Miscellaneous:
 
 <https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/> ;
-    sdo:applicationCategory "SoftwareSourceCode" ;
+    sdo:applicationCategory "Research Data Repository" ;
     sdo:author ( <https://github.com/ufal> ) ;
     sdo:codeRepository "https://github.com/ufal/clarin-dspace" ;
     sdo:dateCreated "2015-04-03" ;
@@ -1060,7 +1060,7 @@ docker compose -p proj_name exec dspacedb psql --username=dspace
 
 <https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Visual Search" ;
     sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/c938bca00f0a6645> <https://www.ccpahc.ac.uk/resources/community-codes/stub/b4ede62306b8fc43> <https://www.ccpahc.ac.uk/resources/community-codes/stub/45aa9a07d8ae71e8> <https://www.ccpahc.ac.uk/resources/community-codes/stub/1f6d7e12b1e9c0a6> <https://www.ccpahc.ac.uk/resources/community-codes/stub/897f478e3e5f6cd3> <https://www.ccpahc.ac.uk/resources/community-codes/stub/ea2c752997a549d6> ) ;
     sdo:codeRepository "https://gitlab.com/vgg/vise" ;
     sdo:datePublished "2021-06-14" ;
@@ -1159,7 +1159,7 @@ API specification are described in
 
 <https://www.ccpahc.ac.uk/resources/community-codes/framesense/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/framesense/> ;
-    sdo:applicationCategory "SoftwareSourceCode" ;
+    sdo:applicationCategory "Video Analysis" ;
     sdo:author ( <https://github.com/geoffroy-noel-ddh> <https://kdl.kcl.ac.uk/> ) ;
     sdo:codeRepository "https://github.com/kingsdigitallab/framesense" ;
     sdo:contributor ( <https://orcid.org/0000-0002-9877-7496> ) ;
@@ -1193,7 +1193,7 @@ API specification are described in
     sdo:datePublished "2024-10-01" ;
     sdo:description "BVQA is a python command line tool that lets you ask a series of predefined questions to a vision language model (VLM) about a collection of images. It saves the answers in json files (one file per image)." ;
     sdo:downloadUrl "https://github.com/kingsdigitallab/kdl-vqa/archive/refs/tags/v1.1.0.tar.gz" ;
-    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/cee419af02a0e2f9> ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/44a3c5920ac906e3> ;
     sdo:identifier "kdl-vqa" ;
     sdo:keywords "vision-language-model",
         "visual-question-answering" ;
@@ -1210,7 +1210,7 @@ API specification are described in
 
 <https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/> ;
-    sdo:applicationCategory "SoftwareSourceCode" ;
+    sdo:applicationCategory "OCR Correction" ;
     sdo:author ( <https://github.com/Shef-AIRE> ) ;
     sdo:codeRepository "https://github.com/Shef-AIRE/llms_post-ocr_correction" ;
     sdo:dateCreated "2024-06-20" ;
@@ -1243,7 +1243,7 @@ API specification are described in
 
 <https://www.ccpahc.ac.uk/resources/community-codes/peripleo/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/peripleo/> ;
-    sdo:applicationCategory "SoftwareSourceCode" ;
+    sdo:applicationCategory "Geospatial Visualisation" ;
     sdo:author ( <https://github.com/britishlibrary> ) ;
     sdo:codeRepository "https://github.com/britishlibrary/peripleo" ;
     sdo:contributor ( <https://github.com/docuracy> <https://github.com/rsimon> <https://github.com/thegsi> ) ;
@@ -1263,7 +1263,7 @@ API specification are described in
 
 <https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Epistemology" ;
     sdo:author ( <https://github.com/alexandroskoliousis> <https://github.com/amil-m> <https://orcid.org/0000-0003-2478-6151> <https://github.com/Prudhvivuda> <https://github.com/sudopluto> <https://github.com/PujithaSaiTulasi> ) ;
     sdo:codeRepository "https://github.com/alexandroskoliousis/polygraphs" ;
     sdo:dateCreated "2021-04-16" ;
@@ -1409,9 +1409,6 @@ API specification are described in
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/1a8838b6a7e3771a> sdo:name "google-api-services-analytics" ;
     sdo:version "v3-rev145-1.23.0" .
-
-<https://www.ccpahc.ac.uk/resources/community-codes/stub/1b84dc61939207d9> a sdo:Organization ;
-    sdo:name "Department of Digital Humanities, King's College London" .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/1b892dd7c3d4b7e0> sdo:name "grpc-context" ;
     sdo:version "1.73.0" .
@@ -1657,9 +1654,6 @@ API specification are described in
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/55b24f495f1872c0> sdo:name "xz" ;
     sdo:version "5.2.6=h8d14728_0" .
-
-<https://www.ccpahc.ac.uk/resources/community-codes/stub/55b49cea3a0924bd> a sdo:Organization ;
-    sdo:name "King's Digital Lab, King's College London" .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/571bac9ce9ecde54> sdo:name "javax.mail" ;
     sdo:version "1.6.2" .
@@ -2177,9 +2171,6 @@ API specification are described in
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/ce9157011b5a692d> sdo:name "bcutil-jdk18on" ;
     sdo:version "${bouncycastle.version}" .
 
-<https://www.ccpahc.ac.uk/resources/community-codes/stub/cee419af02a0e2f9> a sdo:Organization ;
-    sdo:name "King's College London" .
-
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/cfcbdc62f0b056a3> a sdo:Person ;
     sdo:familyName "Wang" ;
     sdo:givenName "Zihao" .
@@ -2448,7 +2439,7 @@ API specification are described in
 
 <https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Web Archive Analysis" ;
     sdo:author ( <https://orcid.org/0009-0003-9880-5404> ) ;
     sdo:codeRepository "https://github.com/overbrowsing/wasteback-machine" ;
     sdo:dateCreated "2025-09-02" ;
@@ -2471,7 +2462,7 @@ API specification are described in
 
 <https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/> ;
-    sdo:applicationCategory "SoftwareSourceCode,SoftwareApplication" ;
+    sdo:applicationCategory "Historical Linguistics" ;
     sdo:author ( <https://orcid.org/0000-0002-5060-3307> <https://orcid.org/0000-0002-1551-7438> <https://orcid.org/0000-0003-3426-8200> ) ;
     sdo:codeRepository "https://marketplace.sshopencloud.eu/workflow/yStoh2" ;
     sdo:dateCreated "2023-10-27" ;
@@ -2511,8 +2502,7 @@ Background. Starting with a specific semantic field and a list of words associat
     sdo:givenName "Paola" .
 
 <https://orcid.org/0000-0002-9877-7496> a sdo:Person ;
-    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/1b84dc61939207d9>,
-        <https://www.ccpahc.ac.uk/resources/community-codes/stub/a6c23eb6117cc9c6> ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/a6c23eb6117cc9c6> ;
     sdo:familyName "Chavez",
         "Chávez Heras" ;
     sdo:givenName "Daniel" .
@@ -2546,15 +2536,9 @@ Background. Starting with a specific semantic field and a list of words associat
     sdo:familyName "Pinto" ;
     sdo:givenName "David M. S." .
 
-<https://www.ccpahc.ac.uk/resources/community-codes/stub/2db810ce91ec6a11> a sdo:Organization ;
-    sdo:name "King's Digital Lab, King's College London" .
-
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/41803b2d3babb30f> a sdo:Person ;
     sdo:familyName "Dutta" ;
     sdo:givenName "Abhishek" .
-
-<https://www.ccpahc.ac.uk/resources/community-codes/stub/44a3c5920ac906e3> a sdo:Organization ;
-    sdo:name "King's College London" .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/52493ed71a3bb840> a sdo:Person ;
     sdo:familyName "Lee" ;
@@ -2598,8 +2582,14 @@ Background. Starting with a specific semantic field and a list of words associat
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/251863feb2f7384b> a sdo:Organization ;
     sdo:name "University of Brighton" .
 
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/44a3c5920ac906e3> a sdo:Organization ;
+    sdo:name "King's College London" .
+
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/5280166ffbd3aa84> a sdo:Organization ;
     sdo:name " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom " .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/55b49cea3a0924bd> a sdo:Organization ;
+    sdo:name "King's Digital Lab, King's College London" .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/stub/84c1bb06e9027c8a> a sdo:Organization ;
     sdo:name "Visual Geometry Group, University of Oxford" .
