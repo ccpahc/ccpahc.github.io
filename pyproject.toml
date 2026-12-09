@@ -19,3 +19,9 @@ dev = [
     "black>=25.9.0",
     "pre-commit>=4.3.0",
 ]
+
+# This project is a website, not a Python package: install its dependencies
+# without packaging any directories (hooks/, codemeta/ and overrides/ would
+# otherwise confuse setuptools' automatic package discovery).
+[tool.setuptools]
+packages = []
