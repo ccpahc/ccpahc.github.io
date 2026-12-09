@@ -868,6 +868,12 @@
                 }
             ],
             "codeRepository": "https://github.com/bryonymoody/PolyChron",
+            "contIntegration": {
+                "@id": "https://raw.githubusercontent.com/bryonymoody/PolyChron/main/.github/workflows/format.yml"
+            },
+            "continuousIntegration": {
+                "@id": "https://raw.githubusercontent.com/bryonymoody/PolyChron/main/.github/workflows/format.yml"
+            },
             "dateCreated": "2020-03-20",
             "dateModified": "2025-10-07",
             "datePublished": "2025-09-10",
