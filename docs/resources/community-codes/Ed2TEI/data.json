@@ -8,7 +8,7 @@
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/",
     "@type": "SoftwareSourceCode",
-    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "applicationCategory": "Digital Scholarly Editing",
     "author": [
         {
             "@id": "https://github.com/DelphDem",

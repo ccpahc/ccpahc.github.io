@@ -53,10 +53,25 @@
 </ul></li></ul>
 
 <ul><li><label>Category (unassorted schemes)</label><ul>
+<li title="no further description available"><input id="category_3d_point_cloud_processing" type="checkbox" x-data="{ slug: 'category_3d_point_cloud_processing' }" x-on:click="toggle_filter(slug)"/> <label for="category_3d_point_cloud_processing">3D Point Cloud Processing</label></li>
 <li title="no further description available"><input id="category_archaeology" type="checkbox" x-data="{ slug: 'category_archaeology' }" x-on:click="toggle_filter(slug)"/> <label for="category_archaeology">Archaeology</label></li>
+<li title="no further description available"><input id="category_audiovisual_search" type="checkbox" x-data="{ slug: 'category_audiovisual_search' }" x-on:click="toggle_filter(slug)"/> <label for="category_audiovisual_search">Audiovisual Search</label></li>
 <li title="no further description available"><input id="category_computer_vision" type="checkbox" x-data="{ slug: 'category_computer_vision' }" x-on:click="toggle_filter(slug)"/> <label for="category_computer_vision">Computer Vision</label></li>
-<li title="no further description available"><input id="category_softwaresourcecode" type="checkbox" x-data="{ slug: 'category_softwaresourcecode' }" x-on:click="toggle_filter(slug)"/> <label for="category_softwaresourcecode">SoftwareSourceCode</label></li>
-<li title="no further description available"><input id="category_49ae131db03704bde3517bd1ab945fc6" type="checkbox" x-data="{ slug: 'category_49ae131db03704bde3517bd1ab945fc6' }" x-on:click="toggle_filter(slug)"/> <label for="category_49ae131db03704bde3517bd1ab945fc6">SoftwareSourceCode,SoftwareApplication</label></li>
+<li title="no further description available"><input id="category_digital_scholarly_editing" type="checkbox" x-data="{ slug: 'category_digital_scholarly_editing' }" x-on:click="toggle_filter(slug)"/> <label for="category_digital_scholarly_editing">Digital Scholarly Editing</label></li>
+<li title="no further description available"><input id="category_epistemology" type="checkbox" x-data="{ slug: 'category_epistemology' }" x-on:click="toggle_filter(slug)"/> <label for="category_epistemology">Epistemology</label></li>
+<li title="no further description available"><input id="category_geospatial_visualisation" type="checkbox" x-data="{ slug: 'category_geospatial_visualisation' }" x-on:click="toggle_filter(slug)"/> <label for="category_geospatial_visualisation">Geospatial Visualisation</label></li>
+<li title="no further description available"><input id="category_historical_linguistics" type="checkbox" x-data="{ slug: 'category_historical_linguistics' }" x-on:click="toggle_filter(slug)"/> <label for="category_historical_linguistics">Historical Linguistics</label></li>
+<li title="no further description available"><input id="category_image_classification" type="checkbox" x-data="{ slug: 'category_image_classification' }" x-on:click="toggle_filter(slug)"/> <label for="category_image_classification">Image Classification</label></li>
+<li title="no further description available"><input id="category_library_catalogue_digitisation" type="checkbox" x-data="{ slug: 'category_library_catalogue_digitisation' }" x-on:click="toggle_filter(slug)"/> <label for="category_library_catalogue_digitisation">Library Catalogue Digitisation</label></li>
+<li title="no further description available"><input id="category_music_analysis" type="checkbox" x-data="{ slug: 'category_music_analysis' }" x-on:click="toggle_filter(slug)"/> <label for="category_music_analysis">Music Analysis</label></li>
+<li title="no further description available"><input id="category_music_generation" type="checkbox" x-data="{ slug: 'category_music_generation' }" x-on:click="toggle_filter(slug)"/> <label for="category_music_generation">Music Generation</label></li>
+<li title="no further description available"><input id="category_music_transcription" type="checkbox" x-data="{ slug: 'category_music_transcription' }" x-on:click="toggle_filter(slug)"/> <label for="category_music_transcription">Music Transcription</label></li>
+<li title="no further description available"><input id="category_ocr_correction" type="checkbox" x-data="{ slug: 'category_ocr_correction' }" x-on:click="toggle_filter(slug)"/> <label for="category_ocr_correction">OCR Correction</label></li>
+<li title="no further description available"><input id="category_research_data_repository" type="checkbox" x-data="{ slug: 'category_research_data_repository' }" x-on:click="toggle_filter(slug)"/> <label for="category_research_data_repository">Research Data Repository</label></li>
+<li title="no further description available"><input id="category_spatial_diffusion_modelling" type="checkbox" x-data="{ slug: 'category_spatial_diffusion_modelling' }" x-on:click="toggle_filter(slug)"/> <label for="category_spatial_diffusion_modelling">Spatial Diffusion Modelling</label></li>
+<li title="no further description available"><input id="category_video_analysis" type="checkbox" x-data="{ slug: 'category_video_analysis' }" x-on:click="toggle_filter(slug)"/> <label for="category_video_analysis">Video Analysis</label></li>
+<li title="no further description available"><input id="category_visual_search" type="checkbox" x-data="{ slug: 'category_visual_search' }" x-on:click="toggle_filter(slug)"/> <label for="category_visual_search">Visual Search</label></li>
+<li title="no further description available"><input id="category_web_archive_analysis" type="checkbox" x-data="{ slug: 'category_web_archive_analysis' }" x-on:click="toggle_filter(slug)"/> <label for="category_web_archive_analysis">Web Archive Analysis</label></li>
 </ul></li></ul>
 <ul><li><label>Keywords</label><ul>
 <li title="no further description available"><input id="keywords_3d_point_clouds" type="checkbox" x-data="{ slug: 'keywords_3d_point_clouds' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_3d_point_clouds">3d-point-clouds</label></li>
@@ -132,7 +147,7 @@
 </div>
 <div class="maincolumn">
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/amads/" class="card softwaresourcecode" id="amads" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_music_analysis']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -183,7 +198,7 @@
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Music Analysis</li>
 </ul>
 </div>
 <div class="minilinks">
@@ -283,7 +298,7 @@
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/" class="card softwaresourcecode" id="clarin-dspace" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_backend', 'keywords_open_source', 'keywords_digital_asset_management', 'keywords_dspace']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_research_data_repository'], 'keywords': ['keywords_backend', 'keywords_open_source', 'keywords_digital_asset_management', 'keywords_dspace']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -424,7 +439,7 @@ docker compose -p proj_name exec dspacedb psql --username=dspace
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode</li>
+<li property="schema:applicationCategory">Research Data Repository</li>
 </ul>
 </div>
 <div class="keywords">
@@ -454,7 +469,7 @@ docker compose -p proj_name exec dspacedb psql --username=dspace
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/" class="card softwaresourcecode" id="CloudCompare" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_3d_point_clouds', 'keywords_point_cloud']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_3d_point_cloud_processing'], 'keywords': ['keywords_3d_point_clouds', 'keywords_point_cloud']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -496,7 +511,7 @@ docker compose -p proj_name exec dspacedb psql --username=dspace
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">3D Point Cloud Processing</li>
 </ul>
 </div>
 <div class="keywords">
@@ -524,7 +539,7 @@ docker compose -p proj_name exec dspacedb psql --username=dspace
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/" class="card softwaresourcecode" id="DiffusionEstimator-bottlenecks" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_spatial_diffusion_modelling']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -569,7 +584,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Spatial Diffusion Modelling</li>
 </ul>
 </div>
 <div class="minilinks">
@@ -587,7 +602,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/" class="card softwaresourcecode" id="Ed2TEI" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_digital_scholarly_editing']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -627,7 +642,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Digital Scholarly Editing</li>
 </ul>
 </div>
 <div class="minilinks">
@@ -711,7 +726,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/framesense/" class="card softwaresourcecode" id="framesense" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'developmentstatus': ['developmentstatus_ef331e50d38b6a8f94d97110e57c9a8d'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_video_processing', 'keywords_command_line_tool']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'developmentstatus': ['developmentstatus_ef331e50d38b6a8f94d97110e57c9a8d'], 'category': ['category_video_analysis'], 'keywords': ['keywords_video_processing', 'keywords_command_line_tool']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -760,7 +775,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode</li>
+<li property="schema:applicationCategory">Video Analysis</li>
 </ul>
 </div>
 <div class="keywords">
@@ -788,7 +803,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/British-Library-Catalogue-Entry-Detection/" class="card softwaresourcecode" id="British-Library-Catalogue-Entry-Detection" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_library_catalogue_digitisation']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -836,7 +851,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Library Catalogue Digitisation</li>
 </ul>
 </div>
 <div class="minilinks">
@@ -857,7 +872,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/" class="card softwaresourcecode" id="llms_post-ocr_correction" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_history', 'keywords_large_language_model', 'keywords_llm', 'keywords_newspapers', 'keywords_ai', 'keywords_ocr']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_ocr_correction'], 'keywords': ['keywords_history', 'keywords_large_language_model', 'keywords_llm', 'keywords_newspapers', 'keywords_ai', 'keywords_ocr']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -898,7 +913,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode</li>
+<li property="schema:applicationCategory">OCR Correction</li>
 </ul>
 </div>
 <div class="keywords">
@@ -927,7 +942,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/" class="card softwaresourcecode" id="10.1145-3771993-mlclassification-archives" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_dinov2', 'keywords_glam', 'keywords_cultural_heritage', 'keywords_slurm', 'keywords_fine_tuning', 'keywords_archives', 'keywords_museums', 'keywords_hpc', 'keywords_computer_vision', 'keywords_image_classification']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_image_classification'], 'keywords': ['keywords_dinov2', 'keywords_glam', 'keywords_cultural_heritage', 'keywords_slurm', 'keywords_fine_tuning', 'keywords_archives', 'keywords_museums', 'keywords_hpc', 'keywords_computer_vision', 'keywords_image_classification']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -967,7 +982,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Image Classification</li>
 </ul>
 </div>
 <div class="keywords">
@@ -1001,7 +1016,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/peripleo/" class="card softwaresourcecode" id="peripleo" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_softwaresourcecode'], 'keywords': ['keywords_british_library', 'keywords_ahrc', 'keywords_visualisation', 'keywords_mapping', 'keywords_collection']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_geospatial_visualisation'], 'keywords': ['keywords_british_library', 'keywords_ahrc', 'keywords_visualisation', 'keywords_mapping', 'keywords_collection']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -1040,7 +1055,7 @@ run_model.m returns a result object which contains errors and the matrix A for t
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode</li>
+<li property="schema:applicationCategory">Geospatial Visualisation</li>
 </ul>
 </div>
 <div class="keywords">
@@ -1249,7 +1264,7 @@ Notably, `uv` managed installations of python are not currently usable with `pol
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/" class="card softwaresourcecode" id="polygraphs" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_philosophy', 'keywords_simulation', 'keywords_epistemology']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_epistemology'], 'keywords': ['keywords_philosophy', 'keywords_simulation', 'keywords_epistemology']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -1319,7 +1334,7 @@ Notably, `uv` managed installations of python are not currently usable with `pol
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Epistemology</li>
 </ul>
 </div>
 <div class="keywords">
@@ -1346,7 +1361,7 @@ Notably, `uv` managed installations of python are not currently usable with `pol
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/" class="card softwaresourcecode" id="yStoh2" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_discovering', 'keywords_ancient_greek', 'keywords_historical_linguistics', 'keywords_semantic_change', 'keywords_latin', 'keywords_extracting', 'keywords_semantic']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_historical_linguistics'], 'keywords': ['keywords_discovering', 'keywords_ancient_greek', 'keywords_historical_linguistics', 'keywords_semantic_change', 'keywords_latin', 'keywords_extracting', 'keywords_semantic']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -1400,7 +1415,7 @@ Background. Starting with a specific semantic field and a list of words associat
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Historical Linguistics</li>
 </ul>
 </div>
 <div class="keywords">
@@ -1430,7 +1445,7 @@ Background. Starting with a specific semantic field and a list of words associat
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/" class="card softwaresourcecode" id="dutta2021vise" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_visual_search_engine', 'keywords_image_search']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_visual_search'], 'keywords': ['keywords_visual_search_engine', 'keywords_image_search']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -1540,7 +1555,7 @@ API specification are described in
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Visual Search</li>
 </ul>
 </div>
 <div class="keywords">
@@ -1564,7 +1579,7 @@ API specification are described in
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/" class="card softwaresourcecode" id="wasteback-machine" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_internet_archive', 'keywords_memento', 'keywords_website_analysis', 'keywords_webpage_metrics', 'keywords_web_archives', 'keywords_wayback_machine']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_web_archive_analysis'], 'keywords': ['keywords_internet_archive', 'keywords_memento', 'keywords_website_analysis', 'keywords_webpage_metrics', 'keywords_web_archives', 'keywords_wayback_machine']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -1604,7 +1619,7 @@ API specification are described in
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Web Archive Analysis</li>
 </ul>
 </div>
 <div class="keywords">
@@ -1634,7 +1649,7 @@ API specification are described in
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/WISE/" class="card softwaresourcecode" id="WISE" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_audiovisual_search']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -1710,7 +1725,7 @@ API specification are described in
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Audiovisual Search</li>
 </ul>
 </div>
 <div class="minilinks">
@@ -1731,7 +1746,7 @@ API specification are described in
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/" class="card softwaresourcecode" id="YourMT3" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_music_transcription']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -1771,7 +1786,7 @@ API specification are described in
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Music Transcription</li>
 </ul>
 </div>
 <div class="minilinks">
@@ -1793,7 +1808,7 @@ API specification are described in
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/YuE/" class="card softwaresourcecode" id="YuE" typeof="schema:SoftwareSourceCode" x-data="{
-    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_49ae131db03704bde3517bd1ab945fc6'], 'keywords': ['keywords_music_generation', 'keywords_deep_learning', 'keywords_gpt', 'keywords_audio_generation', 'keywords_ai', 'keywords_voice_cloning', 'keywords_huggingface', 'keywords_foundation_models', 'keywords_style_transfers', 'keywords_llms', 'keywords_llama']}
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'category': ['category_music_generation'], 'keywords': ['keywords_music_generation', 'keywords_deep_learning', 'keywords_gpt', 'keywords_audio_generation', 'keywords_ai', 'keywords_voice_cloning', 'keywords_huggingface', 'keywords_foundation_models', 'keywords_style_transfers', 'keywords_llms', 'keywords_llama']}
 }" x-show="check_filter(filterables)">
 <div class="topbar">
 <div class="interface">
@@ -1832,7 +1847,7 @@ API specification are described in
     </div>
 <div class="category">
 <i class="fa fa-sitemap" title="Category"></i> <ul>
-<li property="schema:applicationCategory">SoftwareSourceCode,SoftwareApplication</li>
+<li property="schema:applicationCategory">Music Generation</li>
 </ul>
 </div>
 <div class="keywords">

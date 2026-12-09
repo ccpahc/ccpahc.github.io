@@ -8,7 +8,7 @@
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/",
     "@type": "SoftwareSourceCode",
-    "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
+    "applicationCategory": "Image Classification",
     "author": [
         {
             "@id": "https://github.com/karina-rodriguez",
