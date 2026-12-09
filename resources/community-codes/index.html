@@ -1267,6 +1267,7 @@
 
 <ul><li><label>Category (unassorted schemes)</label><ul>
 <li title="no further description available"><input id="category_archaeology" type="checkbox" x-data="{ slug: 'category_archaeology' }" x-on:click="toggle_filter(slug)"/> <label for="category_archaeology">Archaeology</label></li>
+<li title="no further description available"><input id="category_computer_vision" type="checkbox" x-data="{ slug: 'category_computer_vision' }" x-on:click="toggle_filter(slug)"/> <label for="category_computer_vision">Computer Vision</label></li>
 <li title="no further description available"><input id="category_softwaresourcecode" type="checkbox" x-data="{ slug: 'category_softwaresourcecode' }" x-on:click="toggle_filter(slug)"/> <label for="category_softwaresourcecode">SoftwareSourceCode</label></li>
 <li title="no further description available"><input id="category_49ae131db03704bde3517bd1ab945fc6" type="checkbox" x-data="{ slug: 'category_49ae131db03704bde3517bd1ab945fc6' }" x-on:click="toggle_filter(slug)"/> <label for="category_49ae131db03704bde3517bd1ab945fc6">SoftwareSourceCode,SoftwareApplication</label></li>
 </ul></li></ul>
@@ -1329,7 +1330,9 @@
 <li title="no further description available"><input id="keywords_statistics" type="checkbox" x-data="{ slug: 'keywords_statistics' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_statistics">statistics</label></li>
 <li title="no further description available"><input id="keywords_style_transfers" type="checkbox" x-data="{ slug: 'keywords_style_transfers' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_style_transfers">style-transfers</label></li>
 <li title="no further description available"><input id="keywords_video_processing" type="checkbox" x-data="{ slug: 'keywords_video_processing' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_video_processing">video-processing</label></li>
+<li title="no further description available"><input id="keywords_vision_language_model" type="checkbox" x-data="{ slug: 'keywords_vision_language_model' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_vision_language_model">vision-language-model</label></li>
 <li title="no further description available"><input id="keywords_visual_search_engine" type="checkbox" x-data="{ slug: 'keywords_visual_search_engine' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_visual_search_engine">visual search engine</label></li>
+<li title="no further description available"><input id="keywords_visual_question_answering" type="checkbox" x-data="{ slug: 'keywords_visual_question_answering' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_visual_question_answering">visual-question-answering</label></li>
 <li title="no further description available"><input id="keywords_visualisation" type="checkbox" x-data="{ slug: 'keywords_visualisation' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_visualisation">visualisation</label></li>
 <li title="no further description available"><input id="keywords_voice_cloning" type="checkbox" x-data="{ slug: 'keywords_voice_cloning' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_voice_cloning">voice-cloning</label></li>
 <li title="no further description available"><input id="keywords_wayback_machine" type="checkbox" x-data="{ slug: 'keywords_wayback_machine' }" x-on:click="toggle_filter(slug)"/> <label for="keywords_wayback_machine">wayback-machine</label></li>
@@ -1413,6 +1416,83 @@
 </div>
 <div class="dateModified">
         Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2026-05-04</span>
+</div>
+</div>
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/kdl-vqa/" class="card softwaresourcecode" id="kdl-vqa" typeof="schema:SoftwareSourceCode" x-data="{
+    filterables: {'interfacetype': ['interfacetype_unknown'], 'developmentstatus': ['developmentstatus_ef331e50d38b6a8f94d97110e57c9a8d'], 'category': ['category_computer_vision'], 'keywords': ['keywords_vision_language_model', 'keywords_visual_question_answering']}
+}" x-show="check_filter(filterables)">
+<div class="topbar">
+<div class="interface">
+<ul>
+</ul>
+</div>
+<div class="developmentStatus">
+<ul>
+<li>
+<a href="https://www.repostatus.org/#active" rel="codemeta:developmentStatus"><img alt="Active: The project has reached a stable, usable state and is being actively developed." src="https://www.repostatus.org/badges/latest/active.svg" title="Active: The project has reached a stable, usable state and is being actively developed."/></a>
+</li>
+</ul>
+</div>
+</div>
+<div class="flexcard">
+<div class="body">
+<h2>
+<span class="name" property="schema:name">
+<a href="kdl-vqa/" title="Go to the overview page for this tool">
+
+            BVQA
+
+            </a>
+</span>
+<span class="version">
+<span property="schema:version">1.1.0
+</span>
+</span></h2>
+<div class="author">
+<ul>
+<li> <span about="https://orcid.org/0000-0003-4284-8432" typeof="https://schema.org/Person">
+<span class="twemoji cm2h-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M224 248a120 120 0 1 0 0-240 120 120 0 1 0 0 240m-29.7 56C95.8 304 16 383.8 16 482.3c0 16.4 13.3 29.7 29.7 29.7h356.6c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3z"/></svg></span> 
+                                <span property="schema:givenName">Geoffroy</span>
+<span property="schema:familyName">Noël</span>
+</span>
+</li>
+</ul>
+</div>
+<div class="description">
+<em property="schema:description">BVQA is a python command line tool that lets you ask a series of predefined questions to a vision language model (VLM) about a collection of images. It saves the answers in json files (one file per image).</em> [<a href="kdl-vqa/">view more</a>]
+    </div>
+<div class="category">
+<span class="twemoji cm2h-icon" title="Category" aria-label="Category"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M192 64c0-17.7 14.3-32 32-32h64c17.7 0 32 14.3 32 32v64c0 17.7-14.3 32-32 32h-8v64h120c39.8 0 72 32.2 72 72v56h8c17.7 0 32 14.3 32 32v64c0 17.7-14.3 32-32 32h-64c-17.7 0-32-14.3-32-32v-64c0-17.7 14.3-32 32-32h8v-56c0-13.3-10.7-24-24-24H280v80h8c17.7 0 32 14.3 32 32v64c0 17.7-14.3 32-32 32h-64c-17.7 0-32-14.3-32-32v-64c0-17.7 14.3-32 32-32h8v-80H112c-13.3 0-24 10.7-24 24v56h8c17.7 0 32 14.3 32 32v64c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32v-64c0-17.7 14.3-32 32-32h8v-56c0-39.8 32.2-72 72-72h120v-64h-8c-17.7 0-32-14.3-32-32z"/></svg></span> <ul>
+<li property="schema:applicationCategory">Computer Vision</li>
+</ul>
+</div>
+<div class="keywords">
+<span class="twemoji cm2h-icon" title="Keywords" aria-label="Keywords"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="m401.2 39.1 148.2 150.3c27.7 28.1 27.7 73.1 0 101.2L393 448.9c-9.3 9.4-24.5 9.5-33.9.2s-9.5-24.5-.2-33.9l156.4-158.4c9.2-9.3 9.2-24.4 0-33.7L367 72.9c-9.3-9.4-9.2-24.6.2-33.9s24.6-9.2 33.9.2zM32.1 229.5V96c0-35.3 28.7-64 64-64h133.5c17 0 33.3 6.7 45.3 18.7l144 144c25 25 25 65.5 0 90.5L285.4 418.7c-25 25-65.5 25-90.5 0l-144-144c-12-12-18.7-28.3-18.7-45.3zm144-85.5a32 32 0 1 0-64 0 32 32 0 1 0 64 0"/></svg></span> <ul>
+<li property="schema:keywords">vision-language-model</li>
+<li property="schema:keywords">visual-question-answering</li>
+</ul>
+</div>
+<div class="targetplatforms">
+<span class="twemoji cm2h-icon" title="Target platform" aria-label="Target platform"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M415.9 210.5c12.2-3.3 25 2.5 30.5 13.8l18.6 37.6c10.3 1.4 20.4 4.2 29.9 8.1l35-23.3c10.5-7 24.4-5.6 33.3 3.3l19.2 19.2c8.9 8.9 10.3 22.9 3.3 33.3l-23.3 34.9c1.9 4.7 3.6 9.6 5 14.7s2.3 10.1 3 15.2l37.7 18.6c11.3 5.6 17.1 18.4 13.8 30.5l-7 26.2c-3.3 12.1-14.6 20.3-27.2 19.5l-42-2.7c-6.3 8.1-13.6 15.6-21.9 22l2.7 41.9c.8 12.6-7.4 24-19.5 27.2l-26.2 7c-12.2 3.3-24.9-2.5-30.5-13.8l-18.6-37.6c-10.3-1.4-20.4-4.2-29.9-8.1l-35 23.3c-10.5 7-24.4 5.6-33.3-3.3l-19.2-19.2c-8.9-8.9-10.3-22.8-3.3-33.3l23.3-35c-1.9-4.7-3.6-9.6-5-14.7s-2.3-10.2-3-15.2L288.6 382c-11.3-5.6-17-18.4-13.8-30.5l7-26.2c3.3-12.1 14.6-20.3 27.2-19.5l41.9 2.7c6.3-8.1 13.6-15.6 21.9-22l-2.7-41.8c-.8-12.6 7.4-24 19.5-27.2l26.2-7zM448.4 340a44 44 0 1 0 .1 88 44 44 0 1 0-.1-88M224.9-45.5l26.2 7c12.1 3.3 20.3 14.7 19.5 27.2l-2.7 41.8c8.3 6.4 15.6 13.8 21.9 22l42-2.7c12.5-.8 23.9 7.4 27.2 19.5l7 26.2c3.2 12.1-2.5 24.9-13.8 30.5l-37.7 18.6c-.7 5.1-1.7 10.2-3 15.2s-3.1 10-5 14.7l23.3 35c7 10.5 5.6 24.4-3.3 33.3L307.3 262c-8.9 8.9-22.8 10.3-33.3 3.3L239 242c-9.5 3.9-19.6 6.7-29.9 8.1l-18.6 37.6c-5.6 11.3-18.4 17-30.5 13.8l-26.2-7c-12.2-3.3-20.3-14.7-19.5-27.2l2.7-41.9c-8.3-6.4-15.6-13.8-21.9-22l-42 2.7c-12.5.8-23.9-7.4-27.2-19.5l-7-26.2c-3.2-12.1 2.5-24.9 13.8-30.5l37.7-18.6c.7-5.1 1.7-10.1 3-15.2 1.4-5.1 3-10 5-14.7L55.1 46.5c-7-10.5-5.6-24.4 3.3-33.3L77.6-6c8.9-8.9 22.8-10.3 33.3-3.3l35 23.3c9.5-3.9 19.6-6.7 29.9-8.1l18.6-37.6c5.6-11.3 18.3-17 30.5-13.8M192.4 84a44 44 0 1 0 0 88 44 44 0 1 0 0-88"/></svg></span> <ul>
+<li>Linux</li>
+</ul>
+</div>
+<div class="minilinks">
+<a href="http://spdx.org/licenses/MIT"><span class="twemoji cm2h-icon" title="License: MIT" aria-label="License: MIT"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M256 512a256 256 0 1 0 0-512 256 256 0 1 0 0 512m-50.9-205.1c28.1 28.1 73.7 28.1 101.8 0 9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9c-46.9 46.9-122.8 46.9-169.7 0s-46.9-122.8 0-169.7 122.8-46.9 169.7 0c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0c-28.1-28.1-73.7-28.1-101.8 0s-28.1 73.7 0 101.8z"/></svg></span></a>
+<span class="twemoji cm2h-icon" title="Funding: King&#x27;s College London" aria-label="Funding: King&#x27;s College London"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M136 24c0-13.3 10.7-24 24-24s24 10.7 24 24v40h56c17.7 0 32 14.3 32 32s-14.3 32-32 32H125.1c-24.9 0-45.1 20.2-45.1 45.1 0 22.5 16.5 41.5 38.7 44.7l91.6 13.1c53.8 7.7 93.7 53.7 93.7 108 0 60.3-48.9 109.1-109.1 109.1H184v40c0 13.3-10.7 24-24 24s-24-10.7-24-24v-40H64c-17.7 0-32-14.3-32-32s14.3-32 32-32h130.9c24.9 0 45.1-20.2 45.1-45.1 0-22.5-16.5-41.5-38.7-44.7l-91.6-13.1c-53.8-7.6-93.7-53.7-93.7-108C16 112.9 64.9 64 125.1 64H136z"/></svg></span>
+</div>
+</div>
+<div class="links">
+<ul>
+<li><span class="twemoji cm2h-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M80 104a24 24 0 1 0 0-48 24 24 0 1 0 0 48m80-24c0 32.8-19.7 61-48 73.3V224h176c26.5 0 48-21.5 48-48v-22.7c-28.3-12.3-48-40.5-48-73.3 0-44.2 35.8-80 80-80s80 35.8 80 80c0 32.8-19.7 61-48 73.3V176c0 61.9-50.1 112-112 112H112v70.7c28.3 12.3 48 40.5 48 73.3 0 44.2-35.8 80-80 80S0 476.2 0 432c0-32.8 19.7-61 48-73.3V153.4C19.7 141 0 112.8 0 80 0 35.8 35.8 0 80 0s80 35.8 80 80m232 0a24 24 0 1 0-48 0 24 24 0 1 0 48 0M80 456a24 24 0 1 0 0-48 24 24 0 1 0 0 48"/></svg></span> <a href="https://github.com/kingsdigitallab/kdl-vqa.git" rel="schema:codeRepository" title="Here you can find the source code of this software. This is geared towards technical users who want to install the software themselves.">Source code</a></li>
+</ul>
+</div>
+</div>
+<div class="dateCreated">
+        Created: <span class="dateCreated" property="schema:dateCreated" title="Date at which the first verison was created">2024-10-01</span>
+</div>
+<div class="dateModified">
+        Modified: <span class="dateModified" property="schema:dateModified" title="Date at which this version was last modified">2025-06-18</span>
 </div>
 </div>
 <div about="https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/" class="card softwaresourcecode" id="clarin-dspace" typeof="schema:SoftwareSourceCode" x-data="{

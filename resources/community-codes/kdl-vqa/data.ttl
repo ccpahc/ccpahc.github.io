@@ -1,0 +1,29 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+<https://orcid.org/0000-0002-9877-7496> sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/1b84dc61939207d9>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/a6c23eb6117cc9c6> .
+
+<https://orcid.org/0000-0003-4284-8432> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/2db810ce91ec6a11> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/kdl-vqa/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/kdl-vqa/> ;
+    sdo:author ( <https://orcid.org/0000-0003-4284-8432> ) ;
+    sdo:contributor [ rdf:first <https://orcid.org/0000-0002-9877-7496> ;
+            rdf:rest [ rdf:first <https://orcid.org/0000-0002-8255-9937> ] ] ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/cee419af02a0e2f9> ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    codemeta:developmentStatus <https://www.repostatus.org/#active> ;
+    codemeta:issueTracker <https://github.com/kingsdigitallab/kdl-vqa/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/2db810ce91ec6a11> a sdo:Organization .
+
+<https://www.repostatus.org> a skos:ConceptScheme .
+
+<https://www.repostatus.org/#active> a skos:Concept ;
+    skos:inScheme <https://www.repostatus.org> .
+
