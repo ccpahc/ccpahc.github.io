@@ -8,6 +8,94 @@
     ],
     "@graph": [
         {
+            "@id": "https://www.ccpahc.ac.uk/resources/community-codes/kdl-vqa/",
+            "@type": "SoftwareSourceCode",
+            "applicationCategory": "Computer Vision",
+            "author": [
+                {
+                    "@id": "https://orcid.org/0000-0003-4284-8432",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "King's Digital Lab, King's College London"
+                    },
+                    "familyName": "Noël",
+                    "givenName": "Geoffroy"
+                }
+            ],
+            "codeRepository": "https://github.com/kingsdigitallab/kdl-vqa.git",
+            "contributor": [
+                {
+                    "@id": "https://orcid.org/0000-0002-9877-7496",
+                    "@type": "Person",
+                    "affiliation": [
+                        {
+                            "@type": "Organization",
+                            "name": "Department of Digital Humanities, King's College London"
+                        },
+                        {
+                            "@type": "Organization",
+                            "name": "Department of Digital Humanities, King's College London"
+                        }
+                    ],
+                    "familyName": [
+                        "Chavez",
+                        "Chávez Heras"
+                    ],
+                    "givenName": "Daniel"
+                },
+                {
+                    "@id": "https://orcid.org/0000-0002-8255-9937",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "King's Digital Lab, King's College London"
+                    },
+                    "familyName": "Chester-Kadwell",
+                    "givenName": "Mary"
+                }
+            ],
+            "dateCreated": "2024-10-01",
+            "dateModified": "2025-06-18",
+            "datePublished": "2024-10-01",
+            "description": "BVQA is a python command line tool that lets you ask a series of predefined questions to a vision language model (VLM) about a collection of images. It saves the answers in json files (one file per image).",
+            "developmentStatus": {
+                "@id": "https://www.repostatus.org/#active",
+                "@type": "skos:Concept",
+                "og:image": "https://www.repostatus.org/badges/latest/active.svg",
+                "skos:definition": "The project has reached a stable, usable state and is being actively developed.",
+                "skos:inScheme": "https://www.repostatus.org",
+                "skos:prefLabel": "Active"
+            },
+            "downloadUrl": "https://github.com/kingsdigitallab/kdl-vqa/archive/refs/tags/v1.1.0.tar.gz",
+            "funder": {
+                "@type": "Organization",
+                "name": "King's College London"
+            },
+            "identifier": "kdl-vqa",
+            "issueTracker": "https://github.com/kingsdigitallab/kdl-vqa/issues",
+            "keywords": [
+                "vision-language-model",
+                "visual-question-answering"
+            ],
+            "license": {
+                "@id": "http://spdx.org/licenses/MIT",
+                "name": "MIT"
+            },
+            "name": "BVQA",
+            "operatingSystem": "Linux",
+            "owl:sameAs": {
+                "@id": "https://www.ccpahc.ac.uk/resources/community-codes/kdl-vqa/"
+            },
+            "programmingLanguage": [
+                "HTML",
+                "Python 3",
+                "bash"
+            ],
+            "softwareRequirements": "https://github.com/kingsdigitallab/kdl-vqa/tree/main/requirements",
+            "version": "1.1.0"
+        },
+        {
             "@id": "https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/",
             "@type": "SoftwareSourceCode",
             "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
@@ -217,11 +305,20 @@
                 {
                     "@id": "https://orcid.org/0000-0002-9877-7496",
                     "@type": "Person",
-                    "affiliation": {
-                        "@type": "Organization",
-                        "name": "Department of Digital Humanities, King's College London"
-                    },
-                    "familyName": "Chavez",
+                    "affiliation": [
+                        {
+                            "@type": "Organization",
+                            "name": "Department of Digital Humanities, King's College London"
+                        },
+                        {
+                            "@type": "Organization",
+                            "name": "Department of Digital Humanities, King's College London"
+                        }
+                    ],
+                    "familyName": [
+                        "Chavez",
+                        "Chávez Heras"
+                    ],
                     "givenName": "Daniel"
                 }
             ],

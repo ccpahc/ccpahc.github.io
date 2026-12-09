@@ -7,7 +7,8 @@
 <https://github.com/geoffroy-noel-ddh> a sdo:Person ;
     sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/55b49cea3a0924bd> .
 
-<https://orcid.org/0000-0002-9877-7496> sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/a6c23eb6117cc9c6> .
+<https://orcid.org/0000-0002-9877-7496> sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/1b84dc61939207d9>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/a6c23eb6117cc9c6> .
 
 <https://www.ccpahc.ac.uk/resources/community-codes/framesense/> a sdo:SoftwareSourceCode ;
     owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/framesense/> ;
