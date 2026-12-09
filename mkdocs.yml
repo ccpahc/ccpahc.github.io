@@ -30,6 +30,9 @@ markdown_extensions:
         emoji_index: !!python/name:material.extensions.emoji.twemoji
         emoji_generator: !!python/name:material.extensions.emoji.to_svg
     - pymdownx.blocks.caption
+hooks:
+    - hooks/codemeta.py
+
 plugins:
     - blog:
         post_excerpt: required
@@ -52,11 +55,17 @@ extra_css:
   - stylesheets/font.css
   - stylesheets/header.css
   - stylesheets/gcse.css
+  - stylesheets/community-codes.css
 
 extra:
   analytics:
     provider: google
     property: G-42ND01ZW5N
+
+# Generated per-code pages of the community codes directory (from ccpahc/codemetas)
+not_in_nav: |
+  /resources/community-codes/*/
+  /resources/community-codes/table.md
 
 nav:
   - Home: index.md
@@ -78,4 +87,6 @@ nav:
       - Tools: resources/tools.md
       - Funding: resources/funding.md
       - UK HPC User Documentation Sites: resources/sites.md
+      - Community Codes Directory:
+          - resources/community-codes/index.md
   - About: about.md

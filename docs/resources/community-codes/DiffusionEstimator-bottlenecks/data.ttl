@@ -1,0 +1,16 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://github.com/matildaperuzzo> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/8ff14e4ae06975a7> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/DiffusionEstimator-bottlenecks/> ;
+    sdo:author ( <https://github.com/matildaperuzzo> ) ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    codemeta:issueTracker <https://github.com/matildaperuzzo/DiffusionEstimator/issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/8ff14e4ae06975a7> a sdo:Organization .
+

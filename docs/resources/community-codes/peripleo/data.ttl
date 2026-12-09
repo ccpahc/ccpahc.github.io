@@ -1,0 +1,18 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://github.com/britishlibrary> a sdo:Organization .
+
+<https://github.com/docuracy> a sdo:Person .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/peripleo/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/peripleo/> ;
+    sdo:author ( <https://github.com/britishlibrary> ) ;
+    sdo:contributor [ rdf:first <https://github.com/docuracy> ;
+            rdf:rest [ rdf:first <https://github.com/rsimon> ;
+                    rdf:rest [ rdf:first <https://github.com/thegsi> ] ] ] ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    codemeta:issueTracker <https://github.com/britishlibrary/peripleo/issues> .
+

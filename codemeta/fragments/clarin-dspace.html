@@ -1,0 +1,355 @@
+<div class="cm2h cm2h-page">
+
+
+
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/clarin-dspace/" class="softwaresourcecode" typeof="schema:SoftwareSourceCode">
+<div class="leftcolumn">
+<h1 property="schema:name">clarin-dspace</h1>
+<div class="description" property="schema:description">clarin-dspace digital repository based on DSpace and LINDAT/CLARIN DSpace</div>
+<div class="go">
+<i class="fa fa-code-branch"></i>
+<a href="https://github.com/ufal/clarin-dspace" rel="schema:url">
+<strong>Go to the source repository</strong>
+<tt property="schema:codeRepository">https://github.com/ufal/clarin-dspace</tt>
+</a>
+</div>
+<h3 id="citation">Citation</h3>
+<p>
+    You can cite this software using the following citation generated from its metadata:
+    </p>
+<div class="reference">
+<ul>
+<li>
+<span about="https://github.com/ufal" typeof="https://schema.org/Organization">
+<span property="schema:name">Institute of Formal and Applied Linguistics, Charles University</span>
+</span>
+</li>
+</ul>
+
+    (<span>2026</span>)
+
+
+    <a href="https://github.com/ufal/clarin-dspace">
+<strong>clarin-dspace 2026.1-rc1</strong>
+</a>
+    .
+
+
+</div>
+
+
+
+</div>
+<div class="properties rightcolumn">
+<h3>Metadata Properties</h3>
+<dl>
+<dt class="version" title="The latest version of this software">Version</dt>
+<dd class="version"><span property="schema:version">
+            2026.1-rc1</span>
+
+                (<a href="## [WIP] Steps to upgrade existing installations
+
+dspace-angular:
+git pull (new docker compose files and default bind mounts)
+modify FE_CMD (if set; start:dev needs -dev image); the images are now from Dockerfile.dist and it's now just dspace-ui.json not docker/dspace-ui.json
+
+
+to fix backend permissions on docker host:
+docker inspect $(docker compose -p lindatrepo ps -q dspace) | jq -r '.[] | .Mounts[] | .Source' | while read -r line; do sudo test -d &quot;$line&quot; &amp;&amp; echo &quot;$line&quot;; done | xargs -I {dir} sudo chown -c -R 1100:1100 {dir}
+
+
+/dspace/bin/dspace database migrate ignored
+
+## [WIP] random
+
+Updated the ports to which postgres binds inside the container. No longer need to specify them when entering psql
+```
+docker compose -p proj_name exec dspacedb psql --username=dspace
+```
+
+## [WIP] new config
+| Property Name | Default Value | Description |
+| :--- | :--- | :--- |
+| `assetstore.s3.enabled` | | |
+| `bulkedit.export.max.items` | `500` | Limits the number of items that can be exported via metadata export scripts. |
+| `clarin.token.encryption.secret` | | |
+| `clarin.token.max.expiration.time.in.days` | | |
+| `config.admin.updateable.files` | `empty / item-submission.xml` | Defines configuration files updatable via the Admin API. |
+| `curate.checklinks.max-redirect` | `0` | Sets the maximum number of redirects allowed for the link checker curation task. |
+| `curate.checklist.ignore` | | |
+| `discovery.index.item.submitter.enabled` | `false` | Controls whether submitter information is indexed in the search core. |
+| `dspace.dir` | | |
+| `dspace.name` | | |
+| `dspace.server.ssr.url` | `${dspace.server.url}` | Backend URL used by the frontend during Server-Side Rendering (SSR). |
+| `dspace.server.url` | | |
+| `dspace.ui.url` | | |
+| `handle.canonical.prefix` | | |
+| `http.proxy.host` | | |
+| `http.proxy.hosts-to-ignore` | `127.0.0.1, localhost` | List of hosts to ignore when connecting via a proxy. |
+| `http.proxy.port` | | |
+| `item.view.total.downloads.enabled` | `false` | Controls whether to show total download counts for items. |
+| `lr.pid.service.pass` | | |
+| `lr.pid.service.url` | | |
+| `lr.pid.service.user` | | |
+| `lr.statistics.api.auth.token` | `empty` | Authentication token for the statistics API. |
+| `lr.statistics.api.cached.url` |  | Cached URL for statistics. |
+| `lr.statistics.api.mode` | | |
+| `lr.statistics.api.site_id` | `5` | Site ID for the statistics provider. |
+| `lr.statistics.api.url` |  | URL for the Matomo/Statistics API. |
+| `lr.statistics.keep.reports` | | |
+| `lr.statistics.report.path` | `${dspace.dir}/matomo_reports` | Local path to store Matomo reports. |
+| `management.health.seo.enabled` | `false` | Disables the SEO health indicator for tests. |
+| `oai.harvester.acceptedHandleServer` | | |
+| `oai.harvester.rejectedHandlePrefix` | | |
+| `orcid.revoke-url` | `${orcid.domain-url}/oauth/revoke` | URL to revoke ORCID access. |
+| `Plugin Named: EmbargoInfoCheck` | `Embargo check` | Registers a health check for embargo status. |
+| `Plugin Named: ItemHandleChecker` | `checkhandles` | Registers a curation task to check item handles. |
+| `Plugin Named: ItemMetadataQAChecker` | `metadataqa` | Registers a curation task for metadata quality assurance. |
+| `rest.cors.allowed-origins` | | |
+| `s3.download.direct.enabled` | | |
+| `script.solr-database-resync.batch-size` | | |
+| `textextractor.max-array` | `1000000` | Maximum record buffer size for text extraction. (Defaulted to 1,000,000) |
+| `textextractor.max-chars` | | |
+| `user.registration` | `true` | Enables user registration for tests. |
+| `versioning.submitterCanCreateNewVersion` | `true` | Allows submitters to create new versions of items. |
+| `versioning.unarchive.previous.version` | `false` | Keeps previous item versions archived instead of unarchiving them. |
+| `webui.content_disposition_format` | | |
+| `webui.submit.upload.required` | `false` | Allows submitters to skip the file upload step. |
+| `websvc.opensearch.max_num_of_items_per_request` | `100` | Limits the number of items returned per OpenSearch request. |
+| `workflow.reviewer.file-edit` | | |
+
+## [WIP] What's Changed
+* Issue #1150 matomo reports by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1214
+* issue 1233: requiredmetadata curation task - fix NPE + few other issues by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1245
+* Add comprehensive copilot instructions for CLARIN-DSpace repository by @Copilot in https://github.com/ufal/clarin-dspace/pull/1255
+* Issue #1250 by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1251
+* Issue 1253: clarin-dspace will not unarchive previous item version, when new item version is created by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1258
+* fixes issue ufal/dspace#1267 by @kosarko in https://github.com/ufal/clarin-dspace/pull/1268
+* Fixing RequiredMetadataIT by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1273
+* Issue #1217 epic handles by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1221
+* Issue #1259 - Personal Access Tokens by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1260
+* Issue #1269 - Curation task for checking handles by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1274
+* fixed ItemHandleCheckerIT test by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1277
+* Issue 1217: EPIC Handle API fix: add links to search response by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1283
+* Fixed ResourcePolicyRestRepositoryIT test failing after clock was switched to winter time by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1289
+* Issue #1072 file previews by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1287
+* Issue-1084: allow existing users to use name/password authentication by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1288
+* Issue 1295: Allow to submit item with only metadata - with no need to set Clarin License by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1302
+* Show the (user provided) bitstream description by @kosarko in https://github.com/ufal/clarin-dspace/pull/1306
+* Issue 1266: dc.date.available and dc.relation.replaces metadata not cleared properly by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1307
+* Port ItemMetadataQAChecker curation task from v5 to v7 by @Copilot in https://github.com/ufal/clarin-dspace/pull/1312
+* Issue 1313: fixed error when file preview is not generated for bitstream with store_number = 77 by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1318
+* Issue 1315: Store file preview to database when file preview is created on Item Page load. by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1316
+* Issue 1319: do not copy dc.identifier.doi metadata when new item version is created by @kuchtiak-ufal in https://github.com/ufal/clarin-dspace/pull/1320
+* dataquest-dev/dtq-dev -&gt; lindat sync by @kosarko in https://github.com/ufal/clarin-dspace/pull/1282
+
+## New Contributors
+* @Copilot made their first contribution in https://github.com/ufal/clarin-dspace/pull/1255
+
+**Full Changelog**: https://github.com/ufal/clarin-dspace/compare/sync-lindat-2025.07.16502729677...2026.1-rc1" rel="schema:releaseNotes">release notes</a>)
+
+        </dd>
+<dt class="interface" title="Interface types">Interface types</dt>
+<dd class="interface">
+<ul>
+<li title="Sorry, we don't know what kind of interfaces this software provides. No interface types have been specified or could be automatically extracted.">Unknown</li>
+</ul>
+</dd>
+<dt class="codeRepository" title="A version controlled repository where the source code of the software is available">Source code repository</dt>
+<dd class="codeRepository"><i class="fa fa-code-branch"></i> <a href="https://github.com/ufal/clarin-dspace" rel="schema:codeRepository">https://github.com/ufal/clarin-dspace</a>
+<img alt=" Stars are an indicator of the popularity of this project on GitHub" class="badge" src="https://img.shields.io/github/stars/ufal/clarin-dspace.svg?style=flat&amp;color=5c7297" title="Stars are an indicator of the popularity of this project on GitHub "/>
+</dd>
+<dt class="category">Category</dt>
+<dd class="category">
+<ul>
+<li property="schema:applicationCategory" title="">SoftwareSourceCode</li>
+</ul>
+</dd>
+<dt class="keywords">Keywords <i class="fa fa-tags"></i></dt>
+<dd class="keywords">
+<ul>
+<li property="schema:keywords">backend</li>
+<li property="schema:keywords">digital asset management</li>
+<li property="schema:keywords">dspace</li>
+<li property="schema:keywords">open-source</li>
+</ul>
+</dd>
+<dt class="issueTracker" title="A bug-reporting and feature tracking system for this software">Issue Tracker (Support)</dt>
+<dd class="issueTracker"><a href="https://github.com/ufal/clarin-dspace/issues" rel="schema:issueTracker">https://github.com/ufal/clarin-dspace/issues</a>
+<img alt=" The number of open issues on the issue tracker" class="badge" src="https://img.shields.io/github/issues/ufal/clarin-dspace.svg?style=flat&amp;color=5c7297" title="The number of open issues on the issue tracker "/>
+<img alt=" The number of closes issues on the issue tracker" class="badge" src="https://img.shields.io/github/issues-closed/ufal/clarin-dspace.svg?style=flat&amp;color=5c7297" title="The number of closes issues on the issue tracker "/>
+</dd>
+<dt class="license" title="The license under which the source code is published">License</dt>
+<dd class="license">
+<ul>
+<li><a href="http://spdx.org/licenses/BSD-3-Clause" rel="schema:license">BSD-3-Clause</a></li>
+</ul>
+</dd>
+<dt class="author" title="The main people that developed the software">Author(s)</dt>
+<dd class="author">
+<ul>
+<li property="schema:author">
+<span about="https://github.com/ufal" typeof="https://schema.org/Organization">
+<i class="fa fa-users"></i> 
+                                 <span property="schema:name">Institute of Formal and Applied Linguistics, Charles University</span>
+</span>
+</li>
+</ul>
+</dd>
+<dt class="programmingLanguage">Programming Language</dt>
+<dd class="programmingLanguage">
+<ul>
+<li property="schema:programmingLanguage">Java</li>
+</ul>
+</dd>
+<dt class="contIntegration" title="Service that continuously tests the software on each change">Continuous Integration Tests</dt>
+<dd class="contIntegration"><a href="https://github.com/ufal/clarin-dspace/actions" rel="codemeta:contIntegration">https://github.com/ufal/clarin-dspace/actions</a></dd>
+<dt class="runtimePlatform" title="The required environment needed for the software to run">Runtime Platform</dt>
+<dd class="runtimePlatform">
+<ul>
+<li property="schema:runtimePlatform">JVM</li>
+</ul>
+</dd>
+<dt class="softwareRequirements" title="Software upon which this software relies to run and/or build">Software dependencies</dt>
+<dd class="softwareRequirements">
+<ul>
+<li property="schema:softwareRequirements">additions</li>
+<li property="schema:softwareRequirements">dspace-sword</li>
+<li property="schema:softwareRequirements">dspace-swordv2</li>
+<li property="schema:softwareRequirements">dspace-oai</li>
+<li property="schema:softwareRequirements">dspace-services</li>
+<li property="schema:softwareRequirements">dspace-server-webapp</li>
+<li property="schema:softwareRequirements">dspace-rdf</li>
+<li property="schema:softwareRequirements">dspace-iiif</li>
+<li property="schema:softwareRequirements">dspace-api-lang</li>
+<li property="schema:softwareRequirements">postgresql</li>
+<li property="schema:softwareRequirements">hibernate-core</li>
+<li property="schema:softwareRequirements">hibernate-jpamodelgen</li>
+<li property="schema:softwareRequirements">hibernate-jcache</li>
+<li property="schema:softwareRequirements">cache-api</li>
+<li property="schema:softwareRequirements">hibernate-validator</li>
+<li property="schema:softwareRequirements">jboss-logging</li>
+<li property="schema:softwareRequirements">rome</li>
+<li property="schema:softwareRequirements">rome-modules</li>
+<li property="schema:softwareRequirements">rome-utils</li>
+<li property="schema:softwareRequirements">spring-orm</li>
+<li property="schema:softwareRequirements">spring-core</li>
+<li property="schema:softwareRequirements">spring-beans</li>
+<li property="schema:softwareRequirements">spring-aop</li>
+<li property="schema:softwareRequirements">spring-context</li>
+<li property="schema:softwareRequirements">spring-context-support</li>
+<li property="schema:softwareRequirements">spring-tx</li>
+<li property="schema:softwareRequirements">spring-jdbc</li>
+<li property="schema:softwareRequirements">spring-web</li>
+<li property="schema:softwareRequirements">spring-webmvc</li>
+<li property="schema:softwareRequirements">spring-expression</li>
+<li property="schema:softwareRequirements">spring-test</li>
+<li property="schema:softwareRequirements">spring-boot-starter-test</li>
+<li property="schema:softwareRequirements">solr-solrj</li>
+<li property="schema:softwareRequirements">lucene-core</li>
+<li property="schema:softwareRequirements">tika-core</li>
+<li property="schema:softwareRequirements">tika-parsers-standard-package</li>
+<li property="schema:softwareRequirements">bcpkix-jdk18on</li>
+<li property="schema:softwareRequirements">bcprov-jdk18on</li>
+<li property="schema:softwareRequirements">bcutil-jdk18on</li>
+<li property="schema:softwareRequirements">jackcess</li>
+<li property="schema:softwareRequirements">apache-mime4j-core</li>
+<li property="schema:softwareRequirements">asm</li>
+<li property="schema:softwareRequirements">lucene-analyzers-icu</li>
+<li property="schema:softwareRequirements">lucene-analyzers-smartcn</li>
+<li property="schema:softwareRequirements">lucene-analyzers-stempel</li>
+<li property="schema:softwareRequirements">ant</li>
+<li property="schema:softwareRequirements">apache-jena-libs</li>
+<li property="schema:softwareRequirements">handle</li>
+<li property="schema:softwareRequirements">cnri-servlet-container</li>
+<li property="schema:softwareRequirements">jetty-server</li>
+<li property="schema:softwareRequirements">jetty-alpn-java-server</li>
+<li property="schema:softwareRequirements">jetty-deploy</li>
+<li property="schema:softwareRequirements">jetty-http</li>
+<li property="schema:softwareRequirements">jetty-io</li>
+<li property="schema:softwareRequirements">jetty-servlet</li>
+<li property="schema:softwareRequirements">jetty-servlets</li>
+<li property="schema:softwareRequirements">jetty-util</li>
+<li property="schema:softwareRequirements">jetty-webapp</li>
+<li property="schema:softwareRequirements">jetty-xml</li>
+<li property="schema:softwareRequirements">http2-common</li>
+<li property="schema:softwareRequirements">http2-server</li>
+<li property="schema:softwareRequirements">mets</li>
+<li property="schema:softwareRequirements">commons-beanutils</li>
+<li property="schema:softwareRequirements">commons-cli</li>
+<li property="schema:softwareRequirements">commons-codec</li>
+<li property="schema:softwareRequirements">commons-collections4</li>
+<li property="schema:softwareRequirements">commons-configuration2</li>
+<li property="schema:softwareRequirements">commons-dbcp2</li>
+<li property="schema:softwareRequirements">commons-io</li>
+<li property="schema:softwareRequirements">commons-lang3</li>
+<li property="schema:softwareRequirements">commons-logging</li>
+<li property="schema:softwareRequirements">commons-compress</li>
+<li property="schema:softwareRequirements">commons-pool2</li>
+<li property="schema:softwareRequirements">commons-text</li>
+<li property="schema:softwareRequirements">commons-validator</li>
+<li property="schema:softwareRequirements">joda-time</li>
+<li property="schema:softwareRequirements">javax.mail</li>
+<li property="schema:softwareRequirements">javax.servlet-api</li>
+<li property="schema:softwareRequirements">jaxen</li>
+<li property="schema:softwareRequirements">jdom2</li>
+<li property="schema:softwareRequirements">log4j-api</li>
+<li property="schema:softwareRequirements">log4j-core</li>
+<li property="schema:softwareRequirements">log4j-1.2-api</li>
+<li property="schema:softwareRequirements">pdfbox</li>
+<li property="schema:softwareRequirements">fontbox</li>
+<li property="schema:softwareRequirements">xercesImpl</li>
+<li property="schema:softwareRequirements">xml-apis</li>
+<li property="schema:softwareRequirements">icu4j</li>
+<li property="schema:softwareRequirements">oclc-harvester2</li>
+<li property="schema:softwareRequirements">httpcore</li>
+<li property="schema:softwareRequirements">httpclient</li>
+<li property="schema:softwareRequirements">httpmime</li>
+<li property="schema:softwareRequirements">jcl-over-slf4j</li>
+<li property="schema:softwareRequirements">slf4j-api</li>
+<li property="schema:softwareRequirements">slf4j-jdk14</li>
+<li property="schema:softwareRequirements">log4j-over-slf4j</li>
+<li property="schema:softwareRequirements">error_prone_core</li>
+<li property="schema:softwareRequirements">hamcrest</li>
+<li property="schema:softwareRequirements">hamcrest-core</li>
+<li property="schema:softwareRequirements">junit</li>
+<li property="schema:softwareRequirements">mockito-inline</li>
+<li property="schema:softwareRequirements">h2</li>
+<li property="schema:softwareRequirements">google-api-services-analytics</li>
+<li property="schema:softwareRequirements">google-api-client</li>
+<li property="schema:softwareRequirements">google-http-client</li>
+<li property="schema:softwareRequirements">grpc-context</li>
+<li property="schema:softwareRequirements">google-http-client-jackson2</li>
+<li property="schema:softwareRequirements">google-oauth-client</li>
+<li property="schema:softwareRequirements">google-http-client-gson</li>
+<li property="schema:softwareRequirements">mockwebserver</li>
+<li property="schema:softwareRequirements">jsr305</li>
+<li property="schema:softwareRequirements">annotations</li>
+<li property="schema:softwareRequirements">classmate</li>
+<li property="schema:softwareRequirements">jackson-annotations</li>
+<li property="schema:softwareRequirements">jackson-core</li>
+<li property="schema:softwareRequirements">jackson-databind</li>
+<li property="schema:softwareRequirements">guava</li>
+<li property="schema:softwareRequirements">xom</li>
+<li property="schema:softwareRequirements">json-path</li>
+<li property="schema:softwareRequirements">json-path-assert</li>
+<li property="schema:softwareRequirements">jaxb-api</li>
+<li property="schema:softwareRequirements">jaxb-runtime</li>
+<li property="schema:softwareRequirements">javax.annotation-api</li>
+<li property="schema:softwareRequirements">json-smart</li>
+</ul>
+</dd>
+<dt class="dateCreated" title="The date and time at which the software (all versions) was first created">Created</dt>
+<dd class="dateCreated">
+            2015-04-03
+        </dd>
+<dt class="dateModified" title="The date and time at which the software (this specific version, when available) was last modified">Last modified</dt>
+<dd class="dateModified">
+            2026-02-10
+
+                <img alt=" Last commit (main branch). Gives an indication of project development activity and rough indication of how up-to-date the latest release is." class="badge" src="https://img.shields.io/github/last-commit/ufal/clarin-dspace.svg?style=flat&amp;color=5c7297" title="Last commit (main branch). Gives an indication of project development activity and rough indication of how up-to-date the latest release is. "/>
+<img alt=" Number of commits since the last release. Gives an indication of project development activity and rough indication of how up-to-date the latest release is." class="badge" src="https://img.shields.io/github/commits-since/ufal/clarin-dspace/latest.svg?style=flat&amp;color=5c7297&amp;sort=semver" title="Number of commits since the last release. Gives an indication of project development activity and rough indication of how up-to-date the latest release is. "/>
+</dd>
+</dl>
+</div>
+</div>  </div>

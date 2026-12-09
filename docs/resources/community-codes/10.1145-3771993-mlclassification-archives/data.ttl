@@ -1,0 +1,23 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://github.com/karina-rodriguez> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/251863feb2f7384b> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/10.1145-3771993-mlclassification-archives/> ;
+    sdo:author ( <https://github.com/karina-rodriguez> ) ;
+    sdo:license <http://spdx.org/licenses/Apache-2.0> ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/38858b2c2495e799> ;
+    codemeta:issueTracker <https://github.com/karina-rodriguez/MLclassification-archives/issues> ;
+    codemeta:readme <https://github.com/karina-rodriguez/MLclassification-archives/blob/main/README.md> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/7e6ff898e78df0e9> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/251863feb2f7384b> a sdo:Organization .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/7e6ff898e78df0e9> a sdo:ScholarlyArticle ;
+    sdo:author [ rdf:first <https://orcid.org/0000-0002-8679-1602> ;
+            rdf:rest [ rdf:first <https://orcid.org/0000-0002-6716-4208> ] ] .
+

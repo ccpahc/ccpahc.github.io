@@ -1,0 +1,15 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://github.com/kingsdigitallab> a sdo:Organization .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/framesense/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/framesense/> ;
+    sdo:author ( <https://github.com/kingsdigitallab> ) ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/0e6d562aa2025677>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/ade777b1187f943d> ;
+    codemeta:issueTracker <https://github.com/kingsdigitallab/framesense/issues> .
+

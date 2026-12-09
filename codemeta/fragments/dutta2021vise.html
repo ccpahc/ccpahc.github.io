@@ -1,0 +1,236 @@
+<div class="cm2h cm2h-page">
+
+
+
+<div about="https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/" class="softwaresourcecode" typeof="schema:SoftwareSourceCode">
+<div class="leftcolumn">
+<h1 property="schema:name">VISE</h1>
+<div class="description" property="schema:description">See [doc/Compiling-VISE.md](doc/Compiling-VISE.md) for instructions on
+compiling the VISE source code in Windows, Linux and MacOS
+platforms. A [Docker
+image](doc/Compiling-VISE.md#building-vise-using-docker) of VISE can
+also be build using the provided [Dockerfile](Dockerfile). For testing
+VISE source code and assessing its image retrieval performance, see
+[doc/Testing-VISE.md](doc/Testing-VISE.md). The VISE HTTP server REST
+API specification are described in
+[doc/HTTP-REST-API.md](doc/HTTP-REST-API.md).
+ 
+</div>
+<div class="go">
+<i class="fa fa-home"></i>
+<a href="https://www.robots.ox.ac.uk/~vgg/software/vise/" rel="schema:url">
+<strong>Go to the software website</strong>
+<tt property="schema:url">https://www.robots.ox.ac.uk/~vgg/software/vise/</tt>
+</a>
+</div>
+<h3 id="citation">Citation</h3>
+<p>
+    You can cite this software using the following citation generated from its metadata:
+    </p>
+<div class="reference">
+<ul>
+<li>
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/c938bca00f0a6645" typeof="https://schema.org/Person">
+<span property="schema:familyName">Dutta</span>,
+                                 <span property="schema:givenName">Abhishek</span>
+</span>
+</li>
+<li>
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/b4ede62306b8fc43" typeof="https://schema.org/Person">
+<span property="schema:familyName">Arandjelović</span>,
+                                 <span property="schema:givenName">Relja</span>
+</span>
+</li>
+<li>
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/45aa9a07d8ae71e8" typeof="https://schema.org/Role">
+                                https://www.ccpahc.ac.uk/resources/community-codes/stub/45aa9a07d8ae71e8
+                         </span>
+</li>
+<li>
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/1f6d7e12b1e9c0a6" typeof="https://schema.org/Role">
+                                https://www.ccpahc.ac.uk/resources/community-codes/stub/1f6d7e12b1e9c0a6
+                         </span>
+</li>
+<li>
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/897f478e3e5f6cd3" typeof="https://schema.org/Person">
+<span property="schema:familyName">Zisserman</span>,
+                                 <span property="schema:givenName">Andrew</span>
+</span>
+</li>
+<li>
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/ea2c752997a549d6" typeof="https://schema.org/Role">
+                                https://www.ccpahc.ac.uk/resources/community-codes/stub/ea2c752997a549d6
+                         </span>
+</li>
+</ul>
+<a href="https://www.robots.ox.ac.uk/~vgg/software/vise/">
+<strong>VISE vise-2.0.1</strong>
+</a>
+    .
+
+
+</div>
+
+
+
+</div>
+<div class="properties rightcolumn">
+<h3>Metadata Properties</h3>
+<dl>
+<dt class="version" title="The latest version of this software">Version</dt>
+<dd class="version"><span property="schema:version">
+            vise-2.0.1</span>
+
+                (<a href='## [2.0.1] - July 12, 2022
+  * fixed multiple bugs that were causing server crash
+    - handle requests for empty image asset names (e.g. GET image or GET image/)
+    - registration process of im1 and im2 transforms im2 to the im1 coordinate space, this transformation was wrongly using the size of im2 as target size when it should be using size of im1 as the target size, this crashed the server when crop bounding box fell beyond image size
+    - show error message when uploaded image exceeds size limit; removed debug messages
+    - show messages when external search returns no result
+    - thread queue now wais for all threads instead of waiting for only N-1 threads
+  * improved documentation
+    - doc/HTTP-REST-API.md :
+      - POST _search_using_features requires image features to be sent as request body
+      - added doc about performing external image search using HTTP REST API (thank you RKD team for the question)
+    - doc/Users-of-VISE.md : lists research projects and commercial products that use VISE
+    - doc/Visual-Vocabulary.md : added details about generic visual vocabulary that ships with VISE
+    - doc/FAQ.md :
+      - use hamm64 generic visual vocabulary as hamm32 slows search on large datasets; added link to generic visual vocabulary page
+      - added details about using VISE in Windows server.
+      - define the metadata fields that gets shown in the user interface
+    - doc/Testing-VISE.md : added doc for VISE tests
+    - doc/User-Guide.md : added User Guide
+  * improved build script
+    - install libjpeg and libpng libraries which are required by ImageMagick (thank you @mchesterkadwell)
+  * user uploaded images are resized before performing "upload and search"
+  * fixed "undefined" region for image search using full image
+  * rectified errors pointed by static analysis (cppcheck)
+    - close files before premature return
+    - typo in variable name
+  * removed leading space character in each line of conf.txt file entries in User-Guide (thank you leander-de-graaf)
+  * fixed Windows CI/CD build by adding double quotation to msbuild command parameter
+  * set visualization must show original image (not thumbnail) as region dimensions are only correct in original image space
+  * turn on HTTP request logging only in debug builds
+  * added visual grouping feature (available only through vise-cli command)
+  * fixed indexing time message to properly show hour field &gt; 99
+  * fixed typo in project CSS display:flex (thank you @mchesterkadwell)
+  * improved some user interface elements based on feedback from users' rel="schema:releaseNotes">release notes</a>)
+
+        </dd>
+<dt class="interface" title="Interface types">Interface types</dt>
+<dd class="interface">
+<ul>
+<li title="Sorry, we don't know what kind of interfaces this software provides. No interface types have been specified or could be automatically extracted.">Unknown</li>
+</ul>
+</dd>
+<dt class="url" title="The project website for this software">Software website</dt>
+<dd class="url">
+<ul>
+<li><i class="fa fa-home"></i> <a href="https://www.robots.ox.ac.uk/~vgg/software/vise/" rel="schema:url">https://www.robots.ox.ac.uk/~vgg/software/vise/</a></li>
+</ul>
+</dd>
+<dt class="codeRepository" title="A version controlled repository where the source code of the software is available">Source code repository</dt>
+<dd class="codeRepository"><i class="fa fa-code-branch"></i> <a href="https://gitlab.com/vgg/vise" rel="schema:codeRepository">https://gitlab.com/vgg/vise</a>
+</dd>
+<dt class="category">Category</dt>
+<dd class="category">
+<ul>
+<li property="schema:applicationCategory" title="">SoftwareSourceCode,SoftwareApplication</li>
+</ul>
+</dd>
+<dt class="keywords">Keywords <i class="fa fa-tags"></i></dt>
+<dd class="keywords">
+<ul>
+<li property="schema:keywords">image search</li>
+<li property="schema:keywords">visual search engine</li>
+</ul>
+</dd>
+<dt class="issueTracker" title="A bug-reporting and feature tracking system for this software">Issue Tracker (Support)</dt>
+<dd class="issueTracker"><a href="https://gitlab.com/vgg/vise//issues" rel="schema:issueTracker">https://gitlab.com/vgg/vise//issues</a>
+</dd>
+<dt class="license" title="The license under which the source code is published">License</dt>
+<dd class="license">
+<ul>
+<li><a href="https://gitlab.com/vgg/vise/-/blob/master/LICENSE.txt" rel="schema:license">https://gitlab.com/vgg/vise/-/blob/master/LICENSE.txt</a></li>
+</ul>
+</dd>
+<dt class="author" title="The main people that developed the software">Author(s)</dt>
+<dd class="author">
+<ul>
+<li property="schema:author">
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/c938bca00f0a6645" typeof="https://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Abhishek</span>
+<span property="schema:familyName">Dutta</span>
+<span class="affiliation" property="schema:affiliation">
+<em>(Visual Geometry Group, University of Oxford)</em>
+</span>
+</span>
+</li>
+<li property="schema:author">
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/b4ede62306b8fc43" typeof="https://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Relja</span>
+<span property="schema:familyName">Arandjelović</span>
+<span class="affiliation" property="schema:affiliation">
+<em>(Visual Geometry Group, University of Oxford)</em>
+</span>
+</span>
+</li>
+<li property="schema:author">
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/45aa9a07d8ae71e8" typeof="https://schema.org/Role">
+<i class="fa fa-user"></i> 
+
+
+
+                         </span>
+</li>
+<li property="schema:author">
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/1f6d7e12b1e9c0a6" typeof="https://schema.org/Role">
+<i class="fa fa-user"></i> 
+
+
+
+                         </span>
+</li>
+<li property="schema:author">
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/897f478e3e5f6cd3" typeof="https://schema.org/Person">
+<i class="fa fa-user"></i> 
+                                <span property="schema:givenName">Andrew</span>
+<span property="schema:familyName">Zisserman</span>
+<span class="affiliation" property="schema:affiliation">
+<em>(Visual Geometry Group, University of Oxford)</em>
+</span>
+</span>
+</li>
+<li property="schema:author">
+<span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/ea2c752997a549d6" typeof="https://schema.org/Role">
+<i class="fa fa-user"></i> 
+
+
+
+                         </span>
+</li>
+</ul>
+</dd>
+<dt class="funder" title="funder source (e.g. specific grant)">Funder</dt>
+<dd class="funder">
+<ul>
+<li> <span about="https://www.ccpahc.ac.uk/resources/community-codes/stub/85447322e5246a38" typeof="https://schema.org/Organization">
+<i class="fa fa-users"></i> 
+                                 <span property="schema:name">UKRI, EPSRC</span>
+</span>
+</li>
+</ul>
+</dd>
+<dt class="programmingLanguage">Programming Language</dt>
+<dd class="programmingLanguage">
+<ul>
+<li property="schema:programmingLanguage">C++</li>
+</ul>
+</dd>
+<dt class="contIntegration" title="Service that continuously tests the software on each change">Continuous Integration Tests</dt>
+<dd class="contIntegration"><a href="https://gitlab.com/vgg/vise/-/blob/master/.gitlab-ci.yml" rel="codemeta:contIntegration">https://gitlab.com/vgg/vise/-/blob/master/.gitlab-ci.yml</a></dd>
+</dl>
+</div>
+</div>  </div>

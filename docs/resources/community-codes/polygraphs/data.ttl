@@ -1,0 +1,30 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://github.com/alexandroskoliousis> a sdo:Person .
+
+<https://orcid.org/0000-0003-2478-6151> sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/74d411690a0cdea4> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/> ;
+    sdo:author ( <https://github.com/alexandroskoliousis> <https://github.com/amil-m> <https://orcid.org/0000-0003-2478-6151> <https://github.com/Prudhvivuda> <https://github.com/sudopluto> <https://github.com/PujithaSaiTulasi> ) ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/029d33c78d79fa66>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/0e4d8c8655be700d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/1a1ef9e52c78ae04>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/bce1806036f61c6d>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d98c77e167820a2e> ;
+    codemeta:contIntegration <https://raw.githubusercontent.com/alexandroskoliousis/polygraphs/main/.github/workflows/deploy.yml> ;
+    codemeta:issueTracker <https://github.com/alexandroskoliousis/polygraphs/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/d762d69830f3efbf> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/74d411690a0cdea4> a sdo:Organization .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/ad4ff416df65cc73> sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/37986347237e0123> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/d762d69830f3efbf> a sdo:ScholarlyArticle ;
+    sdo:author [ rdf:rest [ rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/967d92110cb843e3> ;
+                    rdf:rest [ rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/ad4ff416df65cc73> ] ] ] .
+

@@ -1,0 +1,357 @@
+/*
+ * Community Codes Directory (resources/community-codes/).
+ *
+ * Styles the HTML that codemeta2html generates (inserted by hooks/codemeta.py),
+ * replacing codemeta2html's own stylesheet. Everything is scoped under .cm2h
+ * and uses Material's CSS variables, so it follows the site palette.
+ */
+
+/* ---------- shared ---------- */
+
+.md-typeset .cm2h ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.md-typeset .cm2h li {
+  margin: 0;
+}
+
+.md-typeset .cm2h .cm2h-icon {
+  color: var(--md-default-fg-color--light);
+  margin-right: 0.2em;
+}
+
+/* Small pill labels: keywords, interface types, development status. */
+.md-typeset .cm2h .keywords li,
+.md-typeset .cm2h .interface li,
+.md-typeset .cm2h .developmentStatus li,
+.md-typeset .cm2h .category li {
+  display: inline-block;
+  margin: 0 0.3em 0.3em 0;
+  padding: 0 0.6em;
+  border-radius: 1em;
+  background-color: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color--light);
+  font-size: 0.7rem;
+  line-height: 1.6;
+}
+
+.md-typeset .cm2h .negative {
+  color: var(--md-default-fg-color--lighter);
+}
+
+.md-typeset .cm2h .badge {
+  vertical-align: middle;
+  margin-left: 0.4em;
+}
+
+.md-typeset .cm2h-intro,
+.md-typeset .cm2h-downloads,
+.md-typeset .cm2h-credit {
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .cm2h-credit {
+  font-size: 0.7rem;
+  margin-top: 2em;
+}
+
+/* ---------- card index ---------- */
+
+.md-typeset .cm2h-index .cardcontainer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.2rem;
+}
+
+@media screen and (min-width: 60em) {
+  .md-typeset .cm2h-index .cardcontainer {
+    grid-template-columns: 12rem minmax(0, 1fr);
+  }
+}
+
+/* Filters panel: a sticky column on wide screens, a block above the cards otherwise. */
+.md-typeset .cm2h-index .margincolumn {
+  align-self: start;
+  font-size: 0.7rem;
+}
+
+@media screen and (max-width: 59.99em) {
+  .md-typeset .cm2h-index .margincolumn {
+    max-height: 14rem;
+    overflow-y: auto;
+    padding: 0.4rem 0.6rem;
+    border: 0.05rem solid var(--md-default-fg-color--lightest);
+  }
+}
+
+@media screen and (min-width: 60em) {
+  .md-typeset .cm2h-index .margincolumn {
+    position: sticky;
+    top: 4.8rem;
+    max-height: calc(100vh - 6rem);
+    overflow-y: auto;
+  }
+}
+
+.md-typeset .cm2h .cm2h-filters-title {
+  margin: 0 0 0.4em;
+  font-family: "Lexend", sans-serif;
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .cm2h #filters button {
+  margin-bottom: 0.6em;
+  padding: 0.1em 0.6em;
+  border: 0.05rem solid var(--md-default-fg-color--lighter);
+  border-radius: 0.2rem;
+  background: none;
+  color: var(--md-typeset-a-color);
+  cursor: pointer;
+  font-size: 0.65rem;
+}
+
+.md-typeset .cm2h #filters button:hover {
+  border-color: var(--md-accent-fg-color);
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .cm2h #filters > ul > li {
+  margin-bottom: 0.8em;
+}
+
+.md-typeset .cm2h #filters > ul > li > label {
+  display: block;
+  margin-bottom: 0.2em;
+  font-weight: 700;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .cm2h #filters label {
+  overflow-wrap: anywhere;
+}
+
+.md-typeset .cm2h #filters li li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3em;
+  line-height: 1.5;
+}
+
+.md-typeset .cm2h #filters input[type="checkbox"] {
+  accent-color: var(--md-primary-fg-color);
+}
+
+/* Cards, in the style of Material's grid cards. */
+.md-typeset .cm2h-index .maincolumn {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr));
+  gap: 0.8rem;
+  align-content: start;
+}
+
+.md-typeset .cm2h .card {
+  display: flex;
+  flex-direction: column;
+  padding: 0.8rem;
+  border: 0.05rem solid var(--md-default-fg-color--lightest);
+  border-radius: 0.1rem;
+  transition: border-color 250ms, box-shadow 250ms;
+}
+
+.md-typeset .cm2h .card:hover {
+  border-color: transparent;
+  box-shadow: var(--md-shadow-z2);
+}
+
+.md-typeset .cm2h .card .topbar:has(li) {
+  margin-bottom: 0.4em;
+}
+
+.md-typeset .cm2h .card .topbar > div,
+.md-typeset .cm2h .card .topbar ul {
+  display: inline;
+}
+
+.md-typeset .cm2h .card .flexcard {
+  flex-grow: 1;
+}
+
+.md-typeset .cm2h .card h2 {
+  margin: 0 0 0.4em;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.md-typeset .cm2h .card h2 .version {
+  margin-left: 0.3em;
+  font-size: 0.7rem;
+  font-weight: 400;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .cm2h .card .author li {
+  display: inline;
+  margin-right: 0.6em;
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .cm2h .card .description {
+  margin: 0.4em 0;
+  font-size: 0.75rem;
+}
+
+/* Long descriptions are clamped on cards; the full text is on the code's page. */
+.md-typeset .cm2h .card .description em {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+  overflow: hidden;
+  font-style: normal;
+}
+
+.md-typeset .cm2h .card .keywords > .cm2h-icon {
+  display: none;
+}
+
+.md-typeset .cm2h .card .keywords ul {
+  margin: 0.4em 0;
+}
+
+.md-typeset .cm2h .card .minilinks a,
+.md-typeset .cm2h .card .minilinks a .cm2h-icon {
+  margin-right: 0.3em;
+  color: var(--md-typeset-a-color);
+}
+
+.md-typeset .cm2h .card .links {
+  margin-top: 0.4em;
+  font-size: 0.75rem;
+}
+
+.md-typeset .cm2h .card .dateCreated,
+.md-typeset .cm2h .card .dateModified {
+  margin-top: 0.4em;
+  font-size: 0.65rem;
+  color: var(--md-default-fg-color--lighter);
+}
+
+.md-typeset .cm2h .card div.dateModified {
+  margin-top: 0;
+}
+
+/* ---------- table view ---------- */
+
+/* The table has no class, so Material already styles it; just tighten it. */
+.md-typeset .cm2h-table table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  font-size: 0.7rem;
+}
+
+.md-typeset .cm2h-table td.description em {
+  font-style: normal;
+}
+
+.md-typeset .cm2h-table td ul li {
+  margin-bottom: 0.2em;
+}
+
+/* ---------- per-code page ---------- */
+
+.md-typeset .cm2h-page .softwaresourcecode {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-typeset .cm2h-page .softwaresourcecode {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+}
+
+.md-typeset .cm2h-page .leftcolumn > h1 {
+  margin-bottom: 0.6em;
+}
+
+.md-typeset .cm2h-page .go {
+  margin: 1em 0;
+  padding: 0.6em 0.8em;
+  border-left: 0.2rem solid var(--md-primary-fg-color);
+  background-color: var(--md-code-bg-color);
+}
+
+.md-typeset .cm2h-page .go tt {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--light);
+  word-break: break-all;
+}
+
+.md-typeset .cm2h-page .references > ul > li {
+  margin-bottom: 0.8em;
+}
+
+.md-typeset .cm2h-page .reference > ul {
+  display: inline;
+}
+
+.md-typeset .cm2h-page .reference > ul > li {
+  display: inline;
+}
+
+.md-typeset .cm2h-page .reference > ul > li:not(:last-child)::after {
+  content: "; ";
+}
+
+/* Metadata properties: a two-column definition list, stacked on narrow screens. */
+.md-typeset .cm2h-page .properties {
+  font-size: 0.7rem;
+}
+
+.md-typeset .cm2h-page .properties h3 {
+  margin-top: 0;
+}
+
+.md-typeset .cm2h-page .properties dl {
+  display: grid;
+  grid-template-columns: minmax(7rem, max-content) 1fr;
+  margin: 0;
+  border-top: 0.05rem solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .cm2h-page .properties dt,
+.md-typeset .cm2h-page .properties dd {
+  margin: 0;
+  padding: 0.4em 0.6em 0.4em 0;
+  border-bottom: 0.05rem solid var(--md-default-fg-color--lightest);
+  overflow-wrap: anywhere;
+}
+
+.md-typeset .cm2h-page .properties dt {
+  font-weight: 700;
+  color: var(--md-default-fg-color--light);
+}
+
+@media screen and (max-width: 30em) {
+  .md-typeset .cm2h-page .properties dl {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .cm2h-page .properties dt {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+/* Generated pages: hide "edit/view source", which would point at a generated stub. */
+.md-content:has(.cm2h-page) .md-content__button {
+  display: none;
+}
