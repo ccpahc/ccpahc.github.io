@@ -20,5 +20,5 @@ Browse the cards below, filter them by keyword, or switch to the [table view](ta
 
 <!-- codemeta-fragment -->
 
-Generated with [codemeta2html](https://github.com/proycon/codemeta2html) and [codemetapy](https://github.com/proycon/codemetapy).
+Generated with [codemeta2html](https://codeberg.org/proycon/codemeta2html) and [codemetapy](https://codeberg.org/proycon/codemetapy).
 { .cm2h-credit }

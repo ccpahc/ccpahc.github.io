@@ -18,5 +18,5 @@ The same records as the [card view](index.md), one row per code. Metadata: [JSON
 
 <!-- codemeta-fragment -->
 
-Generated with [codemeta2html](https://github.com/proycon/codemeta2html) and [codemetapy](https://github.com/proycon/codemetapy).
+Generated with [codemeta2html](https://codeberg.org/proycon/codemeta2html) and [codemetapy](https://codeberg.org/proycon/codemetapy).
 { .cm2h-credit }
