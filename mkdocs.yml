@@ -89,4 +89,5 @@ nav:
       - UK HPC User Documentation Sites: resources/sites.md
       - Community Codes Directory:
           - resources/community-codes/index.md
+          - List your code: resources/community-codes/contribute.md
   - About: about.md

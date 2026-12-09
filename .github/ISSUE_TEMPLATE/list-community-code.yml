@@ -1,0 +1,51 @@
+name: List my code in the Community Codes Directory
+description: Ask for your research software to be listed, using the codemeta.json in your repository.
+title: "List in directory: "
+labels: ["community-codes"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for adding your code to the [Community Codes Directory](https://www.ccpahc.ac.uk/resources/community-codes/). Before you submit, please read [how to list your code](https://www.ccpahc.ac.uk/resources/community-codes/contribute/), and make sure your repository has a `codemeta.json` with the required fields.
+
+        **This issue is public.** Please don't include email addresses or other personal contact details here.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository URL
+      description: The public repository that holds your codemeta.json.
+      placeholder: https://github.com/your-organisation/your-code
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Location of codemeta.json, if not at the repository root
+      description: Leave blank if codemeta.json is at the root of the default branch.
+      placeholder: e.g. docs/codemeta.json on branch main
+    validations:
+      required: false
+  - type: input
+    id: identifier
+    attributes:
+      label: Preferred short name for the directory page (optional)
+      description: Lowercase letters, digits and hyphens. It becomes the page address, /resources/community-codes/<short-name>/. We'll suggest one if you leave this blank.
+      placeholder: your-code
+    validations:
+      required: false
+  - type: textarea
+    id: about
+    attributes:
+      label: Anything else we should know?
+      description: For example, your connection to the code, or how it's used in arts, humanities or culture research.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I'm an owner or maintainer of this code, or have their agreement to list it.
+          required: true
+        - label: I understand that the metadata in codemeta.json, apart from email addresses, will be published on the CCP-AHC website, and that later changes to the file will be picked up.
+          required: true
