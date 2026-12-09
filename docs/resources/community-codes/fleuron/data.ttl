@@ -1,1 +1,24 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/fleuron/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/fleuron/> ;
+    sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/78bde2e5448e94d3> ) ;
+    sdo:copyrightHolder <https://www.ccpahc.ac.uk/resources/community-codes/stub/424e76d26f76bfa6> ;
+    sdo:license <http://spdx.org/licenses/BSD-3-Clause> ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/ed7724eddbd1d595> ;
+    codemeta:issueTracker <https://github.com/dgorissen/fleuron/issues> ;
+    codemeta:readme <https://github.com/dgorissen/fleuron/blob/master/README.md> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/28ef0964d50cbaa8> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/28ef0964d50cbaa8> a sdo:ScholarlyArticle ;
+    sdo:author [ rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/4fbd0e69a6a68ac3> ;
+            rdf:rest [ rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/8165ac55072d2250> ;
+                    rdf:rest [ ] ] ] .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/424e76d26f76bfa6> a sdo:Organization .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/78bde2e5448e94d3> a sdo:Person .
 

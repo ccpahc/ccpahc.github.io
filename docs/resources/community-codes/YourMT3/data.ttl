@@ -1,1 +1,25 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://github.com/mimbres> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/9b04a6658c56715d> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/YourMT3/> ;
+    sdo:author ( <https://github.com/mimbres> ) ;
+    sdo:license <http://spdx.org/licenses/GPL-3.0> ;
+    codemeta:issueTracker <https://github.com/mimbres/YourMT3/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/3dcb5ec398333f32> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3dcb5ec398333f32> a sdo:ScholarlyArticle ;
+    sdo:author [ rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/f81e22c28d26a164> ;
+            rdf:rest [ rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/a0ec6a091ea38107> ;
+                    rdf:rest [ rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/40d62887db14c42e> ;
+                            rdf:rest [ rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/fc8f6c41eb9fa43e> ] ] ] ] .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/40d62887db14c42e> sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/0992533282732c20> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/9b04a6658c56715d> a sdo:Organization .
 

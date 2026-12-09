@@ -1,1 +1,33 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/WISE/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/WISE/> ;
+    sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/62654834cb36dddb> <https://www.ccpahc.ac.uk/resources/community-codes/stub/52493ed71a3bb840> <https://www.ccpahc.ac.uk/resources/community-codes/stub/2cd164d5ef00acb6> <https://www.ccpahc.ac.uk/resources/community-codes/stub/1c8bcc7df6d0cc0c> <https://www.ccpahc.ac.uk/resources/community-codes/stub/41803b2d3babb30f> ) ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/28dfc91fb3e54382> ;
+    sdo:license <http://spdx.org/licenses/Apache-2.0> ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/05355a7e94d45fd4>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/069daaf08959f729>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/09d705d4c18f4048>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/200ef2f4e90ced68>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/3edf6d3a3a0e9da4>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/5f9332f64d7c1c79>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/626bcadbe3387935>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/6aa92e059704272f>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/7148f93c9807c580>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/9797ed80153d278e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/af3e7abc6499fa4c>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c1c0e3809af8487f> ;
+    codemeta:contIntegration <https://gitlab.com/vgg/wise/wise/-/blob/main/.gitlab-ci.yml> ;
+    codemeta:issueTracker <https://gitlab.com/vgg/wise/wise/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/13acfea549bf65ba> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/13acfea549bf65ba> a sdo:ScholarlyArticle ;
+    sdo:author [ rdf:rest [ rdf:rest [ rdf:rest [ rdf:rest [ ] ] ] ] ] .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/28dfc91fb3e54382> a sdo:Organization .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/62654834cb36dddb> a sdo:Person .
 

@@ -1,10 +1,10 @@
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://w3id.org/software-iodata",
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
         "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
         "https://schema.org",
-        "https://w3id.org/software-types"
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/YuE/",
     "@type": "SoftwareSourceCode",
@@ -48,48 +48,33 @@
         "author": [
             {
                 "@type": "Person",
-                "familyName": "Yuan",
-                "givenName": "Ruibin"
+                "familyName": "Benetos",
+                "givenName": "Emmanouil"
             },
             {
                 "@type": "Person",
-                "familyName": "Lin",
-                "givenName": "Hanfeng"
+                "familyName": "Chen",
+                "givenName": "Wenhu"
             },
             {
                 "@type": "Person",
-                "familyName": "Guo",
-                "givenName": "Shuyue"
+                "familyName": "Chen",
+                "givenName": "Xie"
             },
             {
                 "@type": "Person",
-                "familyName": "Zhang",
-                "givenName": "Ge"
+                "familyName": "Chen",
+                "givenName": "Yong"
             },
             {
                 "@type": "Person",
-                "familyName": "Pan",
-                "givenName": "Jiahao"
+                "familyName": "Chi",
+                "givenName": "Xiaowei"
             },
             {
                 "@type": "Person",
-                "familyName": "Zang",
-                "givenName": "Yongyi"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Liu",
-                "givenName": "Haohe"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Liang",
-                "givenName": "Yiming"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Ma",
-                "givenName": "Wenye"
+                "familyName": "Dannenberg",
+                "givenName": "Roger"
             },
             {
                 "@type": "Person",
@@ -103,13 +88,18 @@
             },
             {
                 "@type": "Person",
-                "familyName": "Ye",
-                "givenName": "Zhen"
+                "familyName": "Guo",
+                "givenName": "Shuyue"
             },
             {
                 "@type": "Person",
-                "familyName": "Zheng",
-                "givenName": "Tianyu"
+                "familyName": "Guo",
+                "givenName": "Yike"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Huang",
+                "givenName": "Wenhao"
             },
             {
                 "@type": "Person",
@@ -118,33 +108,13 @@
             },
             {
                 "@type": "Person",
-                "familyName": "Ma",
-                "givenName": "Yinghao"
+                "familyName": "Li",
+                "givenName": "Peng"
             },
             {
                 "@type": "Person",
-                "familyName": "Liu",
-                "givenName": "Minghao"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Tian",
-                "givenName": "Zeyue"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Zhou",
-                "givenName": "Ziya"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Xue",
-                "givenName": "Liumeng"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Qu",
-                "givenName": "Xingwei"
+                "familyName": "Li",
+                "givenName": "Xu"
             },
             {
                 "@type": "Person",
@@ -153,13 +123,48 @@
             },
             {
                 "@type": "Person",
-                "familyName": "Wu",
-                "givenName": "Shangda"
+                "familyName": "Liang",
+                "givenName": "Yiming"
             },
             {
                 "@type": "Person",
-                "familyName": "Shen",
-                "givenName": "Tianhao"
+                "familyName": "Lin",
+                "givenName": "Chenghua"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Lin",
+                "givenName": "Hanfeng"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Liu",
+                "givenName": "Haohe"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Liu",
+                "givenName": "Jiaheng"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Liu",
+                "givenName": "Minghao"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Liu",
+                "givenName": "Shansong"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Ma",
+                "givenName": "Wenye"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Ma",
+                "givenName": "Yinghao"
             },
             {
                 "@type": "Person",
@@ -168,8 +173,43 @@
             },
             {
                 "@type": "Person",
-                "familyName": "Zhan",
-                "givenName": "Jun"
+                "familyName": "Mei",
+                "givenName": "Lingrui"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Pan",
+                "givenName": "Jiahao"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Pang",
+                "givenName": "Guojian"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Qiu",
+                "givenName": "Xipeng"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Qu",
+                "givenName": "Xingwei"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Shen",
+                "givenName": "Tianhao"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Tan",
+                "givenName": "Xu"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Tian",
+                "givenName": "Zeyue"
             },
             {
                 "@type": "Person",
@@ -179,22 +219,7 @@
             {
                 "@type": "Person",
                 "familyName": "Wang",
-                "givenName": "Yatian"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Chi",
-                "givenName": "Xiaowei"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Zhang",
-                "givenName": "Xinyue"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Yang",
-                "givenName": "Zhenzhu"
+                "givenName": "Junjie"
             },
             {
                 "@type": "Person",
@@ -203,38 +228,8 @@
             },
             {
                 "@type": "Person",
-                "familyName": "Liu",
-                "givenName": "Shansong"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Mei",
-                "givenName": "Lingrui"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Li",
-                "givenName": "Peng"
-            },
-            {
-                "@type": "Person",
                 "familyName": "Wang",
-                "givenName": "Junjie"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Yu",
-                "givenName": "Jianwei"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Pang",
-                "givenName": "Guojian"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Li",
-                "givenName": "Xu"
+                "givenName": "Yatian"
             },
             {
                 "@type": "Person",
@@ -243,33 +238,8 @@
             },
             {
                 "@type": "Person",
-                "familyName": "Zhou",
-                "givenName": "Xiaohuan"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Yu",
-                "givenName": "Lijun"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Benetos",
-                "givenName": "Emmanouil"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Chen",
-                "givenName": "Yong"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Lin",
-                "givenName": "Chenghua"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Chen",
-                "givenName": "Xie"
+                "familyName": "Wu",
+                "givenName": "Shangda"
             },
             {
                 "@type": "Person",
@@ -278,48 +248,8 @@
             },
             {
                 "@type": "Person",
-                "familyName": "Zhang",
-                "givenName": "Zhaoxiang"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Zhang",
-                "givenName": "Chao"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Chen",
-                "givenName": "Wenhu"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Zhou",
-                "givenName": "Xinyu"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Qiu",
-                "givenName": "Xipeng"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Dannenberg",
-                "givenName": "Roger"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Liu",
-                "givenName": "Jiaheng"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Yang",
-                "givenName": "Jian"
-            },
-            {
-                "@type": "Person",
-                "familyName": "Huang",
-                "givenName": "Wenhao"
+                "familyName": "Xue",
+                "givenName": "Liumeng"
             },
             {
                 "@type": "Person",
@@ -328,13 +258,83 @@
             },
             {
                 "@type": "Person",
-                "familyName": "Tan",
-                "givenName": "Xu"
+                "familyName": "Yang",
+                "givenName": "Jian"
             },
             {
                 "@type": "Person",
-                "familyName": "Guo",
-                "givenName": "Yike"
+                "familyName": "Yang",
+                "givenName": "Zhenzhu"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Ye",
+                "givenName": "Zhen"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Yu",
+                "givenName": "Jianwei"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Yu",
+                "givenName": "Lijun"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Yuan",
+                "givenName": "Ruibin"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zang",
+                "givenName": "Yongyi"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhan",
+                "givenName": "Jun"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhang",
+                "givenName": "Chao"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhang",
+                "givenName": "Ge"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhang",
+                "givenName": "Xinyue"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhang",
+                "givenName": "Zhaoxiang"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zheng",
+                "givenName": "Tianyu"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhou",
+                "givenName": "Xiaohuan"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhou",
+                "givenName": "Xinyu"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Zhou",
+                "givenName": "Ziya"
             }
         ],
         "datePublished": "2025-09-15",

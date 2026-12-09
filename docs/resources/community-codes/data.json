@@ -1,10 +1,10 @@
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://w3id.org/software-iodata",
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
         "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
         "https://schema.org",
-        "https://w3id.org/software-types"
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@graph": [
         {
@@ -154,11 +154,6 @@
                 "author": [
                     {
                         "@type": "Person",
-                        "familyName": "Wilkinson",
-                        "givenName": "Hazel"
-                    },
-                    {
-                        "@type": "Person",
                         "familyName": "Briggs",
                         "givenName": "James"
                     },
@@ -166,6 +161,11 @@
                         "@type": "Person",
                         "familyName": "Gorissen",
                         "givenName": "Dirk"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Wilkinson",
+                        "givenName": "Hazel"
                     }
                 ],
                 "datePublished": "2021-05-21",
@@ -562,11 +562,6 @@
                 "author": [
                     {
                         "@type": "Person",
-                        "familyName": "Thomas",
-                        "givenName": "Alan"
-                    },
-                    {
-                        "@type": "Person",
                         "familyName": "Gaizauskas",
                         "givenName": "Robert"
                     },
@@ -574,6 +569,11 @@
                         "@type": "Person",
                         "familyName": "Lu",
                         "givenName": "Haiping"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Thomas",
+                        "givenName": "Alan"
                     }
                 ],
                 "datePublished": "May 2024",
@@ -719,16 +719,16 @@
                     "givenName": "Stephen"
                 },
                 {
-                    "@id": "https://github.com/rsimon",
-                    "@type": "Person",
-                    "familyName": "Simon",
-                    "givenName": "Rainer"
-                },
-                {
                     "@id": "https://github.com/thegsi",
                     "@type": "Person",
                     "familyName": "Rees",
                     "givenName": "Gethin"
+                },
+                {
+                    "@id": "https://github.com/rsimon",
+                    "@type": "Person",
+                    "familyName": "Simon",
+                    "givenName": "Rainer"
                 }
             ],
             "dateCreated": "2022-04-23",
@@ -759,16 +759,6 @@
             "applicationCategory": "Archaeology",
             "author": [
                 {
-                    "@id": "https://orcid.org/0009-0005-8601-3164",
-                    "@type": "Person",
-                    "affiliation": {
-                        "@type": "Organization",
-                        "name": "University of Sheffield"
-                    },
-                    "familyName": "Moody",
-                    "givenName": "Bryony"
-                },
-                {
                     "@id": "https://orcid.org/0000-0001-9277-8394",
                     "@type": "Person",
                     "affiliation": {
@@ -786,6 +776,16 @@
                     },
                     "familyName": "Ghosh",
                     "givenName": "Shreyan"
+                },
+                {
+                    "@id": "https://orcid.org/0009-0005-8601-3164",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "University of Sheffield"
+                    },
+                    "familyName": "Moody",
+                    "givenName": "Bryony"
                 }
             ],
             "codeRepository": "https://github.com/bryonymoody/PolyChron",
@@ -793,6 +793,11 @@
             "dateModified": "2025-10-07",
             "datePublished": "2025-09-10",
             "description": "Analysis and archiving of archaeological dating evidence",
+            "documentation": {
+                "@type": "WebSite",
+                "description": "PolyChron Documentation",
+                "url": "https://bryonymoody.github.io/PolyChron/"
+            },
             "downloadUrl": "https://github.com/bryonymoody/PolyChron/releases",
             "identifier": "PolyChron",
             "isAccessibleForFree": true,
@@ -815,16 +820,6 @@
                 "@type": "ScholarlyArticle",
                 "author": [
                     {
-                        "@id": "https://orcid.org/0009-0005-8601-3164",
-                        "@type": "Person",
-                        "affiliation": {
-                            "@type": "Organization",
-                            "name": "University of Sheffield"
-                        },
-                        "familyName": "Moody",
-                        "givenName": "Bryony"
-                    },
-                    {
                         "@id": "https://orcid.org/0000-0001-9277-8394",
                         "@type": "Person",
                         "affiliation": {
@@ -842,6 +837,16 @@
                         },
                         "familyName": "Ghosh",
                         "givenName": "Shreyan"
+                    },
+                    {
+                        "@id": "https://orcid.org/0009-0005-8601-3164",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "University of Sheffield"
+                        },
+                        "familyName": "Moody",
+                        "givenName": "Bryony"
                     }
                 ],
                 "datePublished": "2023",
@@ -853,11 +858,6 @@
             "releaseNotes": "# PolyChron v0.2.1\n\nPolyChron `v0.2.1` is the first release of PolyChron available via [PyPI](https://pypi.org/project/polychron/0.2.1/).\n\n---\n\nPolyChron is a GUI application designed to facilitate the analysis and archiving of archaeological dating evidence. \nIt supports the management of both relative and absolute dating evidence, enabling users to build multiple chronological models within a Bayesian modelling framework.\n\nKey features include:\n\n- Graph-theoretic representations of stratigraphic sequences, which users can explore and edit via an intuitive point-and-click interface.\n\n- The ability to input prior knowledge, such as:\n\n    - Groupings of archaeological contexts\n\n    - Identification of residual or intrusive samples\n\n    - Relationships between different groups\n\nUsing this information, PolyChron constructs a hierarchical Bayesian model and uses an MCMC (Markov Chain Monte Carlo) algorithm to estimate the posterior calendar ages of samples.\n\nAll outputs, including raw digital data (as input by the user), model representations, results, and supplementary notes are saved locally.\nThis ensures the full site archive is preserved for future use and long-term archiving with the Archaeology Data Service.\n\n## Documentation and Support\n\n- [Getting Started](https://bryonymoody.github.io/PolyChron/getting-started/)\n- [Online userguide and developer reference](https://bryonymoody.github.io/PolyChron).\n- [GitHub Issues](https://github.com/bryonymoody/PolyChron/issues)\n\n## Installing PolyChron\n\n`polychron` is a [Python package](https://pypi.org/project/polychron/) which uses [Graphviz](https://graphviz.org/) for graph rendering.\n\nBefore you install `polychron`, you should ensure a compatible version of python is available (with `pip`, `tkinter` and ideally `venv`) and should install `graphviz`.\n\n- [Python](https://www.python.org/)\n    - `3.9` - `3.13`\n\n- [Graphviz](https://www.graphviz.org/)\n    - which you can [install manually](https://graphviz.org/download/)) or through your system package manager:\n        - Linux\n            ```sh\n            # debian, ubuntu, etc.\n            sudo apt install graphviz\n            # fedora, RHEL, Rocky, etc.\n            sudo dnf install graphviz\n            ```\n        - macOS\n            ```sh\n            # using brew (if installed)\n            brew install graphviz\n            ```\n        - Windows\n            ```pwsh\n            # using chocolatey (if installed)\n            choco install graphviz --no-progress -y\n            ```\n\n- [tkinter](https://docs.python.org/3/library/tkinter.html)\n    - Although `tkinter` is part of the Python3 standard library, it is not included in all pre-compiled python distributions. If you encounter errors related to importing `tkinter`, you may need to install it.\n    - linux\n        ```bash\n        # e.g. for Ubuntu/Debian\n        apt-get install python3-tk\n        ```\n    - macOS\n        ```sh\n        # using brew (if python was installed with brew)\n        brew install python-tk\n        ```\n\n### Installing `polychron` from PyPI\n\n`polychron` is a [Python package](https://pypi.org/project/polychron/) and released versions of `polychron` can be installed from PyPI using `pip`, ideally in a [virtual environment](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/).\n\n```bash\npython3 -m pip install polychron==v0.2.1\n```\n\n### Installing `polychron` from source\n\nIf you wish to install PolyChron from source, please see the [Readme](https://github.com/bryonymoody/polychron/tree/v0.2.1?tab=readme-ov-file#installing-polychron-from-source).\n\n\n## Known Issues\n\nFor a full list of known issues, please see the [GitHub Issues](https://github.com/bryonymoody/PolyChron/issues).\n\nNotably, `uv` managed installations of python are not currently usable with `polychron`. See [bryonymoody/PolyChron#104](https://github.com/bryonymoody/PolyChron/issues/104) for more information.\n",
             "runtimePlatform": "Python3",
             "sameAs": "https://doi.org/10.5281/zenodo.17092267",
-            "softwareHelp": {
-                "@type": "WebSite",
-                "description": "PolyChron Documentation",
-                "url": "https://bryonymoody.github.io/PolyChron/"
-            },
             "softwareRequirements": [
                 "hatchling",
                 {
@@ -893,14 +893,14 @@
             "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
             "author": [
                 {
-                    "@id": "https://orcid.org/0000-0002-5060-3307",
+                    "@id": "https://orcid.org/0000-0003-3426-8200",
                     "@type": "Person",
                     "affiliation": {
                         "@type": "Organization",
-                        "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
+                        "name": "Department of Digital Humanities, King’s College London, London, United Kingdom"
                     },
-                    "familyName": "Marongiu",
-                    "givenName": "Paola"
+                    "familyName": "McGillivray",
+                    "givenName": "Barbara"
                 },
                 {
                     "@id": "https://orcid.org/0000-0002-1551-7438",
@@ -913,14 +913,14 @@
                     "givenName": "Anas Fahad"
                 },
                 {
-                    "@id": "https://orcid.org/0000-0003-3426-8200",
+                    "@id": "https://orcid.org/0000-0002-5060-3307",
                     "@type": "Person",
                     "affiliation": {
                         "@type": "Organization",
-                        "name": "Department of Digital Humanities, King’s College London, London, United Kingdom"
+                        "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
                     },
-                    "familyName": "McGillivray",
-                    "givenName": "Barbara"
+                    "familyName": "Marongiu",
+                    "givenName": "Paola"
                 }
             ],
             "codeRepository": "https://marketplace.sshopencloud.eu/workflow/yStoh2",
@@ -947,16 +947,6 @@
                 "@type": "ScholarlyArticle",
                 "author": [
                     {
-                        "@id": "https://orcid.org/0000-0002-5060-3307",
-                        "@type": "Person",
-                        "affiliation": {
-                            "@type": "Organization",
-                            "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
-                        },
-                        "familyName": "Marongiu",
-                        "givenName": "Paola"
-                    },
-                    {
                         "@id": "https://orcid.org/0000-0003-3426-8200",
                         "@type": "Person",
                         "affiliation": {
@@ -975,6 +965,16 @@
                         },
                         "familyName": "Khan",
                         "givenName": "Anas Fahad"
+                    },
+                    {
+                        "@id": "https://orcid.org/0000-0002-5060-3307",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
+                        },
+                        "familyName": "Marongiu",
+                        "givenName": "Paola"
                     }
                 ],
                 "datePublished": "2024-01-30",
@@ -994,6 +994,15 @@
                         "@type": "Organization",
                         "name": "Visual Geometry Group, University of Oxford"
                     },
+                    "familyName": "Arandjelović",
+                    "givenName": "Relja"
+                },
+                {
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Visual Geometry Group, University of Oxford"
+                    },
                     "familyName": "Dutta",
                     "givenName": "Abhishek"
                 },
@@ -1003,25 +1012,16 @@
                         "@type": "Organization",
                         "name": "Visual Geometry Group, University of Oxford"
                     },
-                    "familyName": "Arandjelović",
-                    "givenName": "Relja"
-                },
-                {
-                    "@type": "Role",
-                    "roleName": "Investigation"
+                    "familyName": "Zisserman",
+                    "givenName": "Andrew"
                 },
                 {
                     "@type": "Role",
                     "roleName": "Conceptualization"
                 },
                 {
-                    "@type": "Person",
-                    "affiliation": {
-                        "@type": "Organization",
-                        "name": "Visual Geometry Group, University of Oxford"
-                    },
-                    "familyName": "Zisserman",
-                    "givenName": "Andrew"
+                    "@type": "Role",
+                    "roleName": "Investigation"
                 },
                 {
                     "@type": "Role",
@@ -1068,8 +1068,8 @@
             "author": [
                 {
                     "@type": "Person",
-                    "familyName": "Sridhar",
-                    "givenName": "Prasanna"
+                    "familyName": "Dutta",
+                    "givenName": "Abhishek"
                 },
                 {
                     "@type": "Person",
@@ -1083,13 +1083,13 @@
                 },
                 {
                     "@type": "Person",
-                    "familyName": "Zisserman",
-                    "givenName": "Andrew"
+                    "familyName": "Sridhar",
+                    "givenName": "Prasanna"
                 },
                 {
                     "@type": "Person",
-                    "familyName": "Dutta",
-                    "givenName": "Abhishek"
+                    "familyName": "Zisserman",
+                    "givenName": "Andrew"
                 }
             ],
             "codeRepository": "https://gitlab.com/vgg/wise/wise",
@@ -1124,8 +1124,8 @@
                 "author": [
                     {
                         "@type": "Person",
-                        "familyName": "Sridhar",
-                        "givenName": "Prasanna"
+                        "familyName": "Dutta",
+                        "givenName": "Abhishek"
                     },
                     {
                         "@type": "Person",
@@ -1139,13 +1139,13 @@
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Zisserman",
-                        "givenName": "Andrew"
+                        "familyName": "Sridhar",
+                        "givenName": "Prasanna"
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Dutta",
-                        "givenName": "Abhishek"
+                        "familyName": "Zisserman",
+                        "givenName": "Andrew"
                     }
                 ],
                 "datePublished": "2026-02-13",
@@ -1259,10 +1259,10 @@
                         "@type": "Person",
                         "affiliation": {
                             "@type": "Organization",
-                            "name": "Centre for Digital Music, Queen Mary University of London"
+                            "name": "Huawei"
                         },
-                        "familyName": "Chang",
-                        "givenName": "Sungkyun"
+                        "familyName": "Kirchhoff",
+                        "givenName": "Holger"
                     },
                     {
                         "@type": "Person",
@@ -1277,10 +1277,10 @@
                         "@type": "Person",
                         "affiliation": {
                             "@type": "Organization",
-                            "name": "Huawei"
+                            "name": "Centre for Digital Music, Queen Mary University of London"
                         },
-                        "familyName": "Kirchhoff",
-                        "givenName": "Holger"
+                        "familyName": "Chang",
+                        "givenName": "Sungkyun"
                     },
                     {
                         "@type": "Person",
@@ -1341,48 +1341,33 @@
                 "author": [
                     {
                         "@type": "Person",
-                        "familyName": "Yuan",
-                        "givenName": "Ruibin"
+                        "familyName": "Benetos",
+                        "givenName": "Emmanouil"
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Lin",
-                        "givenName": "Hanfeng"
+                        "familyName": "Chen",
+                        "givenName": "Wenhu"
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Guo",
-                        "givenName": "Shuyue"
+                        "familyName": "Chen",
+                        "givenName": "Xie"
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Zhang",
-                        "givenName": "Ge"
+                        "familyName": "Chen",
+                        "givenName": "Yong"
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Pan",
-                        "givenName": "Jiahao"
+                        "familyName": "Chi",
+                        "givenName": "Xiaowei"
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Zang",
-                        "givenName": "Yongyi"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Liu",
-                        "givenName": "Haohe"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Liang",
-                        "givenName": "Yiming"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Ma",
-                        "givenName": "Wenye"
+                        "familyName": "Dannenberg",
+                        "givenName": "Roger"
                     },
                     {
                         "@type": "Person",
@@ -1396,13 +1381,18 @@
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Ye",
-                        "givenName": "Zhen"
+                        "familyName": "Guo",
+                        "givenName": "Shuyue"
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Zheng",
-                        "givenName": "Tianyu"
+                        "familyName": "Guo",
+                        "givenName": "Yike"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Huang",
+                        "givenName": "Wenhao"
                     },
                     {
                         "@type": "Person",
@@ -1411,33 +1401,13 @@
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Ma",
-                        "givenName": "Yinghao"
+                        "familyName": "Li",
+                        "givenName": "Peng"
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Liu",
-                        "givenName": "Minghao"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Tian",
-                        "givenName": "Zeyue"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Zhou",
-                        "givenName": "Ziya"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Xue",
-                        "givenName": "Liumeng"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Qu",
-                        "givenName": "Xingwei"
+                        "familyName": "Li",
+                        "givenName": "Xu"
                     },
                     {
                         "@type": "Person",
@@ -1446,13 +1416,48 @@
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Wu",
-                        "givenName": "Shangda"
+                        "familyName": "Liang",
+                        "givenName": "Yiming"
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Shen",
-                        "givenName": "Tianhao"
+                        "familyName": "Lin",
+                        "givenName": "Chenghua"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Lin",
+                        "givenName": "Hanfeng"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Liu",
+                        "givenName": "Haohe"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Liu",
+                        "givenName": "Jiaheng"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Liu",
+                        "givenName": "Minghao"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Liu",
+                        "givenName": "Shansong"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Ma",
+                        "givenName": "Wenye"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Ma",
+                        "givenName": "Yinghao"
                     },
                     {
                         "@type": "Person",
@@ -1461,8 +1466,43 @@
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Zhan",
-                        "givenName": "Jun"
+                        "familyName": "Mei",
+                        "givenName": "Lingrui"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Pan",
+                        "givenName": "Jiahao"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Pang",
+                        "givenName": "Guojian"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Qiu",
+                        "givenName": "Xipeng"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Qu",
+                        "givenName": "Xingwei"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Shen",
+                        "givenName": "Tianhao"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Tan",
+                        "givenName": "Xu"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Tian",
+                        "givenName": "Zeyue"
                     },
                     {
                         "@type": "Person",
@@ -1472,22 +1512,7 @@
                     {
                         "@type": "Person",
                         "familyName": "Wang",
-                        "givenName": "Yatian"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Chi",
-                        "givenName": "Xiaowei"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Zhang",
-                        "givenName": "Xinyue"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Yang",
-                        "givenName": "Zhenzhu"
+                        "givenName": "Junjie"
                     },
                     {
                         "@type": "Person",
@@ -1496,38 +1521,8 @@
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Liu",
-                        "givenName": "Shansong"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Mei",
-                        "givenName": "Lingrui"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Li",
-                        "givenName": "Peng"
-                    },
-                    {
-                        "@type": "Person",
                         "familyName": "Wang",
-                        "givenName": "Junjie"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Yu",
-                        "givenName": "Jianwei"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Pang",
-                        "givenName": "Guojian"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Li",
-                        "givenName": "Xu"
+                        "givenName": "Yatian"
                     },
                     {
                         "@type": "Person",
@@ -1536,33 +1531,8 @@
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Zhou",
-                        "givenName": "Xiaohuan"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Yu",
-                        "givenName": "Lijun"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Benetos",
-                        "givenName": "Emmanouil"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Chen",
-                        "givenName": "Yong"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Lin",
-                        "givenName": "Chenghua"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Chen",
-                        "givenName": "Xie"
+                        "familyName": "Wu",
+                        "givenName": "Shangda"
                     },
                     {
                         "@type": "Person",
@@ -1571,48 +1541,8 @@
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Zhang",
-                        "givenName": "Zhaoxiang"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Zhang",
-                        "givenName": "Chao"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Chen",
-                        "givenName": "Wenhu"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Zhou",
-                        "givenName": "Xinyu"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Qiu",
-                        "givenName": "Xipeng"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Dannenberg",
-                        "givenName": "Roger"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Liu",
-                        "givenName": "Jiaheng"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Yang",
-                        "givenName": "Jian"
-                    },
-                    {
-                        "@type": "Person",
-                        "familyName": "Huang",
-                        "givenName": "Wenhao"
+                        "familyName": "Xue",
+                        "givenName": "Liumeng"
                     },
                     {
                         "@type": "Person",
@@ -1621,13 +1551,83 @@
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Tan",
-                        "givenName": "Xu"
+                        "familyName": "Yang",
+                        "givenName": "Jian"
                     },
                     {
                         "@type": "Person",
-                        "familyName": "Guo",
-                        "givenName": "Yike"
+                        "familyName": "Yang",
+                        "givenName": "Zhenzhu"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Ye",
+                        "givenName": "Zhen"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Yu",
+                        "givenName": "Jianwei"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Yu",
+                        "givenName": "Lijun"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Yuan",
+                        "givenName": "Ruibin"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zang",
+                        "givenName": "Yongyi"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhan",
+                        "givenName": "Jun"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhang",
+                        "givenName": "Chao"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhang",
+                        "givenName": "Ge"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhang",
+                        "givenName": "Xinyue"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhang",
+                        "givenName": "Zhaoxiang"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zheng",
+                        "givenName": "Tianyu"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhou",
+                        "givenName": "Xiaohuan"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhou",
+                        "givenName": "Xinyu"
+                    },
+                    {
+                        "@type": "Person",
+                        "familyName": "Zhou",
+                        "givenName": "Ziya"
                     }
                 ],
                 "datePublished": "2025-09-15",
@@ -1663,8 +1663,13 @@
             "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
             "author": [
                 {
-                    "@id": "https://github.com/music-computing",
-                    "@type": "Organization"
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Carnegie Mellon University"
+                    },
+                    "familyName": "Dannenberg",
+                    "givenName": "Roger"
                 },
                 {
                     "@id": "https://orcid.org/0000-0003-0722-3074",
@@ -1677,13 +1682,8 @@
                     "givenName": "Mark"
                 },
                 {
-                    "@type": "Person",
-                    "affiliation": {
-                        "@type": "Organization",
-                        "name": "Carnegie Mellon University"
-                    },
-                    "familyName": "Dannenberg",
-                    "givenName": "Roger"
+                    "@id": "https://github.com/music-computing",
+                    "@type": "Organization"
                 }
             ],
             "codeRepository": "https://github.com/music-computing/amads",
@@ -2369,6 +2369,16 @@
             "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
             "author": [
                 {
+                    "@id": "https://orcid.org/0000-0003-2478-6151",
+                    "@type": "Person",
+                    "affiliation": {
+                        "@type": "Organization",
+                        "name": "Northeastern University, London"
+                    },
+                    "familyName": "Ball",
+                    "givenName": "Brian"
+                },
+                {
                     "@id": "https://github.com/alexandroskoliousis",
                     "@type": "Person",
                     "familyName": "Koliousis",
@@ -2381,20 +2391,10 @@
                     "givenName": "Amil"
                 },
                 {
-                    "@id": "https://orcid.org/0000-0003-2478-6151",
+                    "@id": "https://github.com/PujithaSaiTulasi",
                     "@type": "Person",
-                    "affiliation": {
-                        "@type": "Organization",
-                        "name": "Northeastern University, London"
-                    },
-                    "familyName": "Ball",
-                    "givenName": "Brian"
-                },
-                {
-                    "@id": "https://github.com/Prudhvivuda",
-                    "@type": "Person",
-                    "familyName": "Vuda",
-                    "givenName": "Prudhvi"
+                    "familyName": "Muddhu",
+                    "givenName": "Pujitha Sai Tulasi"
                 },
                 {
                     "@id": "https://github.com/sudopluto",
@@ -2403,10 +2403,10 @@
                     "givenName": "Pranav"
                 },
                 {
-                    "@id": "https://github.com/PujithaSaiTulasi",
+                    "@id": "https://github.com/Prudhvivuda",
                     "@type": "Person",
-                    "familyName": "Muddhu",
-                    "givenName": "Pujitha Sai Tulasi"
+                    "familyName": "Vuda",
+                    "givenName": "Prudhvi"
                 }
             ],
             "codeRepository": "https://github.com/alexandroskoliousis/polygraphs",
@@ -2441,6 +2441,15 @@
                 "@type": "ScholarlyArticle",
                 "author": [
                     {
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": "University of Bristol"
+                        },
+                        "familyName": "Peacey",
+                        "givenName": "Mike"
+                    },
+                    {
                         "@id": "https://orcid.org/0000-0003-2478-6151",
                         "@type": "Person",
                         "affiliation": {
@@ -2458,15 +2467,6 @@
                         },
                         "familyName": "Koliousis",
                         "givenName": "Alexandros"
-                    },
-                    {
-                        "@type": "Person",
-                        "affiliation": {
-                            "@type": "Organization",
-                            "name": "University of Bristol"
-                        },
-                        "familyName": "Peacey",
-                        "givenName": "Mike"
                     }
                 ],
                 "datePublished": "2024-01-31",
@@ -2517,11 +2517,11 @@
                     "affiliation": [
                         {
                             "@type": "Organization",
-                            "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                            "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
                         },
                         {
                             "@type": "Organization",
-                            "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
+                            "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
                         }
                     ],
                     "familyName": "Mahoney",
@@ -2563,25 +2563,15 @@
                         "affiliation": [
                             {
                                 "@type": "Organization",
-                                "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                                "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
                             },
                             {
                                 "@type": "Organization",
-                                "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
+                                "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
                             }
                         ],
                         "familyName": "Mahoney",
                         "givenName": "David"
-                    },
-                    {
-                        "@id": "https://orcid.org/0000-0001-6496-3197",
-                        "@type": "Person",
-                        "affiliation": {
-                            "@type": "Organization",
-                            "name": " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
-                        },
-                        "familyName": "Terras",
-                        "givenName": "Melissa"
                     },
                     {
                         "@id": "https://orcid.org/0000-0002-0914-2975",
@@ -2592,6 +2582,16 @@
                         },
                         "familyName": "Lee",
                         "givenName": "John"
+                    },
+                    {
+                        "@id": "https://orcid.org/0000-0001-6496-3197",
+                        "@type": "Person",
+                        "affiliation": {
+                            "@type": "Organization",
+                            "name": " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                        },
+                        "familyName": "Terras",
+                        "givenName": "Melissa"
                     },
                     {
                         "@id": "https://orcid.org/0000-0001-6835-2529",

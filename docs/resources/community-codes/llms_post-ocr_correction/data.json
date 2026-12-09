@@ -1,10 +1,10 @@
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://w3id.org/software-iodata",
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
         "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
         "https://schema.org",
-        "https://w3id.org/software-types"
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/",
     "@type": "SoftwareSourceCode",
@@ -45,11 +45,6 @@
         "author": [
             {
                 "@type": "Person",
-                "familyName": "Thomas",
-                "givenName": "Alan"
-            },
-            {
-                "@type": "Person",
                 "familyName": "Gaizauskas",
                 "givenName": "Robert"
             },
@@ -57,6 +52,11 @@
                 "@type": "Person",
                 "familyName": "Lu",
                 "givenName": "Haiping"
+            },
+            {
+                "@type": "Person",
+                "familyName": "Thomas",
+                "givenName": "Alan"
             }
         ],
         "datePublished": "May 2024",

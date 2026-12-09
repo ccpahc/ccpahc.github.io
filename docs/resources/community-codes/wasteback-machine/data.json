@@ -1,10 +1,10 @@
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://w3id.org/software-iodata",
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
         "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
         "https://schema.org",
-        "https://w3id.org/software-types"
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/",
     "@type": "SoftwareSourceCode",
@@ -16,11 +16,11 @@
             "affiliation": [
                 {
                     "@type": "Organization",
-                    "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                    "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
                 },
                 {
                     "@type": "Organization",
-                    "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
+                    "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
                 }
             ],
             "familyName": "Mahoney",
@@ -62,25 +62,15 @@
                 "affiliation": [
                     {
                         "@type": "Organization",
-                        "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                        "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
                     },
                     {
                         "@type": "Organization",
-                        "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom"
+                        "name": "Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
                     }
                 ],
                 "familyName": "Mahoney",
                 "givenName": "David"
-            },
-            {
-                "@id": "https://orcid.org/0000-0001-6496-3197",
-                "@type": "Person",
-                "affiliation": {
-                    "@type": "Organization",
-                    "name": " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
-                },
-                "familyName": "Terras",
-                "givenName": "Melissa"
             },
             {
                 "@id": "https://orcid.org/0000-0002-0914-2975",
@@ -91,6 +81,16 @@
                 },
                 "familyName": "Lee",
                 "givenName": "John"
+            },
+            {
+                "@id": "https://orcid.org/0000-0001-6496-3197",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": " Institute for Design Informatics, The University of Edinburgh, Edinburgh, United Kingdom "
+                },
+                "familyName": "Terras",
+                "givenName": "Melissa"
             },
             {
                 "@id": "https://orcid.org/0000-0001-6835-2529",

@@ -1,1 +1,27 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://github.com/Shef-AIRE> a sdo:Organization .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/llms_post-ocr_correction/> ;
+    sdo:author ( <https://github.com/Shef-AIRE> ) ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/4b7eb63ea570d789>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/4c70dd9dac26efe4>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/5cad567211e1ed0a>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/c60cc9cb4cb82e3e>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/d7d1ecec17ea67dd>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/f315fb907ed5dbaa> ;
+    codemeta:issueTracker <https://github.com/Shef-AIRE/llms_post-ocr_correction/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/5df71650f7a6cde5> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/3a9a9eee32b0080f> a sdo:Person .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/5df71650f7a6cde5> a sdo:ScholarlyArticle ;
+    sdo:author [ rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/3a9a9eee32b0080f> ;
+            rdf:rest [ rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/e83060364246c63c> ;
+                    rdf:rest [ rdf:first <https://www.ccpahc.ac.uk/resources/community-codes/stub/53d1bae1a3d5973e> ] ] ] .
 

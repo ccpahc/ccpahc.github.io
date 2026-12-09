@@ -1,10 +1,10 @@
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://w3id.org/software-iodata",
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
         "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
         "https://schema.org",
-        "https://w3id.org/software-types"
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/WISE/",
     "@type": "SoftwareSourceCode",
@@ -12,8 +12,8 @@
     "author": [
         {
             "@type": "Person",
-            "familyName": "Sridhar",
-            "givenName": "Prasanna"
+            "familyName": "Dutta",
+            "givenName": "Abhishek"
         },
         {
             "@type": "Person",
@@ -27,13 +27,13 @@
         },
         {
             "@type": "Person",
-            "familyName": "Zisserman",
-            "givenName": "Andrew"
+            "familyName": "Sridhar",
+            "givenName": "Prasanna"
         },
         {
             "@type": "Person",
-            "familyName": "Dutta",
-            "givenName": "Abhishek"
+            "familyName": "Zisserman",
+            "givenName": "Andrew"
         }
     ],
     "codeRepository": "https://gitlab.com/vgg/wise/wise",
@@ -68,8 +68,8 @@
         "author": [
             {
                 "@type": "Person",
-                "familyName": "Sridhar",
-                "givenName": "Prasanna"
+                "familyName": "Dutta",
+                "givenName": "Abhishek"
             },
             {
                 "@type": "Person",
@@ -83,13 +83,13 @@
             },
             {
                 "@type": "Person",
-                "familyName": "Zisserman",
-                "givenName": "Andrew"
+                "familyName": "Sridhar",
+                "givenName": "Prasanna"
             },
             {
                 "@type": "Person",
-                "familyName": "Dutta",
-                "givenName": "Abhishek"
+                "familyName": "Zisserman",
+                "givenName": "Andrew"
             }
         ],
         "datePublished": "2026-02-13",

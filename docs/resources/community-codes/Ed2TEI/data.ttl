@@ -1,1 +1,14 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://github.com/DelphDem> a sdo:Person .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/Ed2TEI/> ;
+    sdo:author ( <https://github.com/DelphDem> ) ;
+    sdo:license <http://spdx.org/licenses/MIT> ;
+    sdo:softwareRequirements <https://www.ccpahc.ac.uk/resources/community-codes/stub/90bb1c9975e74ad0> ;
+    codemeta:issueTracker <https://github.com/DelphDem/Ed2TEI/issues> .
 

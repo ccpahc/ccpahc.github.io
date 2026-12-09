@@ -1,1 +1,20 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/> ;
+    sdo:author ( <https://www.ccpahc.ac.uk/resources/community-codes/stub/c938bca00f0a6645> <https://www.ccpahc.ac.uk/resources/community-codes/stub/b4ede62306b8fc43> <https://www.ccpahc.ac.uk/resources/community-codes/stub/45aa9a07d8ae71e8> <https://www.ccpahc.ac.uk/resources/community-codes/stub/1f6d7e12b1e9c0a6> <https://www.ccpahc.ac.uk/resources/community-codes/stub/897f478e3e5f6cd3> <https://www.ccpahc.ac.uk/resources/community-codes/stub/ea2c752997a549d6> ) ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/85447322e5246a38> ;
+    sdo:license <https://gitlab.com/vgg/vise/-/blob/master/LICENSE.txt> ;
+    codemeta:contIntegration <https://gitlab.com/vgg/vise/-/blob/master/.gitlab-ci.yml> ;
+    codemeta:issueTracker <https://gitlab.com/vgg/vise//issues> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/45aa9a07d8ae71e8> a sdo:Role .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/84c1bb06e9027c8a> a sdo:Organization .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/c938bca00f0a6645> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/84c1bb06e9027c8a> .
 

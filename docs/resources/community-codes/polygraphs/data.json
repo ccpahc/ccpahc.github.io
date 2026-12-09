@@ -1,15 +1,25 @@
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://w3id.org/software-iodata",
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
         "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
         "https://schema.org",
-        "https://w3id.org/software-types"
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/polygraphs/",
     "@type": "SoftwareSourceCode",
     "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
     "author": [
+        {
+            "@id": "https://orcid.org/0000-0003-2478-6151",
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Northeastern University, London"
+            },
+            "familyName": "Ball",
+            "givenName": "Brian"
+        },
         {
             "@id": "https://github.com/alexandroskoliousis",
             "@type": "Person",
@@ -23,20 +33,10 @@
             "givenName": "Amil"
         },
         {
-            "@id": "https://orcid.org/0000-0003-2478-6151",
+            "@id": "https://github.com/PujithaSaiTulasi",
             "@type": "Person",
-            "affiliation": {
-                "@type": "Organization",
-                "name": "Northeastern University, London"
-            },
-            "familyName": "Ball",
-            "givenName": "Brian"
-        },
-        {
-            "@id": "https://github.com/Prudhvivuda",
-            "@type": "Person",
-            "familyName": "Vuda",
-            "givenName": "Prudhvi"
+            "familyName": "Muddhu",
+            "givenName": "Pujitha Sai Tulasi"
         },
         {
             "@id": "https://github.com/sudopluto",
@@ -45,10 +45,10 @@
             "givenName": "Pranav"
         },
         {
-            "@id": "https://github.com/PujithaSaiTulasi",
+            "@id": "https://github.com/Prudhvivuda",
             "@type": "Person",
-            "familyName": "Muddhu",
-            "givenName": "Pujitha Sai Tulasi"
+            "familyName": "Vuda",
+            "givenName": "Prudhvi"
         }
     ],
     "codeRepository": "https://github.com/alexandroskoliousis/polygraphs",
@@ -83,6 +83,15 @@
         "@type": "ScholarlyArticle",
         "author": [
             {
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "University of Bristol"
+                },
+                "familyName": "Peacey",
+                "givenName": "Mike"
+            },
+            {
                 "@id": "https://orcid.org/0000-0003-2478-6151",
                 "@type": "Person",
                 "affiliation": {
@@ -100,15 +109,6 @@
                 },
                 "familyName": "Koliousis",
                 "givenName": "Alexandros"
-            },
-            {
-                "@type": "Person",
-                "affiliation": {
-                    "@type": "Organization",
-                    "name": "University of Bristol"
-                },
-                "familyName": "Peacey",
-                "givenName": "Mike"
             }
         ],
         "datePublished": "2024-01-31",

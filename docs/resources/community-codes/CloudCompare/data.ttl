@@ -1,1 +1,14 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://github.com/CloudCompare> a sdo:Organization .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/CloudCompare/> ;
+    sdo:author ( <https://github.com/CloudCompare> ) ;
+    sdo:license <http://spdx.org/licenses/GPL-3.0> ;
+    codemeta:contIntegration <https://raw.githubusercontent.com/CloudCompare/CloudCompare/master/.github/workflows/source-release.yml> ;
+    codemeta:issueTracker <https://github.com/CloudCompare/CloudCompare/issues> .
 

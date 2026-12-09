@@ -1,15 +1,24 @@
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://w3id.org/software-iodata",
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
         "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
         "https://schema.org",
-        "https://w3id.org/software-types"
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/dutta2021vise/",
     "@type": "SoftwareSourceCode",
     "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
     "author": [
+        {
+            "@type": "Person",
+            "affiliation": {
+                "@type": "Organization",
+                "name": "Visual Geometry Group, University of Oxford"
+            },
+            "familyName": "Arandjelović",
+            "givenName": "Relja"
+        },
         {
             "@type": "Person",
             "affiliation": {
@@ -25,25 +34,16 @@
                 "@type": "Organization",
                 "name": "Visual Geometry Group, University of Oxford"
             },
-            "familyName": "Arandjelović",
-            "givenName": "Relja"
-        },
-        {
-            "@type": "Role",
-            "roleName": "Investigation"
+            "familyName": "Zisserman",
+            "givenName": "Andrew"
         },
         {
             "@type": "Role",
             "roleName": "Conceptualization"
         },
         {
-            "@type": "Person",
-            "affiliation": {
-                "@type": "Organization",
-                "name": "Visual Geometry Group, University of Oxford"
-            },
-            "familyName": "Zisserman",
-            "givenName": "Andrew"
+            "@type": "Role",
+            "roleName": "Investigation"
         },
         {
             "@type": "Role",

@@ -1,1 +1,26 @@
+@prefix codemeta: <https://w3id.org/codemeta/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sdo: <https://schema.org/> .
+
+<https://orcid.org/0000-0001-6496-3197> sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/5280166ffbd3aa84> .
+
+<https://orcid.org/0009-0003-9880-5404> a sdo:Person ;
+    sdo:affiliation <https://www.ccpahc.ac.uk/resources/community-codes/stub/093d2872c6b0340a>,
+        <https://www.ccpahc.ac.uk/resources/community-codes/stub/8dcfb2e9ecef719e> .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/093d2872c6b0340a> a sdo:Organization .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/stub/6cc7234d96318f1c> a sdo:ScholarlyArticle ;
+    sdo:author [ rdf:rest [ rdf:first <https://orcid.org/0000-0001-6496-3197> ;
+                    rdf:rest [ rdf:first <https://orcid.org/0000-0002-0914-2975> ;
+                            rdf:rest [ rdf:first <https://orcid.org/0000-0001-6835-2529> ] ] ] ] .
+
+<https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/> a sdo:SoftwareSourceCode ;
+    owl:sameAs <https://www.ccpahc.ac.uk/resources/community-codes/wasteback-machine/> ;
+    sdo:author ( <https://orcid.org/0009-0003-9880-5404> ) ;
+    sdo:funder <https://www.ccpahc.ac.uk/resources/community-codes/stub/8ac3d7fabd48d641> ;
+    sdo:license <http://spdx.org/licenses/Apache-2.0> ;
+    codemeta:issueTracker <https://github.com/overbrowsing/wasteback-machine/issues> ;
+    codemeta:referencePublication <https://www.ccpahc.ac.uk/resources/community-codes/stub/6cc7234d96318f1c> .
 

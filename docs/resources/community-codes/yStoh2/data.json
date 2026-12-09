@@ -1,24 +1,24 @@
 {
     "@context": [
-        "https://w3id.org/codemeta/3.0",
-        "https://w3id.org/software-iodata",
+        "https://w3id.org/codemeta/4.0",
+        "https://w3id.org/software-iodata/2.0.0",
         "https://raw.githubusercontent.com/jantman/repostatus.org/master/badges/latest/ontology.jsonld",
         "https://schema.org",
-        "https://w3id.org/software-types"
+        "https://w3id.org/software-types/2.0.0"
     ],
     "@id": "https://www.ccpahc.ac.uk/resources/community-codes/yStoh2/",
     "@type": "SoftwareSourceCode",
     "applicationCategory": "SoftwareSourceCode,SoftwareApplication",
     "author": [
         {
-            "@id": "https://orcid.org/0000-0002-5060-3307",
+            "@id": "https://orcid.org/0000-0003-3426-8200",
             "@type": "Person",
             "affiliation": {
                 "@type": "Organization",
-                "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
+                "name": "Department of Digital Humanities, King’s College London, London, United Kingdom"
             },
-            "familyName": "Marongiu",
-            "givenName": "Paola"
+            "familyName": "McGillivray",
+            "givenName": "Barbara"
         },
         {
             "@id": "https://orcid.org/0000-0002-1551-7438",
@@ -31,14 +31,14 @@
             "givenName": "Anas Fahad"
         },
         {
-            "@id": "https://orcid.org/0000-0003-3426-8200",
+            "@id": "https://orcid.org/0000-0002-5060-3307",
             "@type": "Person",
             "affiliation": {
                 "@type": "Organization",
-                "name": "Department of Digital Humanities, King’s College London, London, United Kingdom"
+                "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
             },
-            "familyName": "McGillivray",
-            "givenName": "Barbara"
+            "familyName": "Marongiu",
+            "givenName": "Paola"
         }
     ],
     "codeRepository": "https://marketplace.sshopencloud.eu/workflow/yStoh2",
@@ -65,16 +65,6 @@
         "@type": "ScholarlyArticle",
         "author": [
             {
-                "@id": "https://orcid.org/0000-0002-5060-3307",
-                "@type": "Person",
-                "affiliation": {
-                    "@type": "Organization",
-                    "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
-                },
-                "familyName": "Marongiu",
-                "givenName": "Paola"
-            },
-            {
                 "@id": "https://orcid.org/0000-0003-3426-8200",
                 "@type": "Person",
                 "affiliation": {
@@ -93,6 +83,16 @@
                 },
                 "familyName": "Khan",
                 "givenName": "Anas Fahad"
+            },
+            {
+                "@id": "https://orcid.org/0000-0002-5060-3307",
+                "@type": "Person",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "Institut des sciences du langage (ISLa), University of Neuchâtel, Neuchâtel, Switzerland"
+                },
+                "familyName": "Marongiu",
+                "givenName": "Paola"
             }
         ],
         "datePublished": "2024-01-30",
