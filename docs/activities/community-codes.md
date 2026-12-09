@@ -4,7 +4,7 @@ The following list includes those who have given permission to be listed here as
 
 The [Community Codes Directory](../resources/community-codes/index.md) describes these and the other codes submitted to CCP-AHC, as a provisional technical demonstration built from CodeMeta metadata.
 
-We expect to extend this list with more community codes from the first submission round, and soon we will be reaching out to code owners to invite them to submit for the second round.
+We have reached out to code owners to invite them to submit to the second round, and expect to extend this list with more community codes soon.
 
 ### [Peripleo](https://github.com/britishlibrary/peripleo)
 Contact: gethin.rees@kcl.ac.uk
