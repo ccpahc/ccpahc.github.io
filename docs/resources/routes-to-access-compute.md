@@ -16,7 +16,7 @@ In some cases, it will benefit your case to recieve access to a national resourc
 
 The Arts and Humanities Research Council (AHRC) has made a strategic investment in digital research infrastructure through its partnership with the [Edinburgh Parallel Computing Centre](https://www.epcc.ed.ac.uk/) (EPCC) and the [Edinburgh International Data Facility](https://edinburgh-international-data-facility.ed.ac.uk/) (EIDF), opening up new opportunities for the arts and humanities research community to access [advanced computing and data storage capabilities](https://edinburgh-international-data-facility.ed.ac.uk/access#:~:text=Public%20body%2C%20non%2Dprofit%20and%20academic%20access).
  
-We are currently seeking potential test use cases and would welcome conversations with colleagues interested in exploring how these services could support their research. For further information, please contact [infrastructure@ahrc.ukri.org](mailto:infrastructure@ahrc.ukri.org) (FAO Matt Seager).⁠
+AHRC is currently seeking potential test use cases and would welcome conversations with colleagues interested in exploring how these services could support their research. For further information, please contact [infrastructure@ahrc.ukri.org](mailto:infrastructure@ahrc.ukri.org) (FAO Matt Seager).⁠
 
 ### National Compute Resources (NCRs)
 
