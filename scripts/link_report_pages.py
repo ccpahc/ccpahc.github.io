@@ -2,7 +2,8 @@
 """
 Add links to the live website pages in a lychee Markdown report
 
-Lychee names each broken link's source file ("### Errors in ./docs/foo/bar.md").
+Lychee names the source file of each broken or redirected link
+("### Errors in ./docs/foo/bar.md", "### Redirects in ...").
 This rewrites those headings to also link to the page built from that file
 on the live site, so a failing link can be clicked from where it appears
 (sending the same referrer a visitor would).
@@ -20,7 +21,7 @@ DATA_PAGES = {
     "docs/data/hpc-sites.yaml": "resources/sites.md",
 }
 
-HEADING = re.compile(r"^(### Errors in )(\S+)\s*$")
+HEADING = re.compile(r"^(### (?:Errors|Redirects) in )(\S+)\s*$")
 
 
 def site_url() -> str:
