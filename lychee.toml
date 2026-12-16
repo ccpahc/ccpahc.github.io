@@ -1,0 +1,12 @@
+# lychee configuration, used by .github/workflows/link-checker.yml.
+# Command-line options in the workflow are merged with these.
+#
+# Requests use lychee's default User-Agent. Add a [hosts."<domain>"] entry
+# only for a site whose WAF or bot blocker rejects it, and say why.
+# Headers set here are merged over the global ones for that host only.
+# Sites that need a JavaScript challenge (e.g. Cloudflare) can't be passed
+# with headers; exclude those in .lycheeignore or hpc-sites.yaml instead.
+
+# CloudFront returns 403 to non-browser User-Agents (2026-12-08, #107).
+[hosts."www.dur.ac.uk"]
+headers = { "User-Agent" = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" }
